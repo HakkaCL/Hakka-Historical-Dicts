@@ -1,6 +1,6 @@
 {
   "source": "rey1926",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "headwordsTotal": 8987,
   "headwordsTrusted": 7072,
   "subentriesTotal": 50440,
@@ -25,8 +25,18 @@
     "titlesTotal": 33342,
     "singleChars": 6111,
     "compounds": 27231,
-    "rawBytes": 6781648,
-    "gzip9Bytes": 2174176,
+    "rawBytes": 8831559,
+    "gzip9Bytes": 3040123,
     "ocrIssuesGzip9Bytes": 183679
+  },
+  "zhTranslation": {
+    "entriesTranslated": 33342,
+    "sensesTranslated": 37259,
+    "exTranslated": 17223,
+    "litExTranslated": 3276,
+    "damagedSenses": 253,
+    "damagedExamples": 83,
+    "damagedLitEx": 1,
+    "model": "deepseek-v4.1-flash"
   }
 }

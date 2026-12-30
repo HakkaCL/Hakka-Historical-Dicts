@@ -7,13 +7,14 @@
 ```json
 {
   "source": "rey1926",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "entries": {
     "發夢": [
       {
         "r": "fât ou pôt moing",
         "hpp": "fad7 mung5 / bod7 mung5",
         "g": "réver, faire un songe.",
+        "gZh": "做夢，作夢。",
         "l": "fr",
         "p": 606
       }
@@ -31,6 +32,8 @@
 | `r` | `string` | 原書注音原文（如 `Fâc`、`Móung, Móú`、`fât ou pôt moing`） |
 | `hpp` | `string?` | 對應之擴展客拼（H++）；多讀或異讀以 `" / "` 分隔 |
 | `g` | `string` | 原書釋義原文 |
+| `gZh` | `string?` | 據原書外文譯出之繁體中文參考釋義（原書原文 `g` 保持不變） |
+| `dmg` | `boolean?` | 原書該條釋義嚴重殘缺、無法辨識時設為 `true` |
 | `l` | `"fr" \| "en"` | 原書釋義語種 |
 | `p` | `number?` | 原書頁碼 |
 | `xr` | `string[]?` | 參見交叉引用（如 `["Fât"]`） |
@@ -46,6 +49,8 @@
 | `r` | `string` | 原書注音原文 |
 | `hpp` | `string?` | 對應之擴展客拼（H++） |
 | `g` | `string` | 原書釋義原文 |
+| `gZh` | `string?` | 據原書外文譯出之繁體中文參考釋義 |
+| `dmg` | `boolean?` | 原書該條例句／書證嚴重殘缺、無法辨識時設為 `true` |
 | `c` | `string[]?` | 出處縮寫（如 `["V. S."]`、`["Pr."]`） |
 
 ### 多書匯流
