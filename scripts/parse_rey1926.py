@@ -60,7 +60,57 @@ CLAUSE_PUNCT_RE = re.compile(r"[,，。？！?!；;：:]")
 
 REY_PLAIN_MAP = str.maketrans({
     "’": "'", "‘": "'", "`": "'", "þ": "p", "ð": "d", "ŋ": "ng",
+    "ı": "i", "ɛ": "e", "ฤ": "g", "ſ": "s",
+    "ɪ": "i", "ʅ": "i", "ʐ": "i", "ꝝ": "y",
 })
+
+# Exact / regex OCR garbles of common Rey 1926 syllables (used for boundary detection & H++ conversion only; `r` stays verbatim).
+OCR_REY_EXACT_MAP: dict[str, str] = {
+    "前t": "yt",
+    "ǰt": "yt", "ṅt": "yt", "ṣt": "yt", "ṝt": "yt", "syt": "yt", "ſyt": "yt",
+    "ṗt": "yt", "ḫt": "yt", "ǧt": "yt", "ṡt": "yt", "sit": "yt", "ſit": "yt",
+    "ŷt": "yt", "ýl": "yt", "ỳt": "yt", "ỷt": "yt", "ũt": "yt", "ẕt": "yt", "ṕt": "yt",
+    "ṅn": "yn", "syn": "yn", "ſyn": "yn", "ṣn": "yn", "ǰn": "yn", "ǧn": "yn",
+    "ṗn": "yn", "ṯn": "yn",
+    "ḫm": "ym", "前": "y", "ǰ": "y", "ḫ": "y", "ṡ": "y", "ſy": "y", "sy": "y",
+    "tchoul": "tchoù", "choul": "choù", "tchn": "tchin",
+    "tñ": "tī", "t̃": "tī", "k'or": "k'oi", "t'or": "t'oi",
+    "t'coú": "t'eoú", "t'coû": "t'eoû", "t'coù": "t'eoù", "k'coù": "k'eoù", "k'coú": "k'eoú",
+    "tch'ǧc": "tch'ǒc", "trè": "tzè", "tsaz": "tsāi", "grîn": "gnîn", "grìn": "gnìn",
+    "mŋ": "mg", "mฤ": "mg", "mğ": "mg", "mǧ": "mg", "mĝ": "mg",
+}
+
+
+def _normalize_ocr_rey_tok(tok: str) -> str:
+    s = tok.strip(".,;:·•—–()[]\"?!«»").replace("\u0358", "").replace("’", "'").replace("‘", "'").replace("`", "'")
+    s = s.rstrip("'*")
+    if not s:
+        return ""
+    low_raw = s.lower()
+    if low_raw in OCR_REY_EXACT_MAP:
+        return OCR_REY_EXACT_MAP[low_raw]
+    s = s.translate(REY_PLAIN_MAP)
+    low = s.lower()
+    if low in OCR_REY_EXACT_MAP:
+        return OCR_REY_EXACT_MAP[low]
+    # (ts'|p'|k'|l)z -> \1i (OCR misread of apical/high vowel `z`/`ī`)
+    m_z = re.match(r"^(ts'|p'|k'|t'|l|s|ts|tz)z$", low)
+    if m_z:
+        return m_z.group(1) + "i"
+    # Rey never uses `gu-` onset; `gu` + i/î/í/ì/ǐ is OCR confusion for `gn-`
+    if re.match(r"^gu[iîíìǐïīĭ]", low):
+        return "gn" + s[2:]
+    # Stray trailing OCR tone digit attached to checked syllable (`k'ouoc7` -> `k'ouoc`)
+    s = re.sub(r"([a-zÀ-ÿ])[1-9]$", r"\1", s)
+    return s
+
+
+def _split_hyphenated_rey_tok(tok: str) -> list[str]:
+    clean = tok.strip(".,;:·•—–()[]\"?!«»")
+    if "-" not in clean or clean.startswith("-") or clean.endswith("-"):
+        return []
+    parts = [p for p in clean.split("-") if p]
+    return parts if len(parts) >= 2 else []
 
 MODERN_CHAR_MAP: dict[str, str] = {
     "我": "𠊎",
@@ -135,12 +185,14 @@ def ipa_1926_to_hpp(ipa: str) -> str:
     return f"{onset}{rem}{tone}"
 
 def _extract_rey_tone_marks(syl: str) -> list[str]:
-    clean = syl.translate(REY_PLAIN_MAP).strip(".,;:·•—–()[]\"?!«»").lower()
+    clean = _normalize_ocr_rey_tok(syl).lower()
     nfd = unicodedata.normalize("NFD", clean)
     marks: list[str] = []
     prev_base = ""
     prev_prev = ""
     for ch in nfd:
+        if ch == "\u0358":
+            continue
         cat = unicodedata.category(ch)
         if cat == "Mn":
             # Ignore diaeresis on i after o/a (e.g. k'oï) and caron on g (e.g. mğ)
@@ -157,7 +209,7 @@ def _extract_rey_tone_marks(syl: str) -> list[str]:
 
 def rey_syl_to_hpp_rule(syl: str) -> tuple[str, str]:
     """Deterministic rule-based conversion from one Rey (1926) syllable to (hpp_base, tone)."""
-    raw = syl.translate(REY_PLAIN_MAP).strip(".,;:·•—–()[]\"?!«»")
+    raw = _normalize_ocr_rey_tok(syl)
     if not raw:
         return "", ""
     marks = _extract_rey_tone_marks(raw)
@@ -397,6 +449,19 @@ def snap_hpp_with_lexicon(
 
     return f"{rule_base}{rule_tone}"
 
+def _expand_syl_tokens(syls: list[str]) -> list[str]:
+    out: list[str] = []
+    for s in syls:
+        if re.match(r"^[1-9]$", s.strip(".,;:·•")):
+            continue
+        hp = _split_hyphenated_rey_tok(s)
+        if hp:
+            out.extend(hp)
+        else:
+            out.append(s)
+    return out
+
+
 def _convert_syl_list(
     han_chars: list[str],
     syls: list[str],
@@ -404,6 +469,7 @@ def _convert_syl_list(
     mx_hpp: dict[str, list[str]],
     is_headword: bool = False,
 ) -> str:
+    syls = _expand_syl_tokens(syls)
     out: list[str] = []
     aligned = (len(syls) == len(han_chars)) and (len(han_chars) > 0)
     for idx, syl in enumerate(syls):
@@ -813,53 +879,100 @@ REY_VALID_SHAPE_RE = re.compile(
 )
 
 def _clean_tok_keep_acc(tok: str) -> str:
-    return tok.translate(REY_PLAIN_MAP).strip(".,;:·•—–()[]\"?!«»")
+    return tok.replace("\u0358", "").translate(REY_PLAIN_MAP).strip(".,;:·•—–()[]\"?!«»").rstrip("'*")
 
-def is_rey_syllable_token(tok: str, allow_upper: bool = False) -> bool:
-    clean = _clean_tok_keep_acc(tok)
+def _is_rey_syl_core(tok: str, allow_upper: bool = False, ignore_stop: bool = False) -> tuple[bool, bool]:
+    """Returns (is_valid, blocked_only_by_stopword)."""
+    raw_stripped = tok.strip(".,;:·•—–()[]\"?!«»").replace("\u0358", "")
+    if not raw_stripped:
+        return False, False
+    if not allow_upper and raw_stripped[0].isupper() and raw_stripped.lower() not in OCR_REY_EXACT_MAP:
+        return False, False
+    clean = _normalize_ocr_rey_tok(raw_stripped)
     if not clean:
-        return False
+        return False, False
     if not allow_upper and clean[0].isupper():
-        return False
+        return False, False
     low_acc = clean.lower()
+    blocked_stop = False
     if low_acc in FR_ACCENTED_STOP:
-        return False
-    # Only compare against unaccented French stopwords if the token has NO combining marks
+        if not ignore_stop:
+            return False, True
+        blocked_stop = True
     has_diac = any(unicodedata.category(c) == "Mn" for c in unicodedata.normalize("NFD", low_acc))
     if not has_diac and low_acc in FR_PLAIN_STOP:
-        return False
+        if not ignore_stop:
+            return False, True
+        blocked_stop = True
     plain = strip_diacritics(clean).lower()
     if plain.startswith(FR_ELISION_PREFIXES):
-        return False
+        return False, False
     if len(plain) >= 6 and plain.endswith(("er", "ir", "re", "ment", "tion", "eur", "eux", "ique", "able")):
-        return False
+        return False, False
     if not re.match(r"^[a-z'\-]{1,9}$", plain):
-        return False
+        return False, False
     if re.search(r"[bdgjqxw]{2}", plain):
-        return False
-    # Strip internal hyphen/stray OCR dot/prime for shape check
+        return False, False
     shape = plain.replace("-", "")
     if shape in {"mg", "ng", "m", "n"}:
-        return True
-    # Allow Rey apostrophe in aspiration position + common OCR variants (e.g. mǧ, oing, ä, ōn, ponn)
+        return True, blocked_stop
     if shape.endswith("nn"):
         shape = shape[:-1]
     if shape.startswith("t'") and shape[2:] in {"i", "e", "a", "o", "u"}:
-        return True
+        return True, blocked_stop
     if re.match(r"^(?:tch'|t'ch|t'j|t's|ts'|tch|tj|ts|tz|ch|gn|ng|p'|t'|k'|[ptkmnlfvshywjrcz])?[aeiouy]{1,4}(?:ng|[mnptck])?$", shape):
-        # Reject plain French tokens ending in r/z/s/b/d or starting with b/d/g/r/q/x/z when unaccented
         if shape.startswith(("b", "d", "q", "r", "x")) and not has_diac:
-            return False
+            return False, False
         if shape.startswith("g") and not shape.startswith(("gn",)):
-            return False
+            return False, False
         if shape.endswith(("b", "d", "f", "h", "j", "l", "r", "s", "v", "w", "x", "z")):
-            return False
-        return True
+            return False, False
+        return True, blocked_stop
+    return False, False
+
+def is_rey_syllable_token(tok: str, allow_upper: bool = False) -> bool:
+    ok, _ = _is_rey_syl_core(tok, allow_upper=allow_upper, ignore_stop=False)
+    return ok
+
+def _stopword_matches_char_phonology(
+    tok: str,
+    ch: str,
+    tsv_1926_hpp: dict[str, list[str]] | None,
+    mx_hpp: dict[str, list[str]] | None,
+) -> bool:
+    base, _ = rey_syl_to_hpp_rule(tok)
+    if not base:
+        return False
+    r_on, r_rm = _hpp_onset_rime(base)
+    r_co = _hpp_coda_key(base)
+    cands: list[str] = []
+    if tsv_1926_hpp:
+        cands.extend(tsv_1926_hpp.get(ch, []))
+    if mx_hpp:
+        cands.extend(re.sub(r"\*.*$", "", x) for x in mx_hpp.get(ch, []))
+    for c in cands:
+        cb, _ = _split_hpp_bt(c)
+        if cb == base or _is_close_ocr_base(base, cb, is_headword=False):
+            return True
+        c_on, c_rm = _hpp_onset_rime(cb)
+        if r_on == c_on and _hpp_coda_key(cb) == r_co and (r_rm[:1] == c_rm[:1]):
+            return True
     return False
 
+def _tok_could_be_rey_lookahead(tok: str) -> bool:
+    if re.match(r"^[1-9]$", tok.strip(".,;:·•")):
+        return True
+    parts = _split_hyphenated_rey_tok(tok)
+    if parts:
+        return all(_is_rey_syl_core(p, ignore_stop=True)[0] for p in parts)
+    ok, blocked_stop = _is_rey_syl_core(tok, ignore_stop=False)
+    if ok:
+        return True
+    return blocked_stop and _clean_tok_keep_acc(tok).lower() in {"le", "la", "si", "se", "en", "on", "ni", "ma", "sa", "ta"}
+
 def _is_parenthetical_rey_group(tokens: list[str], start: int) -> int | None:
-    """If tokens[start:] starts with a short parenthetical Rey alternate like `(ou hí)` or `(mǧ oí)`,
-    return the inclusive end index; otherwise return None."""
+    """If tokens[start:] starts with a short parenthetical Rey alternate like `(ou hí)`, `(mǧ oí)`,
+    `(pour nî)`, `(vulg. ýt chīn)`, or `(ou 別 poun)`, return the inclusive end index; otherwise None."""
     if start >= len(tokens) or not tokens[start].startswith("("):
         return None
     end = None
@@ -878,13 +991,21 @@ def _is_parenthetical_rey_group(tokens: list[str], start: int) -> int | None:
         return None
     for k, it in enumerate(inner_toks):
         low = _clean_tok_keep_acc(it).lower()
-        if low == "ou":
+        if k == 0 and low in {"ou", "pour", "vulg", "vulg.", "p", "p."}:
+            continue
+        if low == "ou" or HAN_RE.fullmatch(it):
             continue
         if not is_rey_syllable_token(it, allow_upper=(k == 0 and False)):
             return None
     return end
 
-def extract_rom_and_gloss(rest: str, expected_syls: int | None = None) -> tuple[str, str]:
+def extract_rom_and_gloss(
+    rest: str,
+    expected_syls: int | None = None,
+    han_chars: list[str] | None = None,
+    tsv_1926_hpp: dict[str, list[str]] | None = None,
+    mx_hpp: dict[str, list[str]] | None = None,
+) -> tuple[str, str]:
     rest = rest.strip()
     if not rest:
         return "", ""
@@ -896,21 +1017,34 @@ def extract_rom_and_gloss(rest: str, expected_syls: int | None = None) -> tuple[
     i = 0
     while i < len(tokens):
         tok = tokens[i]
+        # Skip stray OCR tone digits like `ke͘ 5`, `le͘ 2` when still short of expected syllables
+        if (
+            expected_syls is not None
+            and counted_syls < expected_syls
+            and i > 0
+            and re.match(r"^[1-9]$", tok.strip(".,;:·•"))
+            and i + 1 < len(tokens)
+            and _tok_could_be_rey_lookahead(tokens[i + 1])
+        ):
+            i += 1
+            continue
+
         clean = _clean_tok_keep_acc(tok)
         if not clean:
             i += 1
             continue
         low_acc = clean.lower()
 
-        # Parenthetical Rey alternate/etymology: `(ou hí)`, `(ou chǔt ê·)`, `(mǧ oí)`
-        if i > 0 and tok.startswith("("):
+        # Parenthetical Rey alternate/etymology: `(ou hí)`, `(ou chǔt ê·)`, `(mǧ oí)`, `(pour nî)`, `(vulg. ...)`
+        if tok.startswith("(") and (i > 0 or (expected_syls is not None and counted_syls < expected_syls)):
             pend = _is_parenthetical_rey_group(tokens, i)
             if pend is not None:
                 rom_toks.extend(tokens[i : pend + 1])
                 i = pend + 1
                 continue
-            gloss_idx = i
-            break
+            if i > 0:
+                gloss_idx = i
+                break
 
         # Inline alternate syntax: `ou <ReySyl>` (e.g. `fât ou pôt moing`, `yt ké ou yt tchâc äng`)
         if i > 0 and low_acc == "ou" and i + 1 < len(tokens) and is_rey_syllable_token(tokens[i + 1]):
@@ -926,11 +1060,74 @@ def extract_rom_and_gloss(rest: str, expected_syls: int | None = None) -> tuple[
             gloss_idx = i
             break
 
-        if not is_rey_syllable_token(tok, allow_upper=(i == 0)):
-            if i == 0:
-                gloss_idx = 0
+        # Hyphenated 2-syllable Rey tokens (e.g. `p'êt-le͘`, `tèn-ê·`, `ts'ā-le͘`, `têt-le͘`)
+        hy_parts = _split_hyphenated_rey_tok(tok)
+        if hy_parts and all(_is_rey_syl_core(p, allow_upper=(i == 0 and k == 0), ignore_stop=True)[0] for k, p in enumerate(hy_parts)):
+            if expected_syls is None or counted_syls + len(hy_parts) <= expected_syls + 1 or ou_skip_budget > 0:
+                rom_toks.append(tok)
+                if ou_skip_budget > 0:
+                    ou_skip_budget -= len(hy_parts)
+                else:
+                    counted_syls += len(hy_parts)
+                i += 1
+                continue
+
+        # Leading `'` on OCR-garbled syllable like `'moŭt` when still short of expected syllables
+        if (
+            expected_syls is not None
+            and counted_syls < expected_syls
+            and tok.startswith("'")
+            and len(tok) >= 3
+            and not tok.lower().startswith(FR_ELISION_PREFIXES)
+            and _is_rey_syl_core(tok[1:], allow_upper=(i == 0), ignore_stop=False)[0]
+        ):
+            rom_toks.append(tok[1:])
+            if ou_skip_budget > 0:
+                ou_skip_budget -= 1
             else:
-                gloss_idx = i
+                counted_syls += 1
+            i += 1
+            continue
+
+        # OCR-split aspirated onset token (`t' eou` -> `t'eou`, `ts' iaô` -> `ts'iaô`, `k ōn` -> `kōn`)
+        if (
+            expected_syls is not None
+            and counted_syls < expected_syls
+            and re.match(r"^(?:tch'|ts'|p'|t'|k'|t|p|k|ts)$", tok.replace("’", "'"), re.I)
+            and i + 1 < len(tokens)
+            and _is_rey_syl_core(tok + tokens[i + 1], allow_upper=(i == 0), ignore_stop=True)[0]
+        ):
+            rom_toks.append(tok + tokens[i + 1])
+            if ou_skip_budget > 0:
+                ou_skip_budget -= 1
+            else:
+                counted_syls += 1
+            i += 2
+            continue
+
+        ok, blocked_stop = _is_rey_syl_core(tok, allow_upper=(i == 0), ignore_stop=False)
+        if not ok:
+            # Phonology-guided stopword bypass when we still owe expected syllables
+            if blocked_stop and expected_syls is not None and counted_syls < expected_syls:
+                if low_acc in {"pour", "dans", "avec", "sans", "chez", "entre", "sous", "comme", "apres", "après", "avant", "vers", "par", "sur", "est", "sont", "avoir", "faire", "aller", "plus", "tout", "tous", "tres", "très", "bien", "mal", "trop", "peu", "qui", "que", "quoi", "dont", "car", "mais", "donc", "oui", "non", "elle", "elles", "ils", "nous", "vous", "ce", "cette", "ces", "mon", "ton", "son", "des", "du", "un", "une", "de", "et"}:
+                    gloss_idx = i
+                    break
+                nxt_is_rey = (i + 1 < len(tokens)) and _tok_could_be_rey_lookahead(tokens[i + 1])
+                ph_ok = False
+                if han_chars and counted_syls < len(han_chars):
+                    ph_ok = _stopword_matches_char_phonology(tok, han_chars[counted_syls], tsv_1926_hpp, mx_hpp)
+                # Avoid consuming obvious French clause starters like `il n'`, `le <fr>`, `les <fr>`
+                nxt_raw = tokens[i + 1].lower() if i + 1 < len(tokens) else ""
+                is_fr_starter = (low_acc in {"il", "elle", "ils", "on"} and nxt_raw.startswith(("n'", "ne", "est", "s'", "a ", "y"))) or (low_acc == "les" and not nxt_is_rey)
+                if (ph_ok or nxt_is_rey) and not is_fr_starter:
+                    rom_toks.append(tok)
+                    if ou_skip_budget > 0:
+                        ou_skip_budget -= 1
+                    else:
+                        counted_syls += 1
+                    i += 1
+                    continue
+            gloss_idx = i
             break
 
         rom_toks.append(tok)
@@ -940,7 +1137,6 @@ def extract_rom_and_gloss(rest: str, expected_syls: int | None = None) -> tuple[
             counted_syls += 1
 
         # End romanization after punctuation-terminated token only when followed by capitalized French gloss
-        # (and not when we clearly still owe syllables before `ou` or before finishing expected_syls).
         if tok.endswith((",", ".", ";", ":")):
             if i + 1 < len(tokens):
                 nxt_clean = _clean_tok_keep_acc(tokens[i + 1])
@@ -949,6 +1145,10 @@ def extract_rom_and_gloss(rest: str, expected_syls: int | None = None) -> tuple[
                     break
         i += 1
 
+    # Also skip trailing stray OCR digit right before the French gloss when exact syllable count is met
+    while gloss_idx < len(tokens) and expected_syls is not None and counted_syls >= expected_syls and re.match(r"^[1-9]$", tokens[gloss_idx].strip(".,;:·•")):
+        gloss_idx += 1
+
     rom_raw = " ".join(rom_toks).strip(" ,;.")
     gloss_raw = " ".join(tokens[gloss_idx:]).strip()
     return rom_raw, gloss_raw
@@ -956,9 +1156,11 @@ def extract_rom_and_gloss(rest: str, expected_syls: int | None = None) -> tuple[
 def split_headword_rom_gloss(rest: str) -> tuple[str, str, list[str]]:
     """Extracts (V. ...) cross-refs BEFORE splitting romanization from French gloss."""
     cross_refs: list[str] = []
+    # Strip leading IDS glyph decomposition fragments like `⿱𠂟目 k’ón. Regarder...`
+    cleaned_rest = re.sub(r"^[\u2ff0-\u2fff" + HAN_CHAR_CLS + r"]{1,6}\s+(?=[A-Za-zÀ-ÿ])", "", rest.strip())
     m = re.match(
         r"^([A-Za-zÀ-ÿ'’`·\s,\-]{1,36}?)(?:\s*\.\s*|\s+)((?:\(\s*V[.,][^)]*\)\s*[.,]?\s*)+)(.*)$",
-        rest.strip(),
+        cleaned_rest,
     )
     if m:
         rom_raw = m.group(1).strip(" ,;.")
@@ -972,7 +1174,7 @@ def split_headword_rom_gloss(rest: str) -> tuple[str, str, list[str]]:
     # Handle `<Rom1>[, <Rom2>] <CapFrenchGloss>` with or without period right after romanization
     m_dot = re.match(
         r"^([A-Za-zÀ-ÿ'’`\-]{1,10}(?:\s*,\s*[A-Za-zÀ-ÿ'’`\-]{1,10}){0,2})\.\s*(.*)$",
-        rest.strip(),
+        cleaned_rest,
     )
     if m_dot:
         rom_raw = m_dot.group(1).strip(" ,;.")
@@ -980,13 +1182,13 @@ def split_headword_rom_gloss(rest: str) -> tuple[str, str, list[str]]:
     else:
         m_cap = re.match(
             r"^([A-Za-zÀ-ÿ'’`\-]{1,10}(?:\s*,\s*[A-Za-zÀ-ÿ'’`\-]{1,10}){0,2})\s+([A-ZÂÀÁÄÃĀĂÉÈÊËÍÌÎÏÓÒÔÖÕÚÙÛÜ].*)$",
-            rest.strip(),
+            cleaned_rest,
         )
         if m_cap:
             rom_raw = m_cap.group(1).strip(" ,;.")
             gloss_raw = m_cap.group(2).strip()
         else:
-            rom_raw, gloss_raw = extract_rom_and_gloss(rest)
+            rom_raw, gloss_raw = extract_rom_and_gloss(cleaned_rest)
     for xm in CROSS_REF_RE.finditer(gloss_raw):
         val = xm.group(1).strip(" .")
         if val not in cross_refs:
@@ -1029,6 +1231,8 @@ def parse_subentry_segments(
     hw: dict[str, object],
     scan: int,
     book_page: int | None,
+    tsv_1926_hpp: dict[str, list[str]] | None = None,
+    mx_hpp: dict[str, list[str]] | None = None,
 ) -> list[dict[str, object]]:
     s, init_flags = normalize_ditto_line(line)
     if not s or not (HAN_RE.search(s) or "|" in s):
@@ -1056,10 +1260,8 @@ def parse_subentry_segments(
     parsed_triples: list[tuple[str, str, str, list[str]]] = []
     for ch_s in parts:
         flags = list(init_flags)
-        # Paired variant line: `一個 ou 一隻罌 yt ké ou yt tchâc äng ...`
-        # or `畫 (ou 打花押) vǎc (ou) tà fā âp ...`
         m_pair = re.match(
-            rf"^([{HAN_CHAR_CLS}|]+)\s+\(?ou\)?\s+([{HAN_CHAR_CLS}|]+)\)?\s+([A-Za-zÀ-ÿ'’`].*)$",
+            rf"^([{HAN_CHAR_CLS}|]+)\s+\(?ou\)?\s+([{HAN_CHAR_CLS}|]+)\)?\s+([A-Za-zÀ-ÿ'’`Ṣṝṅǰḫṗǧṡſẕṕṯꝝ(].*)$",
             ch_s,
             re.I,
         )
@@ -1069,7 +1271,11 @@ def parse_subentry_segments(
             rest_pair = m_pair.group(3)
             cap1 = len(re.findall(rf"[|{HAN_CHAR_CLS}]", h1))
             cap2 = len(re.findall(rf"[|{HAN_CHAR_CLS}]", h2))
-            rom_all, gloss_all = extract_rom_and_gloss(rest_pair, expected_syls=max(cap1, cap2) + 1)
+            h1_exp = HAN_RE.findall(h1.replace("|", hw_char) if hw_char != "?" else h1)
+            rom_all, gloss_all = extract_rom_and_gloss(
+                rest_pair, expected_syls=max(cap1, cap2) + 1,
+                han_chars=h1_exp, tsv_1926_hpp=tsv_1926_hpp, mx_hpp=mx_hpp,
+            )
             ou_split = re.split(r"\s+\(?ou\)?\s+", rom_all, maxsplit=1, flags=re.I)
             if len(ou_split) == 2:
                 r1, r2 = ou_split[0].strip(" ,;."), ou_split[1].strip(" ,;.")
@@ -1079,7 +1285,7 @@ def parse_subentry_segments(
                     parsed_triples.append((h2, r2, gloss_all, flags + ["paired_variant"]))
                 continue
 
-        m = re.match(rf"^([|{HAN_CHAR_CLS}\s·・]+?)\s*([A-Za-zÀ-ÿ'’`].*)$", ch_s)
+        m = re.match(rf"^([|{HAN_CHAR_CLS}\s·・]+?)\s*([A-Za-zÀ-ÿ'’`Ṣṝṅǰḫṗǧṡſẕṕṯꝝ(].*)$", ch_s)
         if not m:
             continue
         hak_raw = re.sub(r"\s+", "", m.group(1)).strip("·・")
@@ -1087,7 +1293,11 @@ def parse_subentry_segments(
             continue
         han_or_pipe = len(re.findall(rf"[|{HAN_CHAR_CLS}]", hak_raw))
         expected_syls = han_or_pipe if "|" in hak_raw else (han_or_pipe + 1 if 1 <= han_or_pipe <= 4 else han_or_pipe)
-        rom_raw, gloss_raw = extract_rom_and_gloss(m.group(2), expected_syls=expected_syls)
+        h_chars_for_align = HAN_RE.findall(hak_raw.replace("|", hw_char) if hw_char != "?" else hak_raw)
+        rom_raw, gloss_raw = extract_rom_and_gloss(
+            m.group(2), expected_syls=expected_syls,
+            han_chars=h_chars_for_align, tsv_1926_hpp=tsv_1926_hpp, mx_hpp=mx_hpp,
+        )
         if not rom_raw or rom_raw.lower().strip("() ") in {"ou", "pour"}:
             continue
         parsed_triples.append((hak_raw, rom_raw, gloss_raw, flags))
@@ -1152,6 +1362,62 @@ def is_pure_variant_hw_line(rest: str) -> bool:
         rem = rem[vm.end():].strip()
     return rem == ""
 
+def load_corrections(path: Path | None) -> tuple[list[tuple[str, re.Pattern[str], str]], dict[tuple[str, int, str, int], dict[str, str]]]:
+    """Load optional corrections.tsv:
+      kind=char_syl_ocr: wrong_char, pattern=hpp_syl_regex, to_val=correct_char
+      kind=entry_patch:  key=title|sense_idx|sub_kind|sub_idx (sub_kind in sense|ex|litEx), field=h|r|g, to_val=...
+    """
+    char_rules: list[tuple[str, re.Pattern[str], str]] = []
+    entry_patches: dict[tuple[str, int, str, int], dict[str, str]] = defaultdict(dict)
+    if not path or not path.exists():
+        return char_rules, entry_patches
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        if not raw.strip() or raw.startswith("#"):
+            continue
+        parts = raw.split("\t")
+        if parts[0] == "kind":
+            continue
+        if len(parts) < 6:
+            continue
+        kind, key, field, _from_val, to_val, pat = parts[0].strip(), parts[1].strip(), parts[2].strip(), parts[3], parts[4], parts[5].strip()
+        if kind == "char_syl_ocr" and len(key) == 1 and to_val.strip():
+            char_rules.append((key, re.compile(pat or r".*"), to_val.strip()))
+        elif kind == "entry_patch" and field in {"h", "r", "g"}:
+            kparts = key.split("|")
+            if len(kparts) == 4:
+                title, si_s, skind, idx_s = kparts
+                entry_patches[(title, int(si_s), skind, int(idx_s))][field] = to_val
+    return char_rules, entry_patches
+
+
+def apply_char_syl_corrections(
+    hak: str,
+    hpp: str,
+    char_rules: list[tuple[str, re.Pattern[str], str]],
+) -> tuple[str, bool]:
+    if not char_rules or not hak or not hpp:
+        return hak, False
+    han_chars = HAN_RE.findall(hak)
+    first_alt = hpp.split("/")[0].strip()
+    syls = [x for x in first_alt.split() if x]
+    if len(han_chars) != len(syls) or len(han_chars) == 0:
+        return hak, False
+    changed = False
+    new_han = list(han_chars)
+    for idx, (ch, sy) in enumerate(zip(han_chars, syls)):
+        for wrong_ch, sy_re, corr_ch in char_rules:
+            if ch == wrong_ch and sy_re.match(sy):
+                new_han[idx] = corr_ch
+                changed = True
+                break
+    if not changed:
+        return hak, False
+    # Reconstruct preserving any non-Han punctuation
+    it = iter(new_han)
+    rebuilt = HAN_RE.sub(lambda _m: next(it), hak)
+    return rebuilt, True
+
+
 def main() -> None:
     global MD_PATH, UNIHAN_IRG, TSV_1926, CORE_CHARS_PATH, OPENHAKKA_DATA, HIST_LEX_DIR, OUT_DIR
     ap = argparse.ArgumentParser(description="Parse Rey (1926) OCR Markdown and emit structured H++ bundle.")
@@ -1160,9 +1426,13 @@ def main() -> None:
     ap.add_argument("--tsv1926", required=True, type=Path, help="Path to 1926綜合.tsv")
     ap.add_argument("--core-chars", required=True, type=Path, help="Path to OpenHakka core_chars.json")
     ap.add_argument("--search-dir", type=Path, default=None, help="Optional dir containing search_core.json/search_extended.json/review_queue.json")
+    ap.add_argument("--corrections", type=Path, default=None, help="Optional corrections.tsv for char_syl_ocr and entry_patch rules")
     ap.add_argument("--out-dir", type=Path, default=Path("data/rey1926"), help="Output directory for rey1926.json.gz, ocr_issues.jsonl.gz, stats.json")
     ap.add_argument("--export-shards-dir", type=Path, default=None, help="Optional dir to also write 256 FNV-1a shards (x000..x255.json)")
     args = ap.parse_args()
+    char_rules, entry_patches = load_corrections(args.corrections)
+    if char_rules or entry_patches:
+        print(f"Loaded corrections: {len(char_rules)} char_syl_ocr rules, {len(entry_patches)} entry_patch targets")
 
     MD_PATH = args.md
     UNIHAN_IRG = args.unihan
@@ -1345,7 +1615,7 @@ def main() -> None:
                 # Guard: bare-rad match must actually begin with uppercase Rey romanization
                 if not re.match(r"^[A-ZÂÀÁÄÃĀĂÉÈÊËÍÌÎÏÓÒÔÖÕÚÙÛÜ]", rest):
                     if current_hw is not None:
-                        subentries.extend(parse_subentry_segments(line, current_hw, scan, book_page))
+                        subentries.extend(parse_subentry_segments(line, current_hw, scan, book_page, tsv_1926_hpp, mx_hpp))
                     continue
             else:
                 assert miss_m is not None
@@ -1423,7 +1693,7 @@ def main() -> None:
                 else:
                     current_hw["gloss_raw"] = (str(current_hw["gloss_raw"]) + " " + line).strip()
             else:
-                subentries.extend(parse_subentry_segments(line, current_hw, scan, book_page))
+                subentries.extend(parse_subentry_segments(line, current_hw, scan, book_page, tsv_1926_hpp, mx_hpp))
 
     # Write JSONL files
     def write_jsonl(path: Path, rows: list[dict[str, object]]) -> None:
@@ -1469,8 +1739,12 @@ def main() -> None:
             if s["register"] == "colloquial" and str(s["gloss_raw"]).strip():
                 sh = str(s["hak_expanded"])
                 sr = str(s["rom_raw"])
-                ex_obj: dict[str, object] = {"h": sh, "r": sr, "g": str(s["gloss_raw"])}
                 shpp = rey_phrase_to_hpp(sh, sr, False, tsv_1926_hpp, mx_hpp)
+                sh_corr, chg = apply_char_syl_corrections(sh, shpp, char_rules)
+                if chg:
+                    sh = sh_corr
+                    shpp = rey_phrase_to_hpp(sh, sr, False, tsv_1926_hpp, mx_hpp)
+                ex_obj: dict[str, object] = {"h": sh, "r": sr, "g": str(s["gloss_raw"])}
                 if shpp:
                     ex_obj["hpp"] = shpp
                 col_ex.append(ex_obj)
@@ -1481,13 +1755,17 @@ def main() -> None:
             if s["register"] == "literary" and str(s["gloss_raw"]).strip():
                 sh = str(s["hak_expanded"])
                 sr = str(s["rom_raw"])
+                shpp = rey_phrase_to_hpp(sh, sr, False, tsv_1926_hpp, mx_hpp)
+                sh_corr, chg = apply_char_syl_corrections(sh, shpp, char_rules)
+                if chg:
+                    sh = sh_corr
+                    shpp = rey_phrase_to_hpp(sh, sr, False, tsv_1926_hpp, mx_hpp)
                 lx_obj: dict[str, object] = {
                     "h": sh,
                     "r": sr,
                     "g": str(s["gloss_raw"]),
                     **({"c": list(s["citation_tags"])} if s["citation_tags"] else {}),
                 }
-                shpp = rey_phrase_to_hpp(sh, sr, False, tsv_1926_hpp, mx_hpp)
                 if shpp:
                     lx_obj["hpp"] = shpp
                 lit_all.append(lx_obj)
@@ -1519,8 +1797,12 @@ def main() -> None:
         pg = s["book_page"]
         hak_exp = str(s["hak_expanded"])
         hpp_w = rey_phrase_to_hpp(hak_exp, rom, False, tsv_1926_hpp, mx_hpp)
+        hak_corr, chg_w = apply_char_syl_corrections(hak_exp, hpp_w, char_rules)
+        if chg_w:
+            hak_exp = hak_corr
+            hpp_w = rey_phrase_to_hpp(hak_exp, rom, False, tsv_1926_hpp, mx_hpp)
         target_keys = [hak_exp]
-        for k in s["hak_modern_keys"]:  # type: ignore[union-attr]
+        for k in generate_modern_keys(hak_exp):
             ks = str(k)
             if ks != hak_exp and ks in oh_word_grade:
                 target_keys.append(ks)
@@ -1541,20 +1823,90 @@ def main() -> None:
     # Write self-describing single gzip-9 release bundle + ocr_issues.jsonl.gz
     all_titles = sorted(set(char_senses.keys()) | set(word_senses.keys()))
     entries_out: dict[str, list[dict[str, object]]] = {}
-    buckets: list[dict[str, object]] = [{} for _ in range(NUM_BUCKETS)]
     for title in all_titles:
         senses = char_senses.get(title) if len(title) == 1 else word_senses.get(title)
         if not senses:
             continue
-        trimmed = senses[:6]
-        entries_out[title] = trimmed
+        entries_out[title] = senses[:6]
+
+    # Apply targeted entry_patch corrections (Layer 3 verified fixes)
+    applied_patches = 0
+    if entry_patches:
+        pending_moves: list[tuple[str, int, str, dict[str, object]]] = []
+        drop_indices: dict[str, set[int]] = defaultdict(set)
+        for (p_title, p_si, p_kind, p_idx), p_fields in entry_patches.items():
+            slist = entries_out.get(p_title)
+            if not slist or p_si >= len(slist):
+                continue
+            target_obj: dict[str, object] | None = None
+            if p_kind == "sense":
+                target_obj = slist[p_si]
+            elif p_kind in {"ex", "litEx"}:
+                sub_l = slist[p_si].get(p_kind)
+                if isinstance(sub_l, list) and p_idx < len(sub_l):
+                    target_obj = sub_l[p_idx]
+            if target_obj is None:
+                continue
+            # Handle compound headword rename by re-keying the sense (never put "h" on sense!)
+            if p_kind == "sense" and "h" in p_fields and len(p_title) >= 2:
+                new_title = str(p_fields["h"]).strip()
+                if "r" in p_fields:
+                    target_obj["r"] = p_fields["r"]
+                if "g" in p_fields:
+                    target_obj["g"] = p_fields["g"]
+                if new_title and new_title != p_title:
+                    new_hpp = rey_phrase_to_hpp(new_title, str(target_obj.get("r", "")), False, tsv_1926_hpp, mx_hpp)
+                    if new_hpp:
+                        target_obj["hpp"] = new_hpp
+                    pending_moves.append((p_title, p_si, new_title, dict(target_obj)))
+                    drop_indices[p_title].add(p_si)
+                    applied_patches += 1
+                    continue
+                if "r" in p_fields:
+                    new_hpp = rey_phrase_to_hpp(p_title, str(target_obj.get("r", "")), False, tsv_1926_hpp, mx_hpp)
+                    if new_hpp:
+                        target_obj["hpp"] = new_hpp
+                applied_patches += 1
+                continue
+
+            recalc = False
+            for fld, val in p_fields.items():
+                target_obj[fld] = val
+                if fld in {"h", "r"}:
+                    recalc = True
+            if recalc:
+                is_hw_p = (p_kind == "sense" and len(p_title) == 1)
+                h_for_hpp = p_title if p_kind == "sense" else str(target_obj.get("h", ""))
+                r_for_hpp = str(target_obj.get("r", ""))
+                new_hpp = rey_phrase_to_hpp(h_for_hpp, r_for_hpp, is_hw_p, tsv_1926_hpp, mx_hpp)
+                if new_hpp:
+                    target_obj["hpp"] = new_hpp
+            applied_patches += 1
+
+        # Remove renamed compound senses & insert under their corrected headword
+        for old_t, idxs in drop_indices.items():
+            kept = [s for i_s, s in enumerate(entries_out[old_t]) if i_s not in idxs]
+            if kept:
+                entries_out[old_t] = kept
+            else:
+                del entries_out[old_t]
+        for _old_t, _si, new_t, s_obj in pending_moves:
+            dest = entries_out.setdefault(new_t, [])
+            rg = (str(s_obj.get("r", "")).lower(), str(s_obj.get("g", "")).lower())
+            if not any((str(x.get("r", "")).lower(), str(x.get("g", "")).lower()) == rg for x in dest):
+                if len(dest) < 6:
+                    dest.append(s_obj)
+        print(f"Applied {applied_patches} entry_patch corrections (renamed {len(pending_moves)} compound senses)")
+
+    buckets: list[dict[str, object]] = [{} for _ in range(NUM_BUCKETS)]
+    for title, trimmed in entries_out.items():
         buckets[fnv1a_bucket(title)][title] = {
             "title": title,
             "sources": [{"src": "rey1926", "senses": trimmed}],
         }
 
     bundle_bytes = json.dumps(
-        {"source": "rey1926", "version": "0.1.0", "entries": entries_out},
+        {"source": "rey1926", "version": "0.3.0", "entries": entries_out},
         ensure_ascii=False,
         separators=(",", ":"),
     ).encode("utf-8")

@@ -1,0 +1,1811 @@
+kind	key	field	from_val	to_val	pattern	note
+char_syl_ocr	噌	h	噌	噲	^voi[0-9]+$	OCR confusion 噌/噲 (137x, voi5)
+char_syl_ocr	刈	h	刈	人	^ngin[0-9]+$	OCR confusion 刈/人 (58x, ngin2)
+char_syl_ocr	淰	h	淰	年	^nian[0-9]+$	OCR confusion 淰/年 (37x, nian2)
+char_syl_ocr	亍	h	亍	嘴	^zhoi[0-9]+$	OCR confusion 亍/嘴 (36x, zhoi5)
+char_syl_ocr	女	h	女	入	^ngib[0-9]+$	OCR confusion 女/入 (32x, ngib8)
+char_syl_ocr	扐	h	扐	魚	^ng[0-9]+$	OCR confusion 扐/魚 (32x, ng2/ng1)
+char_syl_ocr	氏	h	氏	知	^di[0-9]+$	OCR confusion 氏/知 (31x, di1)
+char_syl_ocr	衕	h	衕	術	^shud[0-9]+$	OCR confusion 衕/術 (24x, shud8)
+char_syl_ocr	僧	h	僧	價	^ga[0-9]+$	OCR confusion 僧/價 (24x, ga5)
+char_syl_ocr	鳥	h	鳥	烏	^vu[0-9]+$	OCR confusion 鳥/烏 (24x, vu1)
+char_syl_ocr	禾	h	禾	穀	^gug[0-9]+$	OCR confusion 禾/穀 (22x, gug8)
+char_syl_ocr	喑	h	喑	暗	^am[0-9]+$	OCR confusion 喑/暗 (25x, am5)
+char_syl_ocr	皿	h	皿	血	^hied[0-9]+$	OCR confusion 皿/血 (17x, hied7)
+char_syl_ocr	唰	h	唰	縮	^sug[0-9]+$	OCR confusion 唰/縮 (15x, sug7)
+char_syl_ocr	誠	h	誠	誡	^giai[0-9]+$	OCR confusion 誠/誡 (15x, giai5)
+char_syl_ocr	眴	h	眴	穴	^hied[0-9]+$	OCR confusion 眴/穴 (13x, hied8)
+char_syl_ocr	田	h	田	吂	^mang[0-9]+$	OCR confusion 田/吂 (13x, mang2/mang5)
+char_syl_ocr	萊	h	萊	菜	^coi[0-9]+$	OCR confusion 萊/菜 (13x, coi5)
+char_syl_ocr	孔	h	孔	乳	^nen[0-9]+$	OCR confusion 孔/乳 (13x, nen5)
+char_syl_ocr	忒	h	忒	心	^sim[0-9]+$	OCR confusion 忒/心 (12x, sim1)
+char_syl_ocr	刓	h	刓	分	^bun[0-9]+$	OCR confusion 刓/分 (Rey 18,4 bun1)
+char_syl_ocr	刿	h	刿	分	^bun[0-9]+$	OCR confusion 刿/分 (Rey 18,4 bun1)
+char_syl_ocr	刐	h	刐	分	^bun[0-9]+$	OCR confusion 刐/分 (Rey 18,4 bun1)
+entry_patch	㩜|1|ex|0	h	㩜老蠏寵	㩜老蠏竉		ocr3b:寵→竉(lung2, 洞)
+entry_patch	㩜|1|ex|5	g	un taël plus trois foūn. (Voir	un taël plus trois foūn. (Voir 零 lâng.)		dsh:shard_1:L30854
+entry_patch	㩜|1|ex|5	h	一㩜零三	一兩零三		dsh:shard_1:L30854
+entry_patch	㩜老蠏寵|0|sense|0	h	㩜老蠏寵	㩜老蠏竉		ocr3b:寵→竉(lung2, 洞)
+entry_patch	一㩜零三|0|sense|0	g	un taël plus trois foūn. (Voir	un taël plus trois foūn. (Voir 零 lâng.)		dsh:shard_1:L30854
+entry_patch	一㩜零三|0|sense|0	h	一㩜零三	一兩零三		dsh:shard_1:L30854
+entry_patch	一乘轎|0|sense|0	g	(plus vulgairement	(plus vulgairement 一頂轎 ýt tàng k'iaó) un palanquin.		dsh:shard_2:L3287
+entry_patch	一刺針|0|sense|0	h	一刺針	刺一針		ocr3b:調序，音義作刺一針
+entry_patch	一劈刀|0|sense|0	h	一劈刀	劈一刀		ocr3b:調序，音義作劈一刀
+entry_patch	一半夜|0|sense|0	h	一半夜	下半夜		ocr3b:一→下(ha5, 下半夜)
+entry_patch	一問房|0|sense|0	h	一問房	一間房		ocr3b:問→間(gian1, 房間)
+entry_patch	一圍棚板|0|sense|0	g	dix pieds car-	dix pieds carrés de planches à planchéier: unité de mesure pour les planches.		dsh:shard_3:L44667
+entry_patch	一局棋|1|sense|0	g	un jeu d’échecs, disposition des pièces d’un jeu sur l’échiquier. (Voir	un jeu d’échecs, disposition des pièces d’un jeu sur l’échiquier. (Voir 棋 k’î).		dsh:shard_4:L20984
+entry_patch	一杖筆|0|sense|0	h	一杖筆	一枝筆		ocr3b:杖→枝(gi1, 一枝筆)
+entry_patch	一跡|0|sense|0	h	一跡	痕跡		ocr3b:一→痕(hen5,痕跡)
+entry_patch	一鑽枝|0|sense|0	h	一鑽枝	一枝鑽		ocr3b:鑽枝→枝鑽(量詞+鑽)
+entry_patch	一隻雞|0|sense|0	g	une	une poule.		dsh:shard_1:L15357
+entry_patch	丈|0|ex|3	g	(ailleurs	(ailleurs 倡明老 tch'ōng mìn laò) beau-père (père de l'époux).		dsh:shard_2:L59484
+entry_patch	丈|0|ex|3	h	丈八老	丈人老		ocr3b:八→人(ngin3,丈人老)
+entry_patch	丈八老|0|sense|0	g	(ailleurs	(ailleurs 倡明老 tch'ōng mìn laò) beau-père (père de l'époux).		dsh:shard_2:L59484
+entry_patch	丈八老|0|sense|0	h	丈八老	丈人老		ocr3b:八→人(ngin3,丈人老)
+entry_patch	三入|0|sense|0	h	三入	三八		ocr3b:入→八(bad7,三八)
+entry_patch	三分銀|0|sense|0	g	les trois dixièmes du	les trois dixièmes du 錢 ts'iên.		dsh:shard_4:L8256
+entry_patch	三綱五常|0|sense|0	g	les trois règles et les cinq vertus cardinales (voir	les trois règles et les cinq vertus cardinales (voir 常 chông).		dsh:shard_1:L24065
+entry_patch	三魂七魄|0|sense|0	g	les trois principes supérieurs et les sept principes inférieurs de l'âme. (V.	les trois principes supérieurs et les sept principes inférieurs de l'âme. (V. 魂 foûn.)		dsh:shard_2:L44299
+entry_patch	上|0|ex|2	h	水上	上水		ocr3b:水上→上水(音序倒)
+entry_patch	上府落狀|0|sense|0	h	上府落狀	下府落狀		ocr3b:上→下(ha1,下府)
+entry_patch	上沾|0|sense|0	h	上沾	上釉		ocr3b:沾→釉(iu5,上釉)
+entry_patch	上薄|0|sense|0	h	上薄	上簿		ocr3b:薄→簿(pu1,上簿)
+entry_patch	上迎下講|0|sense|0	h	上迎下講	上迎下請		ocr3b:講→請(ciang3,受請)
+entry_patch	下帳|0|sense|0	h	下帳	帳下		ocr3b:下帳→帳下(音序倒)
+entry_patch	下船|0|sense|0	g	descendre en bateau, embarquer. (On dit aussi	descendre en bateau, embarquer. (On dit aussi 上 | chōng chôn monter en bateau, embarquer, et 下 | hā chôn descendre de bateau, débarquer, quand il s'agit des vapeurs qui sont plus haut que la berge.)		dsh:shard_3:L3766
+entry_patch	不講不醫|0|sense|0	h	不講不醫	不請不醫		ocr3b:講→請(ciang3, 不請不醫)
+entry_patch	且|0|ex|0	h	當且貴	富且貴		ocr3b:當→富(fu5, 富且貴)
+entry_patch	中|0|ex|5	h	鎖匙放在樸上個桌中拖隔內	鎖匙放在樓上個桌中拖隔內		ocr3b:樸→樓(leu2, 樓上)
+entry_patch	中|1|ex|4	g	(kị (gần (devenir licencier.	devenir licencier.		dsh:shard_4:L60965
+entry_patch	中|1|ex|4	h	舉人	中舉人		dsh:shard_4:L60965
+entry_patch	中|1|ex|4	r	(chống	tchoúng kí gnìn		dsh:shard_4:L60965
+entry_patch	主周|0|sense|0	h	主周	主固		ocr3b:周→固(gu5, 主固=堅固)
+entry_patch	主犇|0|sense|0	h	主犇	主力		ocr3b:犇→力(lid8,主力)
+entry_patch	主義|0|sense|0	g	terme désignant les théo-	terme désignant les théories, systèmes, esprits, etc.		dsh:shard_1:L9472
+entry_patch	主過主意|0|sense|0	h	主過主意	立過主意		ocr3b:主→立(lib8,立過主意)
+entry_patch	乍|0|litEx|1	h	其榮如蒔花暫生而十萎也	其榮如蒔花暫生而乍萎也		ocr3b:十→乍(za5,乍萎)
+entry_patch	乘|1|ex|0	g	(plus vulgairement	(plus vulgairement 一頂轎 ýt tàng k'iaó) un palanquin.		dsh:shard_2:L3287
+entry_patch	乳菇|0|sense|0	g	pis, téton, mamelle. (Voir	pis, téton, mamelle. (Voir 乳 nén.)		dsh:shard_2:L24740
+entry_patch	二|0|ex|3	h	筩二回	第二回		ocr3b:筩→第(ti5,第二回)
+entry_patch	亍|0|ex|0	g	擘開	擘開 | pâc hoí tchoí 打開 | tà hoī tchoí ouvrir la bouche.		dsh:shard_3:L58671
+entry_patch	亍|0|ex|1	g	擘開	ouvrir la bouche.		dsh:shard_4:L58671
+entry_patch	亍|0|ex|2	g	hoí tchoí	ouvrir la bouche.		dsh:shard_1:L58670
+entry_patch	亍|0|ex|2	h	亍	擘開嘴		dsh:shard_1:L58670
+entry_patch	亍|0|ex|2	r	pâc	pâc hoí tchoí		dsh:shard_1:L58670
+entry_patch	交|2|ex|3	h	搣盬交米	搣鹽交米		ocr3b:盬→鹽(iam5,鹽)
+entry_patch	交|2|ex|5	h	交膂	交膥		ocr3b:膂→膥(chun1,蛋)
+entry_patch	交友|0|sense|0	g	lier	lier amitié		dsh:shard_2:L79242
+entry_patch	交明接友|0|sense|0	h	交明接友	交朋接友		ocr3b:明→朋(pen2,交朋)
+entry_patch	交膂|0|sense|0	h	交膂	交膥		ocr3b:膂→膥(chun1,蛋)
+entry_patch	享|0|ex|2	h	入裡學租彀好享用三年	入裡學租穀好享用三年		ocr3b:彀→穀(gug8,稻穀)
+entry_patch	亭漢|0|sense|0	h	亭漢	好漢		ocr3b:亭→好(ho5,好漢)
+entry_patch	人家單溥|0|sense|0	h	人家單溥	人家單薄		ocr3b:溥→薄(pog8,單薄)
+entry_patch	人該椴死|0|sense|0	h	人該椴死	人該當死		ocr3b:椴→當(dong1,該當)
+entry_patch	今|0|ex|0	h	今畫	今晝		ocr3b:畫→晝(zhu5,今晝)
+entry_patch	今畫|0|sense|0	h	今畫	今晝		ocr3b:畫→晝(zhu5,今晝)
+entry_patch	他|0|ex|2	h	他動	他力		ocr3b:動→力(lid7, 外力)
+entry_patch	他|0|ex|4	h	馬過橋磧他响	馬過橋滴噠响		ocr3b:磧→滴、他→噠(蹄聲)
+entry_patch	他動|0|sense|0	h	他動	他力		ocr3b:動→力(lid7, 外力)
+entry_patch	付|0|litEx|0	h	吾主將我靈魂付牝於爾手	吾主將我靈魂付託於爾手		ocr3b:牝→託(tog7, 付託)
+entry_patch	仙|0|ex|1	h	入仙	八仙		ocr3b:入→八(bad7, 八仙)
+entry_patch	仝媳|0|sense|0	h	仝媳	令媳		ocr3b:仝→令(lin5, 令媳)
+entry_patch	仟|0|ex|0	h	仟作	仵作		ocr3b:仟→仵(ng1, 仵作驗屍官)
+entry_patch	仟|0|ex|1	h	仟界	女界		ocr3b:仟→女(ng1, 女界)
+entry_patch	仟|0|ex|3	h	不論男仟儕儕都去得	不論男女儕儕都去得		ocr3b:仟→女(ng1, 男女)
+entry_patch	仟|0|ex|4	h	子仟	子女		ocr3b:仟→女(ngi3, 子女)
+entry_patch	仟|0|ex|5	h	你有幾多個子仟	你有幾多個子女		ocr3b:仟→女(ng1, 子女)
+entry_patch	仟人多嘴|0|sense|0	h	仟人多嘴	女人多嘴		ocr3b:仟→女(ng1, 女人多嘴)
+entry_patch	仟作|0|sense|0	h	仟作	仵作		ocr3b:仟→仵(ng1, 仵作驗屍官)
+entry_patch	仟作男權|0|sense|0	h	仟作男權	女作男權		ocr3b:仟→女(ng1, 女作男權)
+entry_patch	仟妝|0|sense|0	h	仟妝	女妝		ocr3b:仟→女(ng1, 女妝)
+entry_patch	仟家頭|0|sense|0	h	仟家頭	女家頭		ocr3b:仟→女(ng1, 女家頭)
+entry_patch	仟敎友|0|sense|0	h	仟敎友	女敎友		ocr3b:仟→女(ng, 女教友)
+entry_patch	仟會吏|0|sense|0	h	仟會吏	女會吏		ocr3b:仟→女(ng, 女會吏)
+entry_patch	仟界|0|sense|0	h	仟界	女界		ocr3b:仟→女(ng1, 女界)
+entry_patch	仟色|0|sense|0	h	仟色	女色		ocr3b:仟→女(ng, 女色)
+entry_patch	仰起頭|0|sense|0	h	仰起頭	昂起頭		ocr3b:仰→昂(ngong1, 昂頭)
+entry_patch	任|2|ex|2	h	神父有責任刖佢	神父有責任分佢		ocr3b:刖→分(bun1, 分佢)
+entry_patch	伎|1|litEx|0	h	若亞士聽信伎臣之阿諛逢迎	若亞士聽信佞臣之阿諛逢迎		ocr3b:伎→佞(nin5, 佞臣)
+entry_patch	伎|1|litEx|1	h	國君輕信諂伎	國君輕信諂佞		ocr3b:伎→佞(nin5, 諂佞)
+entry_patch	伏|0|ex|4	h	壓伏私憂偏情	壓伏私欲偏情		ocr3b:憂→欲(iug8, 私欲)
+entry_patch	休或|0|sense|0	h	休或	休戚		ocr3b:或→戚(cid7, 休戚)
+entry_patch	伯老|0|sense|0	h	伯老	老伯		ocr3b:字序作老伯(lau bag)
+entry_patch	伸|1|ex|4	h	脚伸唔·直	脚伸唔·出		ocr3b:直→出(chud8, 伸唔出)
+entry_patch	似|0|ex|2	h	你盡子唔像似你	你孻子唔像似你		ocr3b:盡→孻(lai5, 孻子)
+entry_patch	佇|0|litEx|0	h	佇立己夂	佇立已久		ocr3b:己→已、夂→久(已久)
+entry_patch	何|0|ex|0	h	何八	何人		ocr3b:八→人(ngin3, 何人)
+entry_patch	何八|0|sense|0	h	何八	何人		ocr3b:八→人(ngin3, 何人)
+entry_patch	佛手柑|0|sense|0	g	orange "main de	orange "main de Bouddha (ou 五爪櫞 ng tsào yân citron "main de Bouddha").		dsh:shard_4:L14153
+entry_patch	作揖|1|sense|0	g	faire cette salutation. (On'dit plus vulgairement	faire cette salutation. (On'dit plus vulgairement 唱喏 tch'óng yā 執喏 tchîþ yā ).		dsh:shard_1:L80158
+entry_patch	作燒|0|sense|0	g	avoir un	avoir un échauffement, avoir la fièvre.		dsh:shard_2:L2285
+entry_patch	作踐人|0|sense|0	g	traiter quelqu'un avec mépris. (Cf.	traiter quelqu'un avec mépris. (Cf. 賤 ts'ién.)		dsh:shard_3:L71111
+entry_patch	你星|0|sense|0	g	les cinq planètes: Mercure, Vénus, Mars, Jupiter, Saturne qui correspondent et portent le nom des	les cinq planètes: Mercure, Vénus, Mars, Jupiter, Saturne qui correspondent et portent le nom des | 行 ng̃ hóng cinq éléments 金,木,水,火,土, kīm, moūc, chouì, fò, l'ouì le métal, le bois, l'eau, le feu, la terre.		dsh:shard_4:L41132
+entry_patch	你星|0|sense|0	h	你星	五星		dsh:shard_4:L41132
+entry_patch	你甘麼願|0|sense|0	h	你甘麼願	你甘願麼		ocr3b:麼願倒置(甘願麼)
+entry_patch	你肚饑麼|0|sense|0	g	R.	avez-vous faim ? R. non.		dsh:shard_1:L39662
+entry_patch	你那個輩|0|sense|0	g	de quelle généra-	de quelle génération (lancêtre) êtes-vous?		dsh:shard_2:L46040
+entry_patch	佢|0|ex|2	h	佢衫刐人偷走	佢衫分人偷走		ocr3b:刐→分(分人被動)
+entry_patch	佢所話個|0|sense|0	h	佢所話個	你所話個		ocr3b:佢→你(ngi2, 你所說)
+entry_patch	使|1|ex|0	h	使匕	使臣		ocr3b:匕→臣(shin5, 使臣)
+entry_patch	使匕|0|sense|0	h	使匕	使臣		ocr3b:匕→臣(shin5, 使臣)
+entry_patch	來噲|0|sense|0	h	來噲	來往		ocr3b:噲→往(vong1, 來往)
+entry_patch	來噲人|0|sense|0	h	來噲人	來往人		ocr3b:噲→往(vong1, 來往人)
+entry_patch	侎|0|ex|3	h	侎阿笏頭蓬去裡	侎阿簕頭蓬去裡		ocr3b:笏→簕(ned8, 刺)
+entry_patch	侯|1|ex|0	h	侯候	俟候		ocr3b:侯→俟(sii5, 等候)
+entry_patch	侯|1|litEx|0	h	侯弟子入城取餉	俟弟子入城取餉		ocr3b:侯→俟(sii5, 等候)
+entry_patch	侯|1|litEx|1	h	我靈乎且稍侯乎	我靈乎且稍俟乎		ocr3b:侯→俟(sii5, 稍等)
+entry_patch	侯候|0|sense|0	h	侯候	俟候		ocr3b:侯→俟(sii5, 等候)
+entry_patch	係|0|litEx|2	h	用絲條係腰	用絲絛係腰		ocr3b:條→絛(tau1, 絲絛)
+entry_patch	係湯|0|sense|0	h	係湯	煲湯		ocr3b:係→煲(bo1, 煲湯)
+entry_patch	保甲|0|sense|0	g	maire de	maire de village.		dsh:shard_4:L45173
+entry_patch	俱|0|litEx|1	h	第行必兩入俱也	第行必兩人俱也		ocr3b:入→人(ngin5, 兩人)
+entry_patch	俸牙|0|sense|0	h	俸牙	像牙		ocr3b:俸→像(siong5, 象牙)
+entry_patch	倍|0|sense|0	g	Tourner le dos; quitter, abandonner; opposé, contraire; ré-	Tourner le dos; quitter, abandonner; opposé, contraire; résister. (V. 背 poé. p'oi) Vulgaire, bas. Double, doubler, augmenter.		dsh:shard_1:L46381
+entry_patch	倒輔|0|sense|0	h	倒輔	倒轉		ocr3b:輔→轉(zhon3，倒轉)
+entry_patch	倖|0|ex|0	g	par bonheur. Employé comme	par bonheur. Employé comme 幸 hén.		dsh:shard_2:L11137
+entry_patch	借陪倒|0|sense|0	h	借陪倒	借唔倒		ocr3b:陪→唔(m1，借唔倒)
+entry_patch	倨|0|litEx|0	h	驕倨者隨處皆驚懼矣	傲倨者隨處皆驚懼矣		ocr3b:驕→傲(ngau5，傲倨)
+entry_patch	假忐|0|sense|0	h	假忐	假心		ocr3b:忐→心(sum2，假心)
+entry_patch	假莧茱|0|sense|0	h	假莧茱	假莧菜		ocr3b:茱→菜(coi5，假莧菜)
+entry_patch	做得|3|sense|0	g	oui.	oui, cela est possible, c'est convenable.		dsh:shard_3:L72636
+entry_patch	做惡終|0|sense|0	g	faire une mauvaise	faire une mauvaise mort.		dsh:shard_4:L43717
+entry_patch	做生理|2|sense|0	g	Voir	Voir 理 lī.		dsh:shard_1:L76677
+entry_patch	停要|0|sense|0	h	停要	停妥		ocr3b:要→妥(to3，停妥)
+entry_patch	偶|0|ex|3	h	隹偶	佳偶		ocr3b:隹→佳(ga1，佳偶)
+entry_patch	偷嫩|0|sense|0	h	偷嫩	偷嫽		ocr3b:嫩→嫽(liau5，偷嫽)
+entry_patch	傑茶|0|sense|0	h	傑茶	煲茶		ocr3b:煲音bo1，煮茶之義
+entry_patch	傞|1|ex|0	h	婆傞	婆娑		ocr3b:傞→娑(so1,婆娑)
+entry_patch	傞|1|ex|1	h	坐婆傞	坐婆娑		ocr3b:傞→娑(so1,婆娑)
+entry_patch	傞|1|litEx|0	h	日月如傞	日月如梭		ocr3b:傞→梭(so1,日月如梭)
+entry_patch	傲唔起|0|sense|0	h	傲唔起	做唔起		ocr3b:傲→做(zo5,做唔起)
+entry_patch	傳染癲哥|0|sense|0	h	傳染癲哥	傳染癩哥		ocr3b:癲→癩(lai1,癩哥病)
+entry_patch	傷人個臉|0|sense|0	g	déshonorer, humilier. (Voir	déshonorer, humilier. (Voir 面 mién.)		dsh:shard_3:L33076
+entry_patch	僯|0|sense|0	g	Avoir honte. àn lìn koún correspond à l’expression vulgaire: que tu es bête! gnì tsioȗc ngā lìn tu m’embêtes (litt. tu me piques le membre). gnì ts’iōn ngā lìn tu m’agaces (litt. tu me suces la verge). lìn maō voe͘ 5 tch’ŏc fò les poils de ma verge vont prendre feu (pour exprimer une grande colère). tsoī maō voe͘ 5 tch’ŏc fò les poils de ma verge vont prendre feu (pour exprimer une grande colère). gnì naí ngā lìn mĝ hô tu ne pourras rien contre moi (litt. tu ne pourras pas mê	Avoir honte. àn lìn koún correspond à l’expression vulgaire: que tu es bête! gnì tsioȗc ngā lìn tu m’embêtes (litt. tu me piques le membre). gnì ts’iōn ngā lìn tu m’agaces (litt. tu me suces la verge). lìn maō voe͘ 5 tch’ŏc fò les poils de ma verge vont prendre feu (pour exprimer une grande colère). tsoī maō voe͘ 5 tch’ŏc fò les poils de ma verge vont prendre feu (pour exprimer une grande colère). gnì naí ngā lìn mĝ hô tu ne pourras rien contre moi (litt. tu ne pourras pas même supporter la force de mon membre).		dsh:shard_4:L33985
+entry_patch	儘殼|0|sense|0	h	儘殼	儘夠		ocr3b:殼→夠(geu5,足夠)
+entry_patch	元|0|ex|5	h	元孑	元子		ocr3b:孑→子(zii3,長子)
+entry_patch	元孑|0|sense|0	h	元孑	元子		ocr3b:孑→子(zii3,長子)
+entry_patch	先理|0|sense|0	g	(pour	(pour 生理 sēn lī) commerce (V. 生 sēn).		dsh:shard_2:L52349
+entry_patch	先生|2|sense|0	g	maître, mon-	maître, monsieur (V. 生 sāng).		dsh:shard_3:L52336
+entry_patch	克苦|1|sense|0	g	se forcer, se vaincre. (Voir	se forcer, se vaincre. (Voir 克 k’ȇt.)		dsh:shard_4:L25213
+entry_patch	兕首|0|sense|0	h	兕首	兇首		ocr3b:兕→兇(hiung1,兇首)
+entry_patch	入仙|0|sense|0	h	入仙	八仙		ocr3b:入→八(bad7, 八仙)
+entry_patch	入口貸|0|sense|0	h	入口貸	入口貨		ocr3b:貸→貨(fo5,入口貨)
+entry_patch	入夾|0|sense|0	h	入夾	八夾		ocr3b:入→八(bad7, 八夾棺)
+entry_patch	入皆當死|0|sense|0	h	入皆當死	人皆當死		ocr3b:入→人(ngin5, 人皆當死)
+entry_patch	入籍|0|sense|0	g	être mis au nombre des ha	être mis au nombre des habitants d'une localité.		dsh:shard_1:L53609
+entry_patch	入萋|0|sense|0	h	入萋	入數		ocr3b:萋→數(sii5, 入數記賬)
+entry_patch	入黃泥靄|0|sense|0	h	入黃泥靄	入黃泥窿		ocr3b:靄→窿(lung5, 黃泥窿穴)
+entry_patch	內務部|1|sense|0	g	ministère de l'in-	ministère de l'intérieur.		dsh:shard_2:L75592
+entry_patch	兩儀|0|sense|0	g	le ciel et la terre; les deux symboles — et — — qui entrent dans la composition des	le ciel et la terre; les deux symboles — et — — qui entrent dans la composition des 卦 kouá.		dsh:shard_1:L9223
+entry_patch	兩摺|0|sense|0	h	兩摺	摺兩		ocr3b:兩摺→摺兩(zhab7 leong3)
+entry_patch	兩耳墮肩|0|sense|0	h	兩耳墮肩	兩耳垂肩		ocr3b:墮→垂(chui5, 垂肩)
+entry_patch	兵兵撥撥|0|sense|0	h	兵兵撥撥	乒乒撥撥		ocr3b:兵→乒(bid8, 乒乒撥撥)
+entry_patch	兵兵跳|0|sense|0	h	兵兵跳	乒乒跳		ocr3b:兵→乒(bid8, 乒乒跳)
+entry_patch	兼|1|ex|0	h	兼兼行	掂掂行		ocr3b:兼→掂(diam1, 掂掂行慢走)
+entry_patch	兼|1|ex|1	h	佢行得十分兼	佢行得十分掂		ocr3b:兼→掂(diam1, 行得十分掂)
+entry_patch	兼|1|ex|2	h	兼兼食	掂掂食		ocr3b:兼→掂(diam1, 掂掂食慢吃)
+entry_patch	兼|1|ex|3	h	坐兼阿子	坐掂阿子		ocr3b:兼→掂(diam1, 坐掂阿子)
+entry_patch	兼|1|ex|4	h	兼鞋	掂鞋		ocr3b:兼→掂(diam1, 掂鞋加底)
+entry_patch	兼|1|ex|5	h	鞋唔曾兼正	鞋唔曾掂正		ocr3b:兼→掂(diam1, 掂正鞋底)
+entry_patch	兼兼行|0|sense|0	h	兼兼行	掂掂行		ocr3b:兼→掂(diam1, 掂掂行慢走)
+entry_patch	兼兼食|0|sense|0	h	兼兼食	掂掂食		ocr3b:兼→掂(diam1, 掂掂食慢吃)
+entry_patch	兼鞋|0|sense|0	h	兼鞋	掂鞋		ocr3b:兼→掂(diam1, 掂鞋加底)
+entry_patch	内入|0|sense|0	h	内入	内人		ocr3b:入→人(ngin2，內人=妻)
+entry_patch	再|0|ex|2	g	tu ne	tu ne sais pas, étudie de nouveau.		dsh:shard_4:L67646
+entry_patch	冗|0|litEx|1	h	其間事甚緊冗	其間事甚繁冗		ocr3b:緊→繁(fan2，繁冗)
+entry_patch	准|0|ex|2	h	天主晤准我兜人扯一枚針唔起	天主唔准我兜人扯一枚針唔起		ocr3b:晤→唔(m1，否定)
+entry_patch	凋|0|ex|0	h	凋做	凋弊		ocr3b:做→弊(bi5，凋弊)
+entry_patch	凋做|0|sense|0	h	凋做	凋弊		ocr3b:做→弊(bi5，凋弊)
+entry_patch	凝|1|ex|3	h	錶麼壤單單係油凝帛裡	錶麼壞單單係油凝帛裡		ocr3b:壤→壞(fai5，壞了)
+entry_patch	凝鋼|0|sense|0	g	(terme technique	(terme technique 焠 | ts’ouí kóng) tremper l’acier.		dsh:shard_1:L24354
+entry_patch	凳|0|ex|3	g	haut marche-	haut marche-pied pour atteindre quelque chose.		dsh:shard_2:L61499
+entry_patch	凹|0|ex|1	g	le pli du jarret ( aûtrement dit	le pli du jarret (aûtrement dit 脚滑 kiôc vāt); la courbure de la plante du pied.		dsh:shard_3:L1511
+entry_patch	凹|0|ex|3	g	le pli du bras (antrement	le pli du bras (antrement dit 毛滑 choù vǎt ) ; le creux de la main.		dsh:shard_4:L1512
+entry_patch	凹|0|ex|4	h	毛滑	手滑		ocr3b:毛→手(shu3，手滑)
+entry_patch	凹必硯|0|sense|0	h	凹必硯	凹心硯		ocr3b:必→心(sim3，凹心硯)
+entry_patch	出一張紙|0|sense|0	g	d	donner un écrit.		dsh:shard_1:L64102
+entry_patch	出女平安|0|sense|0	h	出女平安	出入平安		ocr3b:女→入(ngiub8，出入平安)
+entry_patch	出州|0|sense|0	g	(ou 下 | hā tchou ou	(ou 下 | hā tchou ou 上 | chōng tchōu selon qu'il faille monter ou descendre), aller à la préfecture.		dsh:shard_2:L59585
+entry_patch	出邊背|0|sense|0	h	出邊背	山邊背		ocr3b:出→山(san1，山邊背)
+entry_patch	分丙|0|sense|0	h	分丙	分內		ocr3b:丙→內(nuu5，分內)
+entry_patch	分乎|0|sense|0	h	分乎	分手		ocr3b:乎→手(shu3，分手)
+entry_patch	刈|0|ex|1	h	放刈火來炙	放刈火來灸		ocr3b:炙→灸(giu5，艾灸)
+entry_patch	刑訓|0|sense|0	h	刑訓	刑訊		ocr3b:訓→訊(sin3，刑訊)
+entry_patch	刑鬼搇倒|0|sense|0	h	刑鬼搇倒	分鬼搇倒		ocr3b:刑→分(bun1，被鬼壓)
+entry_patch	列佢醫壞|0|sense|0	h	列佢醫壞	分佢醫壞		ocr3b:列→分(bun1，被／給他醫壞)
+entry_patch	初勝|0|sense|0	h	初勝	初十		ocr3b:勝→十(shib7，初十)
+entry_patch	删|0|ex|1	g	boîter, ne	boîter, ne pouvoir avancer, tourner, se mouvoir en rond.		dsh:shard_3:L49979
+entry_patch	利害|1|sense|0	g	violent, daugereux etc. (Voir	violent, daugereux etc. (Voir 害 hoí).		dsh:shard_1:L32184
+entry_patch	利市|2|sense|0	g	(sous entendu	(sous entendu 紙 tjè papier) papier porte-bonheur; se dit des papiers ajourés et ornés de dorure, que les païens collent au dessus de leur porte.		dsh:shard_2:L32194
+entry_patch	刪兜我|0|sense|0	h	刪兜我	分兜我		ocr3b:刪→分(bun1，分兜我)
+entry_patch	制我|0|sense|0	h	制我	制裁		ocr3b:我→裁(cai1，制裁)
+entry_patch	刺|1|ex|3	h	刺行	行刺		ocr3b:刺行倒置，正為行刺(hang2 cii5)
+entry_patch	刺行|0|sense|0	h	刺行	行刺		ocr3b:刺行倒置，正為行刺(hang2 cii5)
+entry_patch	劃|0|ex|0	h	刪鉛筆劃倒眼	分鉛筆劃倒眼		ocr3b:刪→分(bun1，被)
+entry_patch	劈|1|ex|3	h	一劈刀	劈一刀		ocr3b:調序，音義作劈一刀
+entry_patch	力首|0|sense|0	h	力首	刀首		ocr3b:力→刀(dau1, 操刀者)
+entry_patch	功勞|1|sense|0	g	action méritoire. (voir	action méritoire. (voir 功 koūng)		dsh:shard_4:L30320
+entry_patch	動員令|0|sense|0	g	ordre de mobilisa-	ordre de mobilisation.		dsh:shard_1:L66835
+entry_patch	勝|1|ex|5	h	勝個人	十個人		ocr3b:勝→十(shib7, 十個人)
+entry_patch	勝|1|litEx|2	h	領聖體有勝麽益處	領聖體有什麽益處		ocr3b:勝→什(shib7, 什麽益處)
+entry_patch	勝中取一|0|sense|0	h	勝中取一	十中取一		ocr3b:勝→十(shib8, 十中取一)
+entry_patch	勝二宮|0|sense|0	h	勝二宮	十二宮		ocr3b:勝→十(shib8, 十二宮)
+entry_patch	勝個人|0|sense|0	h	勝個人	十個人		ocr3b:勝→十(shib7, 十個人)
+entry_patch	勝全|0|sense|0	h	勝全	十全		ocr3b:勝→十(shib7, 十全)
+entry_patch	勝分|0|sense|0	h	勝分	十分		ocr3b:勝→十(shib8, 十分)
+entry_patch	勝分好|0|sense|0	h	勝分好	十分好		ocr3b:勝→十(shib7, 十分好)
+entry_patch	勝分熱|0|sense|0	h	勝分熱	十分熱		ocr3b:勝→十(shib8, 十分熱)
+entry_patch	勝字架|0|sense|0	h	勝字架	十字架		ocr3b:勝→十(shib7, 十字架)
+entry_patch	勝字花科|0|sense|0	h	勝字花科	十字花科		ocr3b:勝→十(shib8, 十字花科)
+entry_patch	勝字街|0|sense|0	h	勝字街	十字街		ocr3b:勝→十(shib8, 十字街)
+entry_patch	勝幾個|0|sense|0	h	勝幾個	十幾個		ocr3b:勝→十(shib7, 十幾個)
+entry_patch	勝物|0|sense|0	h	勝物	什物		ocr3b:勝→什(shib8, 什物)
+entry_patch	勝長|0|sense|0	h	勝長	十長		ocr3b:勝→十(shib8, 十長)
+entry_patch	勝麼人|0|sense|0	h	勝麼人	什麼人		ocr3b:勝→什(shib8, 什麼人)
+entry_patch	包|0|ex|1	h	包褰	包裹		ocr3b:褰→裹(guo3, 包裹)
+entry_patch	包褰|0|sense|0	h	包褰	包裹		ocr3b:褰→裹(guo3, 包裹)
+entry_patch	化胎|0|sense|0	g	arrière-cour de	arrière-cour des maisons chinoises.		dsh:shard_2:L5400
+entry_patch	十二支|0|sense|0	g	地 | t'í tjē les douze caractères horaires. (V.	地 | t'í tjē les douze caractères horaires. (V. 干 kōn)		dsh:shard_4:L63946
+entry_patch	十曜|0|sense|0	h	十曜	土曜		ocr3b:十→土(tu3, 土曜=星期六)
+entry_patch	十然發病|0|sense|0	h	十然發病	斗然發病		ocr3b:十→斗(deu3, 斗然=突然)
+entry_patch	卅|0|sense|0	g	Contraction de	Contraction de 三 + sām chīp trente.		dsh:shard_1:L50327
+entry_patch	午踹踏禾|0|sense|0	h	午踹踏禾	牛踹踏禾		ocr3b:午→牛(niu2, 水牛踏禾)
+entry_patch	博古通今|0|sense|0	g	réunir toute	réunir toute science du présent et du passé.		dsh:shard_3:L48285
+entry_patch	卜堂|0|sense|0	h	卜堂	上堂		ocr3b:卜→上(shong1, 上堂去衙門)
+entry_patch	占|0|litEx|0	h	常占見吉而得凶	常見占吉而得凶		ocr3b:占見→見占，音義乙正
+entry_patch	厚顏之人|0|sense|0	g	homme sans vergogne (plus vulg.	homme sans vergogne (plus vulg. 面皮坋 mién p'i p'oun).		dsh:shard_4:L42514
+entry_patch	原罪之罰|0|sense|0	g	la p	la peine du péché originel.		dsh:shard_1:L6046
+entry_patch	參謹院|0|sense|0	h	參謹院	參議院		ocr3b:謹→議(ngi5, 參議院)
+entry_patch	叉呌叉笑|0|sense|0	h	叉呌叉笑	又呌又笑		ocr3b:叉→又(iu5, 又…又…)
+entry_patch	友|0|ex|0	h	明友	朋友		ocr3b:明→朋(pen2, 朋友)
+entry_patch	友|0|ex|5	g	lier	lier amitié.		dsh:shard_2:L79241
+entry_patch	反胃|0|sense|0	g	avoir des renvois, envie de vomir. (On dit aussi	avoir des renvois, envie de vomir. (On dit aussi 翻 胃 fān ví.)		dsh:shard_3:L5807
+entry_patch	反贖|0|sense|0	h	反贖	反讀		ocr3b:贖→讀(tug8, 反讀復習)
+entry_patch	叒|0|ex|0	h	今囗使去拖叒來去	今吂使去拖叒來去		ocr3b:囗→吂(mang2, 還沒)
+entry_patch	取薪曰|0|sense|0	h	取薪曰	取薪臼		ocr3b:曰→臼(kiu1, 心臼)
+entry_patch	受承察業|0|sense|0	h	受承察業	受承家業		ocr3b:察→家(ga1, 家業)
+entry_patch	受晤得|0|sense|0	h	受晤得	受唔得		ocr3b:晤→唔(mu2, 唔得)
+entry_patch	叙|0|ex|3	h	叙遞	叙述		ocr3b:遞→述(shud7, 敘述)
+entry_patch	叙遞|0|sense|0	h	叙遞	叙述		ocr3b:遞→述(shud7, 敘述)
+entry_patch	右柱|0|sense|0	h	右柱	石柱		ocr3b:右→石(shag8, 石柱)
+entry_patch	合|1|ex|4	h	你個猪肉合倒唔殼秤	你個猪肉合倒唔夠秤		ocr3b:殼→夠(geu5, 唔夠秤)
+entry_patch	合婚|0|sense|0	g	rapprocher les huits carac-	rapprocher les huits caractères (voir 八 pât) de chacun des deux fiancés et les comparer ensemble pour voir s'ils se conviennent entre eux.		dsh:shard_4:L8318
+entry_patch	同|0|ex|2	g	habiter la même chambre; terme poli pour désigner l'acte conju-	habiter la même chambre; terme poli pour désigner l'acte conjugal.		dsh:shard_1:L66863
+entry_patch	同室|0|sense|0	g	(vulg.	(vulg. 同 房 t'oũng fông) cohabitation, se rendre le devoir marital.		dsh:shard_2:L3542
+entry_patch	同房|1|sense|0	g	habiter la même chambre; terme poli pour désigner l'acte conju-	habiter la même chambre; terme poli pour désigner l'acte conjugal.		dsh:shard_1:L66863
+entry_patch	同捭|0|sense|0	g	de la	de la même branche, de la même categorie.		dsh:shard_3:L44514
+entry_patch	同治|0|sense|0	g	(1862) qui est	(1862) qui est 載淳 tsai choún s'écrit 載湻.		dsh:shard_4:L75118
+entry_patch	名|0|litEx|0	h	大主不無可名	天主本無可名		ocr3b:大→天、不→本(音義合)
+entry_patch	吞金簿死|0|sense|0	h	吞金簿死	吞金箔死		ocr3b:簿→箔(pog7, 金箔)
+entry_patch	吟|0|ex|0	h	陣吟	呻吟		ocr3b:陣→呻(shin1, 呻吟)
+entry_patch	吵|0|ex|1	h	細人子吵闊	細人子吵鬧		ocr3b:闊→鬧(nau5, 吵鬧)
+entry_patch	吻|0|ex|3	g	leurs dé-	leurs dépositions ne s'accordaient pas. (Marc. XIV: 56.)		dsh:shard_4:L75988
+entry_patch	吻|0|ex|3	h	證不吻令	證不吻合		ocr3b:令→合(hab8, 吻合)
+entry_patch	呆|1|ex|4	h	人有精有呆海有底有有	人有精有呆海有底有冇		ocr3b:有→冇(形近，無底)
+entry_patch	呵|2|ex|0	g	(pour	(pour 在那里 ts'aí naí lǔ) où?		dsh:shard_2:L12995
+entry_patch	呵那里|0|sense|0	g	(pour	(pour 在那里 ts'aí naí lǔ) où?		dsh:shard_2:L12995
+entry_patch	咁虔誠|0|sense|0	g	comme vous êtes dévot! (parole de politesse adressée entre païens quand ils rencontrent quelqu'un allant à la pagode; synonyme de l'expression chrétienne	comme vous êtes dévot! (parole de politesse adressée entre païens quand ils rencontrent quelqu'un allant à la pagode; synonyme de l'expression chrétienne 熱心 gnět sim).		dsh:shard_4:L3217
+entry_patch	和|3|ex|5	h	和倘頡	和尚頭		ocr3b:倘→尚，頡→頭(和尚頭)
+entry_patch	和倘頡|0|sense|0	h	和倘頡	和尚頭		ocr3b:倘→尚，頡→頭(和尚頭)
+entry_patch	和聲|0|sense|0	g	union des voix, accom-	union des voix, accompagner un chant.		dsh:shard_1:L6726
+entry_patch	哈|2|ex|0	g	rire aux éclats (vulgairement hō hō t'aí siaó voir	rire aux éclats (vulgairement hō hō t'aí siaó voir 訶 hō).		dsh:shard_2:L10909
+entry_patch	哈哈大笑|0|sense|0	g	rire aux éclats (vulgairement hō hō t'aí siaó voir	rire aux éclats (vulgairement hō hō t'aí siaó voir 訶 hō).		dsh:shard_2:L10909
+entry_patch	哨|0|ex|1	h	哨巡	巡哨		ocr3b:音序應為巡哨，義巡邏
+entry_patch	哨巡|0|sense|0	h	哨巡	巡哨		ocr3b:音序應為巡哨，義巡邏
+entry_patch	哺|0|ex|0	g	celle qui met la nourriture dans la bouche de l'enfant, la mère, l'épouse. (V.	celle qui met la nourriture dans la bouche de l'enfant, la mère, l'épouse. (V. 姑娘 koū niông).		dsh:shard_3:L48831
+entry_patch	哺娘|0|sense|0	g	celle qui met la nourriture dans la bouche de l'enfant, la mère, l'épouse. (V.	celle qui met la nourriture dans la bouche de l'enfant, la mère, l'épouse. (V. 姑娘 koū niông).		dsh:shard_3:L48831
+entry_patch	唐山|1|sense|0	g	le pays montagneux de	le pays montagneux de Chine : la Chine.		dsh:shard_1:L65366
+entry_patch	唔係|1|sense|0	g	suivi de	suivi de 就 ts'ioú veut dire ou bien... ou bien.		dsh:shard_2:L11034
+entry_patch	唔堪椴|0|sense|0	h	唔堪椴	唔堪當		ocr3b:椴→當(dong1，堪當)
+entry_patch	唔敢椴|0|sense|0	h	唔敢椴	唔敢當		ocr3b:椴→當(dong1，敢當)
+entry_patch	唔殼秤|0|sense|0	h	唔殼秤	唔夠秤		ocr3b:殼→夠(geu5，不夠秤)
+entry_patch	唔殼食|0|sense|0	h	唔殼食	唔夠食		ocr3b:殼→夠(geu5，不夠食)
+entry_patch	唔識見但|0|sense|0	h	唔識見但	唔識見佢		ocr3b:但→佢(gi5, 第三人稱)
+entry_patch	唾|0|ex|3	h	吞啻下我唾帛裡	吞唔下我唾帛裡		ocr3b:啻→唔(m1, 吞唔下)
+entry_patch	唾|0|litEx|0	h	唾皿自乾	唾面自乾		ocr3b:皿→面(mien5, 唾面自乾)
+entry_patch	啊啊笑|0|sense|0	h	啊啊笑	呵呵笑		ocr3b:啊→呵(ho1, 呵呵笑)
+entry_patch	啊軟|0|sense|0	h	啊軟	呵軟		ocr3b:啊→呵(ho1, 呵氣使軟)
+entry_patch	啣|0|ex|0	h	草蜢啣啣响	草蜢唧唧响		ocr3b:啣→唧(zid8, 唧唧響)
+entry_patch	啣|0|ex|2	h	啣啣鼠	唧唧鼠		ocr3b:啣→唧(zid8, 擬聲)
+entry_patch	啣|0|ex|3	h	瓦底下有蝠婆啣啣响	瓦底下有蝠婆唧唧响		ocr3b:啣→唧(zid8, 蝙蝠叫聲)
+entry_patch	啣啣鼠|0|sense|0	h	啣啣鼠	唧唧鼠		ocr3b:啣→唧(zid8, 擬聲)
+entry_patch	嗇|0|ex|0	h	客嗇	吝嗇		ocr3b:客→吝(lin5, 吝嗇)
+entry_patch	嗇|0|litEx|0	h	客嗇無情	吝嗇無情		ocr3b:客→吝(nin5, 吝嗇)
+entry_patch	嗑|1|ex|0	h	狗食骨頭嗑嗑响	狗食骨頭咋咋响		ocr3b:嗑→咋(zag8, 象聲)
+entry_patch	嗑|1|ex|1	h	老鼠食穀唧唧嗑嗑	老鼠食穀唧唧咋咋		ocr3b:嗑→咋(zag8, 象聲)
+entry_patch	嗣|0|ex|4	g	kiar sé niân ts'ouú	tout le genre humain a hérité du péché originel. (D. C.)		dsh:shard_3:L51027
+entry_patch	嗣|0|ex|4	r	gnín louú	gnín louí kiaī sé niân ts'ouí		dsh:shard_3:L51027
+entry_patch	嘴好利|1|sense|0	g	avoir le bec bien ef-	avoir le bec bien effilé (au propre et au figuré).		dsh:shard_4:L73534
+entry_patch	器兵|0|sense|0	h	器兵	兵器		ocr3b:器兵→兵器(bin1 hi5)
+entry_patch	噲來|0|sense|0	h	噲來	往來		ocr3b:噲→往(vong1, 往來)
+entry_patch	噲噲|0|sense|0	h	噲噲	往往		ocr3b:噲→往(vong1, 往往)
+entry_patch	噲噲都有|0|sense|0	h	噲噲都有	往往都有		ocr3b:噲→往(vong1, 往往)
+entry_patch	噲年|0|sense|0	h	噲年	往年		ocr3b:噲→往(vong1, 往年)
+entry_patch	噲擺|0|sense|0	h	噲擺	往擺		ocr3b:噲→往(vong1, 往擺)
+entry_patch	噲日|0|sense|0	h	噲日	往日		ocr3b:噲→往(vong1, 往日)
+entry_patch	噲時|0|sense|0	h	噲時	往時		ocr3b:噲→往(vong1, 往時)
+entry_patch	嚂|0|ex|3	h	嚂舘	嚂雜		ocr3b:舘→雜(cab8, 混雜)
+entry_patch	嚂|0|ex|4	h	粘米捲糯米唔好嚂雜	粘米撈糯米唔好嚂雜		ocr3b:捲→撈(lau1, 混合)
+entry_patch	嚂|0|ex|5	h	廣東毫捲湖北毫唔好嚂雜	廣東毫撈湖北毫唔好嚂雜		ocr3b:捲→撈(lau1, 混合)
+entry_patch	嚂舘|0|sense|0	h	嚂舘	嚂雜		ocr3b:舘→雜(cab8, 混雜)
+entry_patch	四勝|0|sense|0	h	四勝	四十		ocr3b:勝→十(shib8, 四十)
+entry_patch	園身帕|0|sense|0	h	園身帕	圍身帕		ocr3b:園→圍(vi2，圍身帕=圍裙)
+entry_patch	在耡|0|sense|0	h	在耡	在此		dsh:shard_4:L69144
+entry_patch	坐|0|ex|1	h	諱坐	請坐		ocr3b:諱→請(ciang3，請坐)
+entry_patch	坐兼阿子|0|sense|0	h	坐兼阿子	坐掂阿子		ocr3b:兼→掂(diam1, 坐掂阿子)
+entry_patch	坐婆傞|0|sense|0	h	坐婆傞	坐婆娑		ocr3b:傞→娑(so1,婆娑)
+entry_patch	型|0|litEx|0	h	翁合儀型	翕合儀型		ocr3b:翁→翕(hib8，翕合=符合)
+entry_patch	埌|0|ex|2	h	埌子楷	埌子棍		ocr3b:楷→棍(gun5，木棍)
+entry_patch	埌子楷|0|sense|0	h	埌子楷	埌子棍		ocr3b:楷→棍(gun5，木棍)
+entry_patch	城|0|ex|5	g	la gran-	la grande muraille de Chine.		dsh:shard_1:L2190
+entry_patch	埤|0|ex|1	g	mettre une claie de bambou devant la brèche de la rizière (pour empêcher les petits poissons de fuir). (V.	mettre une claie de bambou devant la brèche de la rizière (pour empêcher les petits poissons de fuir). (V. 第 pī ou pí selon les pays).		dsh:shard_2:L45768
+entry_patch	基|0|ex|4	h	基木金	基本金		ocr3b:木→本(bun3, 基本金)
+entry_patch	基木金|0|sense|0	h	基木金	基本金		ocr3b:木→本(bun3, 基本金)
+entry_patch	堞|0|litEx|0	h	塘堞	墉堞		ocr3b:塘→墉(iung1, 城牆)
+entry_patch	報|0|litEx|0	g	(7 V.)	Dieu vous en récompensera certainement. (7 V.)		dsh:shard_3:L45271
+entry_patch	場|0|ex|0	h	場個	一個		dsh:shard_4:L80277
+entry_patch	場個|0|sense|0	h	場個	一個		dsh:shard_4:L80277
+entry_patch	塗灰|0|sense|0	h	塗灰	塗炭		ocr3b:灰→炭(tan5, 塗炭)
+entry_patch	塞|0|ex|2	g	boucher une bou-	boucher une bouteille.		dsh:shard_1:L51504
+entry_patch	塞|0|litEx|0	h	藉開芽塞	藉開茅塞		ocr3b:芽→茅(mau2, 茅塞)
+entry_patch	塞孑|0|sense|0	h	塞孑	塞子		ocr3b:孑→子(zii3, 塞子)
+entry_patch	塞暑相推|0|sense|0	h	塞暑相推	寒暑相推		ocr3b:塞→寒(hon2, 寒暑)
+entry_patch	塞酒罌|0|sense|0	g	boucher une bou-	boucher une bouteille.		dsh:shard_1:L51504
+entry_patch	塢|0|sense|0	g	Petite digue, levée de terre. Mur; vil-	Petite digue, levée de terre. Mur; village.		dsh:shard_3:L75562
+entry_patch	填|0|ex|5	h	填褲	填補		ocr3b:褲→補(bu3, 填補)
+entry_patch	填褲|0|sense|0	h	填褲	填補		ocr3b:褲→補(bu3, 填補)
+entry_patch	墌孑|0|sense|0	h	墌孑	墌子		ocr3b:孑→子(zii3, 孩子)
+entry_patch	增|0|ex|3	h	頭家唔增價打石師傳喊走	頭家唔增價打石師傅喊走		ocr3b:傳→傅(fu5, 師傅)
+entry_patch	墟好闊熱|0|sense|0	h	墟好闊熱	墟好鬧熱		ocr3b:闊→鬧(nau5, 熱鬧)
+entry_patch	墾|0|litEx|0	h	爾須開墾栽種以穫	爾須開墾栽種以獲		ocr3b:穫→獲(fed7, 獲得)
+entry_patch	壓|0|ex|0	h	壓勹	壓力		ocr3b:勹→力(lid8, 壓力)
+entry_patch	壓勹|0|sense|0	h	壓勹	壓力		ocr3b:勹→力(lid8, 壓力)
+entry_patch	壙|0|ex|1	g	je me suis à peine levé que tu viens prendre la place vide. (Voir	je me suis à peine levé que tu viens prendre la place vide. (Voir 合 lȃp.)		dsh:shard_1:L29045
+entry_patch	壺|0|ex|4	g	p	pot de chambre.		dsh:shard_2:L7585
+entry_patch	壽|0|litEx|0	h	天壽	夭壽		ocr3b:天→夭(iau1, 夭壽)
+entry_patch	多見多閘|0|sense|0	h	多見多閘	多見多聞		ocr3b:閘→聞(vun1, 多聞)
+entry_patch	大衆|1|sense|0	g	vous tous, cette assem-	vous tous, cette assemblée.		dsh:shard_3:L60994
+entry_patch	天主推前|0|sense|0	g	devant le	devant le trône.		dsh:shard_4:L64753
+entry_patch	天主推前|0|sense|0	h	天主推前	天主臺前		dsh:shard_4:L64753
+entry_patch	天凳|0|sense|0	g	haut marche-	haut marche-pied pour atteindre quelque chose.		dsh:shard_2:L61499
+entry_patch	天劈圻|0|sense|0	h	天劈圻	天劈坼		ocr3b:圻→坼(cag7,破曉)
+entry_patch	天孑|0|sense|0	h	天孑	天子		ocr3b:孑→子(zii3,天子)
+entry_patch	天象混淆|0|sense|0	g	les ver-	les vertus des cieux seront ébranlées. (Luc. xxi 26)		dsh:shard_1:L53210
+entry_patch	央|0|litEx|0	h	苦瑟之麥獨立中央	若瑟之麥獨立中央		ocr3b:苦→若(iog8, 若瑟)
+entry_patch	夾穀類|0|sense|0	h	夾穀類	夾殼類		ocr3b:穀→殼(hog7, 甲殼類)
+entry_patch	奉旨|1|sense|0	g	recevoir une réponse ou un	recevoir une réponse ou un décret de l'empereur.		dsh:shard_2:L64017
+entry_patch	奔|0|ex|1	h	奔渡	奔波		ocr3b:渡→波(bo1, 奔波)
+entry_patch	奔渡|0|sense|0	h	奔渡	奔波		ocr3b:渡→波(bo1, 奔波)
+entry_patch	女|0|ex|1	h	女鄉傳敎	入鄉傳敎		ocr3b:女→入(ngiub8, 入鄉)
+entry_patch	女|0|ex|5	h	入口貸	入口貨		ocr3b:貸→貨(fo5,入口貨)
+entry_patch	女鄉傳敎|0|sense|0	h	女鄉傳敎	入鄉傳敎		ocr3b:女→入(ngiub8, 入鄉)
+entry_patch	姑知|0|sense|0	h	姑知	始知		ocr3b:姑→始(chi3, 始知=開始知道)
+entry_patch	姪子姪仟|0|sense|0	h	姪子姪仟	姪子姪女		ocr3b:仟→女(ng, 姪女)
+entry_patch	婆傞|0|sense|0	h	婆傞	婆娑		ocr3b:傞→娑(so1,婆娑)
+entry_patch	婦八長舌|0|sense|0	h	婦八長舌	婦人長舌		ocr3b:八→人(ngin2, 婦人)
+entry_patch	媭衣|0|sense|0	g	châpe du prêtre (pour ne pas	châpe du prêtre (pour ne pas dire 袈 裟 kā sā qui est la chape du bonze).		dsh:shard_2:L76071
+entry_patch	媳|0|ex|1	h	仝媳	令媳		ocr3b:仝→令(lin5, 令媳)
+entry_patch	嫌|0|ex|3	g	(hàm (chào (trouver (trop (peu.	trouver trop peu.		dsh:shard_4:L2299
+entry_patch	嫌|0|ex|3	h	嫌陂	嫌少		dsh:shard_4:L2299
+entry_patch	嫌|0|ex|3	r	(lý	hiám chaò		dsh:shard_4:L2299
+entry_patch	嫌陂|0|sense|0	g	(hàm (chào (trouver (trop (peu.	trouver trop peu.		dsh:shard_4:L2299
+entry_patch	嫌陂|0|sense|0	h	嫌陂	嫌少		dsh:shard_4:L2299
+entry_patch	嫌陂|0|sense|0	r	(lý	hiám chaò		dsh:shard_4:L2299
+entry_patch	嫪|0|ex|0	h	嫪毒	嫪毐		ocr3b:毒→毐(ai1, 嫪毐)
+entry_patch	嫪毒|0|sense|0	h	嫪毒	嫪毐		ocr3b:毒→毐(ai1, 嫪毐)
+entry_patch	子|0|ex|3	h	盡子	孻子		ocr3b:盡→孻(lai5, 孻子=子)
+entry_patch	子|0|ex|5	h	拱倒盝子	拱倒孻子		ocr3b:盝→孻(lai5, 孻子)
+entry_patch	子仟|0|sense|0	h	子仟	子女		ocr3b:仟→女(ngi3, 子女)
+entry_patch	字唔出頭|0|sense|0	g	mgî tch'oût t'eoû la barre du milieu de la lettre kap ne dépasse pas en haut (甲 kâp pour 合 kâp s'unir,出頭 tch'oût t'eoû dans le sens de	la barre du milieu de la lettre kap ne dépasse pas en haut (甲 kâp pour 合 kâp s'unir,出頭 tch'oût t'eoû dans le sens de 出身 tch'oût chin parvenir, réussir); on ne réussit pas dans un commerce où il y a plusieurs associés.		dsh:shard_1:L15209
+entry_patch	字唔出頭|0|sense|0	r	kâp sé	kâp sé mgî tch'oût t'eoû		dsh:shard_1:L15209
+entry_patch	字郜|0|sense|0	h	字郜	字部		ocr3b:郜→部(pu5, 字部)
+entry_patch	孫子孫仟|0|sense|0	h	孫子孫仟	孫子孫女		ocr3b:仟→女(ng1, 孫女)
+entry_patch	孫禾馴|0|sense|0	g	ch'oún	caille.		dsh:shard_2:L4912
+entry_patch	孫禾馴|0|sense|0	h	孫禾馴	孫禾		dsh:shard_2:L4912
+entry_patch	孫禾馴|0|sense|0	r	vô	vô ch'oún		dsh:shard_2:L4912
+entry_patch	學入|0|sense|0	h	學入	學人		ocr3b:入→人(ngin5, 學人=模仿)
+entry_patch	宇號|0|sense|0	h	宇號	字號		ocr3b:宇→字(sii5, 字號)
+entry_patch	安|0|ex|5	g	ou simple-	ou simplement		dsh:shard_3:L43836
+entry_patch	宗|0|ex|4	g	du même nom de famille (synonyme de	du même nom de famille (synonyme de 祖叔 tzè choǔc).		dsh:shard_4:L73854
+entry_patch	宗致|0|sense|0	h	宗致	宗教		ocr3b:致→教(gau5, 宗教 religion)
+entry_patch	定銀|0|sense|0	g	nioʌn	arres.		dsh:shard_1:L63744
+entry_patch	定銀|0|sense|0	r	t'in	t'in nioʌn		dsh:shard_1:L63744
+entry_patch	客嗇|0|sense|0	h	客嗇	吝嗇		ocr3b:客→吝(lin5, 吝嗇)
+entry_patch	宰|0|ex|0	h	宰制菟物	宰制萬物		ocr3b:菟→萬(van5, 萬物)
+entry_patch	宰制菟物|0|sense|0	h	宰制菟物	宰制萬物		ocr3b:菟→萬(van5, 萬物)
+entry_patch	家兄|2|sense|0	g	mon frère (quand il s'agit du frère aîné. Voir	mon frère (quand il s'agit du frère aîné. Voir 舍 chá).		dsh:shard_2:L13634
+entry_patch	家勝|0|sense|0	h	家勝	家什		ocr3b:勝→什(shib8, 家什)
+entry_patch	容|0|litEx|0	h	掘坑畧可容八身	掘坑畧可容人身		ocr3b:八→人(ngin2, 人身)
+entry_patch	寄牛|0|sense|0	h	寄牛	寄生		ocr3b:牛→生(sang1, 寄生)
+entry_patch	密切|0|sense|0	g	sympathie secrète, inti-	sympathie secrète, intimité.		dsh:shard_3:L38682
+entry_patch	寛貨|0|sense|0	h	寛貨	寛貸		ocr3b:貨→貸(toi5, 寬貸)
+entry_patch	審羸|0|sense|0	h	審羸	審贏		ocr3b:羸→贏(iang2,贏官司)
+entry_patch	寰|0|ex|0	h	眞敎始立於寰字以至世末	眞敎始立於寰宇以至世末		ocr3b:字→宇(i3,寰宇)
+entry_patch	寵脉|0|sense|0	h	寵脉	龍脉		ocr3b:寵→龍(liung2,龍脈)
+entry_patch	寵致|0|sense|0	h	寵致	寵教		ocr3b:致→教(gau5,寵教)
+entry_patch	寶楊|0|sense|0	h	寶楊	寶榻		ocr3b:楊→榻(tab7,寶榻)
+entry_patch	將|0|ex|2	h	將領聖體頭哪愛仰起來	將領聖體頭哪愛昂起來		ocr3b:仰→昂(ngong1,昂頭)
+entry_patch	專|0|ex|1	h	心專石芽	心專石穿		ocr3b:芽→穿(chon1,石穿)
+entry_patch	尋斗|0|sense|0	h	尋斗	戽斗		ocr3b:尋→戽(fu5,戽斗)
+entry_patch	對截開|0|sense|0	g	k'oꝛ couper en deux parties égales. ( Vulgairement on dit toujours	couper en deux parties égales. ( Vulgairement on dit toujours 節 tsiẽt au lieu de ts'iẽt ).		dsh:shard_4:L71265
+entry_patch	對截開|0|sense|0	r	toú ts'iẽt	toú ts'iẽt k'oꝛ		dsh:shard_4:L71265
+entry_patch	對手|0|sense|0	g	rival, adver-	rival, adversaire, ennemi, partie adverse, antagoniste.		dsh:shard_1:L66171
+entry_patch	對聯|0|sense|0	g	deux phrases symétriques, sorte de distique. (voir	deux phrases symétriques, sorte de distique. (voir 對 touí.)		dsh:shard_2:L33165
+entry_patch	小乎|0|sense|0	h	小乎	小手		ocr3b:乎→手(shu3, 小手=扒手)
+entry_patch	小爺|0|sense|0	h	小爺	少爺		ocr3b:小→少(shau3, 少爺)
+entry_patch	尙|0|ex|1	h	尙具	尙且		ocr3b:具→且(cia3, 尚且)
+entry_patch	尙具|0|sense|0	h	尙具	尙且		ocr3b:具→且(cia3, 尚且)
+entry_patch	尤|0|ex|3	h	您尤	愆尤		ocr3b:您→愆(kian1, 愆尤)
+entry_patch	尿壺|0|sense|0	g	p	pot de chambre.		dsh:shard_2:L7585
+entry_patch	局|1|ex|0	g	un jeu d’échecs, disposition des pièces d’un jeu sur l’échiquier. (Voir	un jeu d’échecs, disposition des pièces d’un jeu sur l’échiquier. (Voir 棋 k’î).		dsh:shard_4:L20984
+entry_patch	屋下|0|sense|0	g	plus vulgairement voûc kā ou voûc k'ā. (Voir	plus vulgairement voûc kā ou voûc k'ā. (Voir 屋 voûc), à la maison, ch'ez soi.		dsh:shard_3:L9826
+entry_patch	展|0|ex|0	h	紅皮展	紅皮屐		ocr3b:展→屐(kiag8, 木屐)
+entry_patch	展|0|ex|1	h	釘展	釘屐		ocr3b:展→屐(kiug8, 木屐)
+entry_patch	展|0|ex|2	h	展釘	屐釘		ocr3b:展→屐(kiag8, 屐釘)
+entry_patch	展|0|ex|3	h	高木展	高木屐		ocr3b:展→屐(kiag8, 木屐)
+entry_patch	展|0|ex|4	h	棕展	棕屐		ocr3b:展→屐(kiag8, 木屐)
+entry_patch	展|0|ex|5	h	展齒	屐齒		ocr3b:展→屐(kiag8, 屐齒)
+entry_patch	展轉|0|sense|0	g	aller et venir; mouvement circulaire. (V.	aller et venir; mouvement circulaire. (V. 輾 tchàn.)		dsh:shard_4:L56905
+entry_patch	展釘|0|sense|0	h	展釘	屐釘		ocr3b:展→屐(kiag8, 屐釘)
+entry_patch	展齒|0|sense|0	h	展齒	屐齒		ocr3b:展→屐(kiag8, 屐齒)
+entry_patch	屬眷|0|sense|0	h	屬眷	眷屬		ocr3b:音序對調，應為眷屬
+entry_patch	山地方|0|sense|0	g	pays sauvage, monta-	pays sauvage, montagneux, désert, inhabité.		dsh:shard_2:L49963
+entry_patch	山版|0|sense|0	h	山版	出版		ocr3b:山→出(chud7, 出版)
+entry_patch	山版新書|0|sense|0	h	山版新書	出版新書		ocr3b:山→出(chud7, 出版)
+entry_patch	崩|0|litEx|0	h	王後崩太子治政	王崩後太子治政		ocr3b:後崩音序顛倒，應崩後
+entry_patch	崽|0|ex|2	g	| sé: mān tsai petit enfant (se dit dans certains endroits. Mot pris du Cantonnais et qui signifie: moucheron (蚊 moūn se prononçant mān).	petit enfant (se dit dans certains endroits. Mot pris du Cantonnais et qui signifie: moucheron (蚊 moūn se prononçant mān).		dsh:shard_3:L67630
+entry_patch	崽|0|ex|2	h	細	細(滿)崽		dsh:shard_3:L67630
+entry_patch	崽|0|ex|2	r	(滿)	sé: mān tsai		dsh:shard_3:L67630
+entry_patch	州|0|ex|1	g	(ou 下 | hā tchou ou	(ou 下 | hā tchou ou 上 | chōng tchōu selon qu'il faille monter ou descendre), aller à la préfecture.		dsh:shard_2:L59585
+entry_patch	巢|0|litEx|0	h	狐有窟烏有巢	狐有窟鳥有巢		ocr3b:烏→鳥(niau1, 鳥有巢)
+entry_patch	左|0|ex|0	h	左乎	左手		ocr3b:乎→手(shu1, 左手)
+entry_patch	左乎|0|sense|0	h	左乎	左手		ocr3b:乎→手(shu1, 左手)
+entry_patch	左思右想|1|sense|0	g	rouler une	rouler une pensée dans son esprit.		dsh:shard_4:L79506
+entry_patch	差役|1|sense|0	g	| 目 ǰt moǰc em-	employés du tribunal, satellites.		dsh:shard_1:L80259
+entry_patch	巷街|0|sense|0	h	巷街	街巷		ocr3b:音序倒，街巷音義合
+entry_patch	市帨|0|sense|0	h	市帨	布帨		ocr3b:市形近布，布帨音義合
+entry_patch	帕|0|ex|5	h	園身帕	圍身帕		ocr3b:園→圍(vi2，圍身帕=圍裙)
+entry_patch	帨|0|ex|0	h	市帨	布帨		ocr3b:市形近布，布帨音義合
+entry_patch	帨|0|litEx|0	h	繡臺上巾帨之屬	繡臺上布帨之屬		ocr3b:巾音不合，布帨音義合
+entry_patch	師僅頭|0|sense|0	h	師僅頭	師傅頭		ocr3b:僅→傅(fu5)，師傅頭=chef
+entry_patch	幾時開推|0|sense|0	g	quand comme	quand commencera-t-on à jouer ?		dsh:shard_1:L64753
+entry_patch	幾時開推|0|sense|0	h	幾時開推	幾時開臺		dsh:shard_1:L64753
+entry_patch	府|0|ex|0	g	préfecture de Tch'aô tchou. (Désormais il n'y a plus de	préfecture de Tch'aô tchou. (Désormais il n'y a plus de 府 fou ni de 州 tchou il n'y a que des 縣 yán. Cette réforme a été faite par la République chinoise en 1911.)		dsh:shard_2:L7636
+entry_patch	府|0|ex|4	h	上府落狀	下府落狀		ocr3b:上→下(ha1,下府)
+entry_patch	座|0|litEx|0	h	因頼爲明悟記含二司之座	因額爲明悟記含二司之座		ocr3b:頼→額(niag7,前額)
+entry_patch	庶常館|0|sense|0	g	collège où les	collège où les |吉士 choú kít sé se préparent à des examens subséquents.		dsh:shard_4:L4505
+entry_patch	庶箱|0|sense|0	h	庶箱	蔗箱		ocr3b:庶→蔗(zha5,甘蔗)
+entry_patch	庶粕|0|sense|0	h	庶粕	蔗粕		ocr3b:庶→蔗(zha5,蔗渣)
+entry_patch	廊|0|ex|0	g	autrement dit	autrement dit 十字廳 chĭp sé t’āng maison à deux salles et deux bas côtés.		dsh:shard_1:L35711
+entry_patch	廚|0|ex|1	h	廚孑	廚子		ocr3b:孑→子(zii3,廚子)
+entry_patch	廚孑|0|sense|0	h	廚孑	廚子		ocr3b:孑→子(zii3,廚子)
+entry_patch	廠|0|litEx|0	h	靈天廠地	露天廠地		ocr3b:靈→露(lu5,露天)
+entry_patch	廢帛佀|0|sense|0	h	廢帛佀	拂帛佀		ocr3b:廢→拂(fud8,拋擲)
+entry_patch	廢準定|0|sense|0	h	廢準定	冇準定		ocr3b:廢→冇(mo2,無準定)
+entry_patch	廢石|0|sense|0	h	廢石	拂石		ocr3b:廢→拂(fud8,投擲)
+entry_patch	廷|1|ex|0	h	廷會	延會		ocr3b:廷→延(ian2,延會)
+entry_patch	廷|1|ex|1	h	廷時	延時		ocr3b:廷→延(ian5,延時)
+entry_patch	廷|1|ex|2	h	廷期	延期		ocr3b:廷→延(ian5,延期)
+entry_patch	廷|1|ex|4	h	推廷	推延		ocr3b:廷→延(ian5,推延)
+entry_patch	廷|1|ex|5	h	廷遲	延遲		ocr3b:廷→延(ian5,延遲)
+entry_patch	廷|1|litEx|0	h	倘主尙欲廷我生命	倘主尙欲延我生命		ocr3b:廷→延(ian2,延長)
+entry_patch	廷|1|litEx|1	h	若廷遲八日後	若延遲八日後		ocr3b:廷→延(ian5,延遲)
+entry_patch	廷|1|litEx|2	h	因有原罪廷及子孫	因有原罪延及子孫		ocr3b:廷→延(ian5,延及子孫)
+entry_patch	廷|1|litEx|3	h	某宦家廷爲西賓敎小兒	某宦家延爲西賓敎小兒		ocr3b:廷→延(ian5,延請)
+entry_patch	廷壽|0|sense|0	h	廷壽	延壽		ocr3b:廷→延(ian5,延壽)
+entry_patch	廷擱|0|sense|0	h	廷擱	延擱		ocr3b:廷→延(ian5,延擱)
+entry_patch	廷時|0|sense|0	h	廷時	延時		ocr3b:廷→延(ian5,延時)
+entry_patch	廷會|0|sense|0	h	廷會	延會		ocr3b:廷→延(ian2,延會)
+entry_patch	廷期|0|sense|0	h	廷期	延期		ocr3b:廷→延(ian5,延期)
+entry_patch	廷纏|0|sense|0	h	廷纏	延纏		ocr3b:廷→延(ian5,延纏)
+entry_patch	廷請|0|sense|0	h	廷請	延請		ocr3b:廷→延(ian5,延請)
+entry_patch	廷遲|0|sense|0	h	廷遲	延遲		ocr3b:廷→延(ian5,延遲)
+entry_patch	廷遲幾日|0|sense|0	h	廷遲幾日	延遲幾日		ocr3b:廷→延(ian5,延遲)
+entry_patch	弁|0|ex|2	g	les officiers obéi-	les officiers obéirent. (V. S.)		dsh:shard_2:L47381
+entry_patch	弁|0|ex|2	h	武弁依合	武弁依令		dsh:shard_2:L47381
+entry_patch	弁|0|ex|2	r	von p'ién v lín	vōu p'ién y lín		dsh:shard_2:L47381
+entry_patch	式部宮|0|sense|0	h	式部宮	式部官		ocr3b:宮→官(guon1,官職)
+entry_patch	式鄧|0|sense|0	h	式鄧	式部		ocr3b:鄧→部(pu5,式部)
+entry_patch	弔櫻|0|sense|0	h	弔櫻	弔燈		ocr3b:櫻→燈(den1,吊燈)
+entry_patch	弔盤|0|sense|0	h	弔盤	弔鹽		ocr3b:盤→鹽(iam2,秤鹽)
+entry_patch	弗|0|ex|1	h	火蛇廢廢弗弗	火蛇弗弗弗弗		ocr3b:廢→弗(fud8,擬聲)
+entry_patch	弱房|0|sense|0	g	la branche faible d'une famille. (V.	la branche faible d'une famille. (V. 强 k'iōng.)		dsh:shard_1:L42941
+entry_patch	張|0|ex|1	h	張開祭衣來哂	張開祭衣來曬		ocr3b:哂→曬(sai5,曝曬)
+entry_patch	張揚|0|sense|0	g	publier, divulguer, faire resplendir (V.	publier, divulguer, faire resplendir (V. 彰 tchōng.)		dsh:shard_2:L59030
+entry_patch	強|0|ex|4	h	口晤想食勉強食多少	口唔想食勉強食多少		ocr3b:晤→唔(m1,唔想)
+entry_patch	強詞奮理|0|sense|0	h	強詞奮理	強詞奪理		ocr3b:奮→奪(tod7, 強詞奪理)
+entry_patch	彷|0|litEx|2	h	吾主平造我彷主之模	吾主乎造我彷主之模		ocr3b:平→乎(fu2, 呼格)
+entry_patch	役|1|ex|0	g	| 目 ǰt moǰc em-	employés du tribunal, satellites.		dsh:shard_1:L80259
+entry_patch	役|1|ex|4	g	ugō	si quelqu'un me sert, qu'il me suive. (Jean. XII, 26.)		dsh:shard_3:L80266
+entry_patch	役|1|ex|4	r	chouî voǔc yī	chouî yoǔc vi ngō yǐt, k'ò ts'ioúng ngō		dsh:shard_3:L80266
+entry_patch	征|0|ex|3	g	imposer une contribu-	imposer une contribution.		dsh:shard_4:L57962
+entry_patch	征粮|0|sense|0	g	imposer une contribu-	imposer une contribution.		dsh:shard_4:L57962
+entry_patch	待|0|sense|0	g	T'oi. Attendre, être dans l'expectative. --	Attendre, être dans l'expectative. -- Espérer.— Se prémunir contre.— Prendre soin de.— Traiter bien ou mal.— Attendre le moment où ; quand viendra le moment où.— Avoir l'intention de désirer.		dsh:shard_1:L55169
+entry_patch	待|0|sense|0	r	T'aí	T'aí, T'oi		dsh:shard_1:L55169
+entry_patch	徇|0|sense|0	g	Porter partout des ordres ou des instructions.—Tracer un plan ; combiner un pro-	Porter partout des ordres ou des instructions.—Tracer un plan ; combiner un projet ; arranger, disposer.—Prompt.—Employé pour 殉 soûn suivre les sentiments d'un autre, et pour 巡 soûn parcourir, inspecter.		dsh:shard_2:L54395
+entry_patch	很|0|ex|0	h	很責人	狠責人		ocr3b:很→狠(ken3, 狠責)
+entry_patch	很|0|ex|1	h	發很	發狠		ocr3b:很→狠(ken3, 發狠)
+entry_patch	很|0|ex|2	h	很死人個	狠死人個		ocr3b:很→狠(ken3, 狠死人)
+entry_patch	很|0|ex|4	h	你做那個咁很	你做那個咁狠		ocr3b:很→狠(ken3, 兇狠)
+entry_patch	很死人個|0|sense|0	h	很死人個	狠死人個		ocr3b:很→狠(ken3, 狠死人)
+entry_patch	很責人|0|sense|0	h	很責人	狠責人		ocr3b:很→狠(ken3, 狠責)
+entry_patch	後毋|0|sense|0	h	後毋	後母		ocr3b:毋→母(mu1, 後母)
+entry_patch	徒|0|ex|0	h	我上間徒倒下間去	我上間徙倒下間去		ocr3b:徒→徙(sai1, 遷徙)
+entry_patch	徒|0|ex|1	h	裡個聖像愛遷徒阿上廳去	裡個聖像愛遷徙阿上廳去		ocr3b:徒→徙(sai3, 遷移)
+entry_patch	徒|0|ex|2	h	徒桌	徙桌		ocr3b:徒→徙(sai3, 移動)
+entry_patch	徒|0|ex|3	h	愛徒過主敎個位	愛徙過主敎個位		ocr3b:徒→徙(sai3, 換位)
+entry_patch	徒|0|ex|5	h	徒月	徙月		ocr3b:徒→徙(sai1, 移月)
+entry_patch	徒倚|0|sense|0	h	徒倚	徙倚		ocr3b:徒→徙(sai1, 徙倚)
+entry_patch	徒善|0|sense|0	h	徒善	徙善		ocr3b:徒→徙(sai3, 遷善)
+entry_patch	徒月|0|sense|0	h	徒月	徙月		ocr3b:徒→徙(sai1, 移月)
+entry_patch	徒桌|0|sense|0	h	徒桌	徙桌		ocr3b:徒→徙(sai3, 移動)
+entry_patch	從到頭尾|0|sense|0	h	從到頭尾	從頭到尾		ocr3b:到頭→頭到(從頭到尾)
+entry_patch	心專石芽|0|sense|0	h	心專石芽	心專石穿		ocr3b:芽→穿(chon1,石穿)
+entry_patch	忤|0|ex|0	h	忤逝不孝	忤逆不孝		ocr3b:逝→逆(niag8, 忤逆)
+entry_patch	忤逝不孝|0|sense|0	h	忤逝不孝	忤逆不孝		ocr3b:逝→逆(niag8, 忤逆)
+entry_patch	忽讓|0|sense|0	h	忽讓	忍讓		ocr3b:忽→忍(niun1, 忍讓)
+entry_patch	怔|0|litEx|0	h	今子怔然顫慄	今予怔然顫慄		ocr3b:子→予(i1, 我)
+entry_patch	怕人鳥|0|sense|0	h	怕人鳥	怕人罵		ocr3b:鳥→罵(ma5, 怕人罵)
+entry_patch	怕日頭啊|0|sense|0	h	怕日頭啊	怕日頭曬		ocr3b:啊→曬(sai5, 日頭曬)
+entry_patch	怟|0|litEx|0	h	衆怟怟不絕	衆呶呶不絕		ocr3b:怟→呶(nau2, 呶呶)
+entry_patch	性|2|ex|2	g	la nature (de	la nature (de l'homme) était originairement bonne.		dsh:shard_3:L52853
+entry_patch	性本善|0|sense|0	g	la nature (de	la nature (de l'homme) était originairement bonne.		dsh:shard_3:L52853
+entry_patch	性藥|0|sense|0	h	性藥	藥性		ocr3b:性藥→藥性(iog8 sin5, 藥性)
+entry_patch	怨歎|0|sense|0	g	pousser un soupir occasion-	pousser un soupir occasionné par la plainte, gémir, murmurer.		dsh:shard_4:L55767
+entry_patch	怵|0|ex|0	h	蠢怵	蠢笨		ocr3b:怵→笨(bun5, 蠢笨)
+entry_patch	怵|0|ex|1	h	粗怵	粗笨		ocr3b:怵→笨(bun5, 粗笨)
+entry_patch	怵|0|ex|2	h	咁怵氣個人	咁笨氣個人		ocr3b:怵→笨(bun5, 咁笨)
+entry_patch	怵|0|ex|3	g	panier. (V.	panier. (V. 糞 poún).		dsh:shard_1:L49444
+entry_patch	怵|0|ex|3	h	怵箕	畚箕		ocr3b:怵→畚(bun5, 畚箕)
+entry_patch	怵箕|0|sense|0	g	panier. (V.	panier. (V. 糞 poún).		dsh:shard_1:L49444
+entry_patch	怵箕|0|sense|0	h	怵箕	畚箕		ocr3b:怵→畚(bun5, 畚箕)
+entry_patch	恕|0|ex|5	h	恕已責人	恕己責人		ocr3b:已→己(gi3, 恕己)
+entry_patch	恕已責人|0|sense|0	h	恕已責人	恕己責人		ocr3b:已→己(gi3, 恕己)
+entry_patch	息恕|0|sense|0	h	息恕	息怒		ocr3b:恕→怒(nu5, 息怒)
+entry_patch	患|1|ex|3	h	病痛患難者免唔得	病痛患難都免唔得		ocr3b:者→都(du1, 都免唔得)
+entry_patch	您尤|0|sense|0	h	您尤	愆尤		ocr3b:您→愆(kian1, 愆尤)
+entry_patch	惜|0|ex|2	h	有攜子多一定有一個過惜個	有賴子多一定有一個過惜個		ocr3b:攜→賴(lai5, 賴子)
+entry_patch	想像|1|sense|0	g	se figurer, imaginer, se faire une image de. (V.	se figurer, imaginer, se faire une image de. (V. 象 sióng.)		dsh:shard_2:L53255
+entry_patch	愁|0|ex|3	h	愁閟	愁悶		ocr3b:閟→悶(mun3, 愁悶)
+entry_patch	愁閟|0|sense|0	h	愁閟	愁悶		ocr3b:閟→悶(mun3, 愁悶)
+entry_patch	愛人如已|0|sense|0	h	愛人如已	愛人如己		ocr3b:已→己(gi3, 如己)
+entry_patch	愛爾之焰|0|sense|0	g	le feu de votre	le feu de votre amour. (Pr.)		dsh:shard_4:L77169
+entry_patch	愛神父|0|sense|0	g	au lieu de	au lieu de 愛你 oí gní comme vous voudrez.		dsh:shard_1:L9157
+entry_patch	感|1|ex|1	h	要感	惡感		ocr3b:要→惡(og7, 惡感)
+entry_patch	愴|0|ex|2	g	ne	ne vous mettez pas tant en soucis.		dsh:shard_3:L73297
+entry_patch	慇水入|0|sense|0	h	慇水入	慇水人		ocr3b:入→人(ngin2, 引水人)
+entry_patch	慚|1|ex|0	g	tous ses adversaires demeurèrent confus. (Luc XIII.	tous ses adversaires demeurèrent confus. (Luc XIII. 17).		dsh:shard_4:L68026
+entry_patch	慮愁|0|sense|0	h	慮愁	愁慮		ocr3b:倒文，愁(seu5)慮(li5)
+entry_patch	應驗|0|sense|0	g	見 | kián niám l'effet a répondu à la prévision ou à la prédiction. (V.	l'effet a répondu à la prévision ou à la prédiction. (V. 應 ýn ).		dsh:shard_1:L42350
+entry_patch	懶市貨|0|sense|0	g	marchandise de	marchandise de mauvaise qualité.		dsh:shard_2:L2610
+entry_patch	懺|0|ex|1	h	讖懺	讀懺		ocr3b:讖→讀(tug8,讀懺)
+entry_patch	成|1|litEx|1	h	長養成就自已的信德	長養成就自己的信德		ocr3b:已→己(gi3,自己)
+entry_patch	我心肝|0|sense|0	g	la moitié de moimême, mon chéri. (Voir	la moitié de moimême, mon chéri. (Voir 心 sīm.)		dsh:shard_3:L23521
+entry_patch	戒包|0|sense|0	h	戒包	戒色		ocr3b:包→色(sed8,戒色)
+entry_patch	戒葷腥|0|sense|0	g	ne plus faire usage d'aliments gris et à	ne plus faire usage d'aliments gras et à odeur forte.		dsh:shard_4:L8324
+entry_patch	戒鴉片丸|0|sense|0	g	yán·pilules contre	pilules contre l'opium.		dsh:shard_1:L1151
+entry_patch	戒鴉片丸|0|sense|0	r	kiaí ā p'ièn	kiaí ā p'ièn yán		dsh:shard_1:L1151
+entry_patch	截|0|ex|0	g	k'oꝛ couper en deux parties égales. ( Vulgairement on dit toujours	couper en deux parties égales. ( Vulgairement on dit toujours 節 tsiẽt au lieu de ts'iẽt ).		dsh:shard_4:L71265
+entry_patch	截|0|ex|0	r	toú ts'iẽt	toú ts'iẽt k'oꝛ		dsh:shard_4:L71265
+entry_patch	戰|0|ex|3	g	accepter la gu	accepter la guerre, aller à la rencontre de l'ennemi.		dsh:shard_2:L56923
+entry_patch	戰圍|0|sense|0	h	戰圍	戰團		ocr3b:圍→團(ton2,戰團)
+entry_patch	戰滕|0|sense|0	h	戰滕	戰勝		ocr3b:滕→勝(shin5,戰勝)
+entry_patch	戲柵|0|sense|0	h	戲柵	戲棚		ocr3b:柵→棚(pang2,戲棚)
+entry_patch	房|0|ex|1	h	一問房	一間房		ocr3b:問→間(gian1, 房間)
+entry_patch	扁|0|ex|0	g	inscription placée horizontalement au frontispice d'un bâtiment, ou au dessus d'une porte... (V.	inscription placée horizontalement au frontispice d'un bâtiment, ou au dessus d'une porte... (V. 牌 p'aî.)		dsh:shard_3:L47068
+entry_patch	手凹|0|sense|0	g	le pli du bras (antrement	le pli du bras (antrement dit 毛滑 choù vǎt ) ; le creux de la main.		dsh:shard_4:L1512
+entry_patch	才學淺溥|0|sense|0	h	才學淺溥	才學淺薄		ocr3b:溥→薄(pog8, 淺薄)
+entry_patch	扎腰|0|sense|0	g	se serrer la taille ( se dit des européennes.	se serrer la taille ( se dit des européennes.)		dsh:shard_4:L77831
+entry_patch	打一短肘|0|sense|0	g	donner un coup de coude. (V.	donner un coup de coude. (V. 手 靜 choù tsāng coude.)		dsh:shard_1:L72108
+entry_patch	打手胟|0|sense|0	h	打手胟	打手㬹		ocr3b:胟→㬹(zang1, 手肘)
+entry_patch	打探茶|0|sense|0	h	打探茶	打採茶		ocr3b:探→採(cai3, 採茶)
+entry_patch	打湖鴨|0|sense|0	g	aller à la chasse aux	aller à la chasse aux canards.		dsh:shard_3:L1620
+entry_patch	打紙版|0|sense|0	h	打紙版	打紙牌		ocr3b:版→牌(pai1, 紙牌)
+entry_patch	打輸仗|0|sense|0	g	打敗.	être vaincu.		dsh:shard_4:L59233
+entry_patch	打韆鞦|1|sense|0	g	(ou dit aussi	(ou dit aussi 打重重 v. 打長長 tà tch'oūng tch'oūng, ou tà tch'ōng tch'ōng), jouer à l'escarpolette, se balancer.		dsh:shard_1:L71654
+entry_patch	打鬥叙|0|sense|0	g	(pour	(pour 打湊 | tà ts'eoú sí selon les uns ) tête-à-tête; goûter; piqu-nique.		dsh:shard_2:L51777
+entry_patch	托|0|litEx|1	h	托賴有証知之而不凝	托賴有証知之而不疑		ocr3b:凝→疑(ngi2, 不疑)
+entry_patch	托梁子|0|sense|0	h	托梁子	扎梁子		ocr3b:托→扎(zab7, 駐紮)
+entry_patch	托牡|0|sense|0	h	托牡	牝牡		ocr3b:托→牝(pin3, 牝牡)
+entry_patch	扛幫人|0|sense|0	g	aider quelqu’un, parler ou agir en sa faveur, donner un coup de main. (Voir	aider quelqu’un, parler ou agir en sa faveur, donner un coup de main. (Voir 幫 pōng)		dsh:shard_3:L23960
+entry_patch	扣水|0|sense|0	g	déduire un tant pour cent pour compenser la faiblesse du titre. (Voir	déduire un tant pour cent pour compenser la faiblesse du titre. (Voir 水 chouì.)		dsh:shard_4:L16085
+entry_patch	扮|0|ex|2	h	打扮排塲刖人看	打扮排塲分人看		ocr3b:刖→分(bun1, 分人看)
+entry_patch	扶|0|ex|5	h	扶窮莫扶俬	扶窮莫扶倯		ocr3b:俬→倯(siung2, 愚傻)
+entry_patch	扶|2|ex|3	g	s'aider de son	s'aider de son bâton en allant à cheval; excès de précaution.		dsh:shard_1:L49031
+entry_patch	扼|0|ex|2	h	扼死刪你	扼死分你		ocr3b:刪→分(bun1, 分你)
+entry_patch	扼|0|litEx|1	h	世俗之塵扼	世俗之塵埃		ocr3b:扼→埃(ai1, 塵埃)
+entry_patch	扼死刪你|0|sense|0	h	扼死刪你	扼死分你		ocr3b:刪→分(bun1, 分你)
+entry_patch	技|0|litEx|2	h	將土身壯技熟欲戰	將士身壯技熟欲戰		ocr3b:土→士(sii5, 將士)
+entry_patch	抉|0|ex|1	h	抉難	抉雞		ocr3b:難→雞(ge1, 公雞)
+entry_patch	抉難|0|sense|0	h	抉難	抉雞		ocr3b:難→雞(ge1, 公雞)
+entry_patch	把|0|ex|3	h	把一隻檻一隻	把一隻攬一隻		ocr3b:檻→攬(nam3, 抱)
+entry_patch	抓|0|ex|0	h	抓旗	掛旗		ocr3b:抓→掛(gua1, 掛旗)
+entry_patch	抓|1|litEx|1	h	以鉄瓜抓其身	以鉄爪抓其身		ocr3b:瓜→爪(zau3, 鐵爪)
+entry_patch	抓旗|0|sense|0	h	抓旗	掛旗		ocr3b:抓→掛(gua1, 掛旗)
+entry_patch	抓旗|1|sense|0	h	抓旗	掛旗		ocr3b:抓→掛(gua1, 掛旗)
+entry_patch	抛|0|ex|4	h	抛錙	抛錨		ocr3b:錙→錨(nau1, 抛錨)
+entry_patch	抛錙|0|sense|0	h	抛錙	抛錨		ocr3b:錙→錨(nau1, 抛錨)
+entry_patch	披|0|litEx|0	h	絳色敞袍披身	絳色敝袍披身		ocr3b:敞→敝(bi5, 敝袍)
+entry_patch	拂秧|0|sense|0	h	拂秧	挷秧		ocr3b:拂→挷(bang1, 拔秧)
+entry_patch	拂風扇|0|sense|0	h	拂風扇	挷風扇		ocr3b:拂→挷(bang1, 拉風扇)
+entry_patch	担椴|0|sense|0	h	担椴	担當		ocr3b:椴→當(dong1, 擔當)
+entry_patch	拆婚姍|0|sense|0	g	dissoudre un ma-	dissoudre un mariage.		dsh:shard_4:L8309
+entry_patch	拌|0|ex|3	h	拿竹鞭來拌淨毬子	拿竹鞭來拌淨毯子		ocr3b:毬→毯(tan3, 毯子)
+entry_patch	拔手其萃|0|sense|0	h	拔手其萃	拔乎其萃		ocr3b:手→乎(fu2, 拔乎其萃)
+entry_patch	拘|0|ex|1	h	拘水食	抅水食		ocr3b:拘→抅(geu1, 舀水)
+entry_patch	拘|0|ex|2	h	拿盃子來拘水寫字	拿盃子來抅水寫字		ocr3b:拘→抅(geu1, 舀水)
+entry_patch	拘人個蔗|0|sense|0	h	拘人個蔗	拗人個蔗		ocr3b:拘→拗(au3, 拗蔗)
+entry_patch	拘水食|0|sense|0	h	拘水食	抅水食		ocr3b:拘→抅(geu1, 舀水)
+entry_patch	拙|0|ex|2	g	d'a-	d'après ma petite expérience.		dsh:shard_2:L59528
+entry_patch	招|0|ex|3	g	appeler (trois fois son enfant par son nom pour faire revenir) les trois parties de son âme (v. g. quand l'enfant a eu une frayeur. Voyez	appeler (trois fois son enfant par son nom pour faire revenir) les trois parties de son âme (v. g. quand l'enfant a eu une frayeur. Voyez 魂 foûn.).		dsh:shard_3:L57096
+entry_patch	招三魂|0|sense|0	g	appeler (trois fois son enfant par son nom pour faire revenir) les trois parties de son âme (v. g. quand l'enfant a eu une frayeur. Voyez	appeler (trois fois son enfant par son nom pour faire revenir) les trois parties de son âme (v. g. quand l'enfant a eu une frayeur. Voyez 魂 foûn.).		dsh:shard_3:L57096
+entry_patch	招入入門|0|sense|0	h	招入入門	招人入門		ocr3b:入→人(ngin, 招人入門)
+entry_patch	招八入門|0|sense|0	h	招八入門	招人入門		ocr3b:八→人(ngin2, 招人入門)
+entry_patch	拜契|0|sense|0	g	se	se jurer une éternelle amitié.		dsh:shard_4:L15568
+entry_patch	拜物致|0|sense|0	h	拜物致	拜物教		ocr3b:致→教(gau5, 拜物教)
+entry_patch	拱倒盝子|0|sense|0	h	拱倒盝子	拱倒孻子		ocr3b:盝→孻(lai5, 孻子)
+entry_patch	拾|0|ex|0	h	拾收	收拾		ocr3b:拾收→收拾(shu1 shib7)
+entry_patch	拾收|0|sense|0	h	拾收	收拾		ocr3b:拾收→收拾(shu1 shib7)
+entry_patch	挂|0|litEx|2	h	其實難色挂碍	其實難免挂碍		ocr3b:色→免(men1, 難免挂礙)
+entry_patch	指高高陞|0|sense|0	h	指高高陞	指日高陞		ocr3b:高→日(ngid8, 指日高陞)
+entry_patch	按|0|ex|0	h	按佢做我盡子	按佢做我孻子		ocr3b:盡→孻(lai5, 孻子)
+entry_patch	挑|0|ex|3	h	挑遷	挑選		ocr3b:遷→選(sien3, 挑選)
+entry_patch	挑笏|0|sense|0	h	挑笏	挑竻		ocr3b:笏→竻(ned7, 挑刺)
+entry_patch	挑遷|0|sense|0	h	挑遷	挑選		ocr3b:遷→選(sien3, 挑選)
+entry_patch	挖|1|ex|0	h	挖竄	挖窟		ocr3b:竄→窟(fud7, 挖洞)
+entry_patch	挖|1|ex|1	h	挖竈	挖窿		ocr3b:竈→窿(lung1, 挖洞)
+entry_patch	挖|1|ex|2	h	鯁鯉挖籠	鯪鯉挖籠		ocr3b:鯁→鯪(lien2, 鯪鯉)
+entry_patch	挖|1|ex|5	h	挖蝦墓出	挖蝦蟆出		ocr3b:墓→蟆(ma2, 蝦蟆)
+entry_patch	挖竄|0|sense|0	h	挖竄	挖窟		ocr3b:竄→窟(fud7, 挖洞)
+entry_patch	挖竈|0|sense|0	h	挖竈	挖窿		ocr3b:竈→窿(lung1, 挖洞)
+entry_patch	挖蝦墓出|0|sense|0	h	挖蝦墓出	挖蝦蟆出		ocr3b:墓→蟆(ma2, 蝦蟆)
+entry_patch	挖開|0|sense|0	g	ouvrir en creusant, en grat-	ouvrir en creusant, en grattant.		dsh:shard_1:L74716
+entry_patch	挪灘|0|sense|0	h	挪灘	挷灘		ocr3b:挪→挷(bang1, 拉船)
+entry_patch	挪直|0|sense|0	h	挪直	挷直		ocr3b:挪→挷(bang1,拉直)
+entry_patch	挪縱線|0|sense|0	h	挪縱線	挷縱線		ocr3b:挪→挷(bang1,拉線)
+entry_patch	挪脫牙|0|sense|0	h	挪脫牙	挷脫牙		ocr3b:挪→挷(bang1,拔牙)
+entry_patch	挪脫釘|0|sense|0	h	挪脫釘	挷脫釘		ocr3b:挪→挷(bang1,拔釘)
+entry_patch	挪鋸|0|sense|0	h	挪鋸	挷鋸		ocr3b:挪→挷(bang1,拉鋸)
+entry_patch	挪鞋底|0|sense|0	h	挪鞋底	挷鞋底		ocr3b:挪→挷(bang1,納鞋底)
+entry_patch	挪麵線|0|sense|0	h	挪麵線	挷麵線		ocr3b:挪→挷(bang1,拉麵線)
+entry_patch	挷被盍腳|0|sense|0	h	挷被盍腳	挷被蓋腳		ocr3b:盍→蓋(goi5,蓋腳)
+entry_patch	挺|1|litEx|0	h	挺身勗首	挺身昂首		ocr3b:勗→昂(ngong1,昂首)
+entry_patch	挼|0|ex|0	h	筆挼下子	筆捘下子		ocr3b:挼→捘(zun3,轉按)
+entry_patch	挼|0|ex|1	h	挼下筆	捘下筆		ocr3b:挼→捘(zun3,轉按)
+entry_patch	挼|0|ex|2	h	烟筒頭挼狠來	烟筒頭捘狠來		ocr3b:挼→捘(zun3,扭緊)
+entry_patch	挼|0|ex|3	h	腰骨挼倒裡	腰骨捘倒裡		ocr3b:挼→捘(zun3,扭傷)
+entry_patch	挼|0|ex|4	h	挼倒手	捘倒手		ocr3b:挼→捘(zun3,扭傷)
+entry_patch	挼|0|ex|5	h	挼倒脚	捘倒脚		ocr3b:挼→捘(zun3,扭傷)
+entry_patch	挼下筆|0|sense|0	h	挼下筆	捘下筆		ocr3b:挼→捘(zun3,轉按)
+entry_patch	挼倒手|0|sense|0	h	挼倒手	捘倒手		ocr3b:挼→捘(zun3,扭傷)
+entry_patch	挼倒脚|0|sense|0	h	挼倒脚	捘倒脚		ocr3b:挼→捘(zun3,扭傷)
+entry_patch	挽下頷|0|sense|0	h	挽下頷	兜下頷		ocr3b:挽→兜(deu1,托下巴)
+entry_patch	捕廳|0|sense|0	g	chef de police dans un	chef de police dans un 縣 yán.		dsh:shard_2:L49204
+entry_patch	捭壤事|0|sense|0	h	捭壤事	捭壞事		ocr3b:壤→壞(fai5,敗壞)
+entry_patch	捱|0|ex|0	h	捱廷	捱延		ocr3b:廷→延(ian2,拖延)
+entry_patch	捱廷|0|sense|0	h	捱廷	捱延		ocr3b:廷→延(ian2,拖延)
+entry_patch	授|0|litEx|0	h	爾能屈己拜我吾即授則	爾能屈己拜我吾即授你		ocr3b:則→你(ni3,授你)
+entry_patch	掐|0|ex|5	h	草鞋唔好著愛掐脛	草鞋唔好著愛掐踭		ocr3b:脛→踭(zang1,腳踭)
+entry_patch	採茶且|0|sense|0	h	採茶且	採茶旦		ocr3b:且→旦(dan1,戲曲旦角)
+entry_patch	探|1|ex|0	h	探捶	探橋		ocr3b:捶→橋(kiau2,架橋)
+entry_patch	探捶|0|sense|0	h	探捶	探橋		ocr3b:捶→橋(kiau2,架橋)
+entry_patch	探擷|0|sense|0	h	探擷	採擷		ocr3b:探→採(cai,採擷)
+entry_patch	接|0|ex|1	h	交明接友	交朋接友		ocr3b:明→朋(pen2,交朋)
+entry_patch	推|2|ex|1	h	塞暑相推	寒暑相推		ocr3b:塞→寒(hon2, 寒暑)
+entry_patch	推廷|0|sense|0	h	推廷	推延		ocr3b:廷→延(ian5,推延)
+entry_patch	掩耳倫鈴|0|sense|0	h	掩耳倫鈴	掩耳偷鈴		ocr3b:倫→偷(teu1,偷鈴)
+entry_patch	掬扇|0|sense|0	h	掬扇	折扇		ocr3b:掬→折(zhad7,折扇)
+entry_patch	掽|0|ex|2	h	路係爛噲掽入	路係爛噲掽人		ocr3b:入→人(ngin5,掽人)
+entry_patch	揆|1|ex|0	h	脚揆唔倒底	脚揬唔倒底		ocr3b:揆→揬(dud8,觸到底)
+entry_patch	插|0|ex|0	h	插不	插墩		ocr3b:不→墩(dun3,插墩)
+entry_patch	插|0|ex|2	h	婦八家頭上插花	婦人家頭上插花		ocr3b:八→人(ngin5,婦人家)
+entry_patch	插不|0|sense|0	h	插不	插墩		ocr3b:不→墩(dun3,插墩)
+entry_patch	插庶|0|sense|0	h	插庶	插蔗		ocr3b:庶→蔗(zha5,甘蔗)
+entry_patch	插翻難飛|0|sense|0	h	插翻難飛	插翼難飛		ocr3b:翻→翼(id8,插翼難飛)
+entry_patch	揖|1|ex|0	g	faire cette salutation. (On'dit plus vulgairement	faire cette salutation. (On'dit plus vulgairement 唱喏 tch'óng yā 執喏 tchîþ yā ).		dsh:shard_1:L80158
+entry_patch	揚|1|ex|3	h	與揚聖體	舉揚聖體		ocr3b:與→舉(gi3,舉揚聖體)
+entry_patch	揚頌|0|sense|0	h	揚頌	頌揚		ocr3b:揚頌→頌揚(音序對調)
+entry_patch	揣|0|litEx|0	h	不揣譜陋	不揣譾陋		ocr3b:譜→譾(zien3,譾陋)
+entry_patch	揦揀翻|0|sense|0	h	揦揀翻	揦揦翻		ocr3b:揀→揦(lad7,揦揦翻)
+entry_patch	揮|0|ex|3	g	pour m	pour manier la fronde il s'y entend.		dsh:shard_1:L6351
+entry_patch	搆|0|ex|1	h	彼搆它立基深固	彼搆宅立基深固		ocr3b:它→宅(ced8, 宅形近)
+entry_patch	搇|0|ex|5	h	刑鬼搇倒	分鬼搇倒		ocr3b:刑→分(bun1，被鬼壓)
+entry_patch	搖|0|ex|2	h	搖樹好趺子	搖樹好跌子		ocr3b:趺→跌(died7, 跌落)
+entry_patch	搣哀人|0|sense|0	h	搣哀人	搣衰人		ocr3b:哀→衰(soi1, 衰形近)
+entry_patch	搣擔|0|sense|0	h	搣擔	揩擔		ocr3b:搣→揩(kai1, 挑擔)
+entry_patch	搣盬交米|0|sense|0	h	搣盬交米	搣鹽交米		ocr3b:盬→鹽(iam5,鹽)
+entry_patch	搣粗|0|sense|0	h	搣粗	揩粗		ocr3b:搣→揩(kai1, 挑擔)
+entry_patch	搭|0|ex|3	h	搭艙	搭船		ocr3b:艙→船(shon2, 搭船)
+entry_patch	搭八買|0|sense|0	h	搭八買	搭人買		ocr3b:八→人(ngin2, 託人買)
+entry_patch	搭膊巾|0|sense|0	g	petite pièce d'étoffe ou de cuir que les portefaix mettent sur l'épaule pour adoucir le frottement du bâton. (V.	petite pièce d'étoffe ou de cuir que les portefaix mettent sur l'épaule pour adoucir le frottement du bâton. (V. 肩 kiān).		dsh:shard_3:L48274
+entry_patch	搭艙|0|sense|0	h	搭艙	搭船		ocr3b:艙→船(shon2, 搭船)
+entry_patch	搯飯|0|sense|0	g	mettre du	mettre du riz dans un bol.		dsh:shard_4:L5869
+entry_patch	携有梃刃|0|sense|0	g	armés d'é-	armés d'épées et de bâtons. (Marc. xiv. 43).		dsh:shard_1:L63694
+entry_patch	摸蜆彀|0|sense|0	h	摸蜆彀	摸蜆殼		ocr3b:彀→殼(hog7, 蜆殼)
+entry_patch	摹|0|litEx|0	h	摹傲古人	摹仿古人		ocr3b:傲→仿(fong3, 模仿)
+entry_patch	摺|0|ex|1	h	兩摺	摺兩		ocr3b:兩摺→摺兩(zhab7 leong3)
+entry_patch	撃|0|ex|2	h	撃開沙灰來哂	撃開沙灰來晒		ocr3b:哂→晒(sai5, 曬乾)
+entry_patch	撇|0|ex|1	h	唐字難記撇晝多	唐字難記撇畫多		ocr3b:晝→畫(vag7, 筆畫)
+entry_patch	撑牛|0|sense|0	h	撑牛	掌牛		ocr3b:撑→掌(zhong3, 掌牛放牛)
+entry_patch	撑牛賣牛|0|sense|0	h	撑牛賣牛	掌牛賣牛		ocr3b:撑→掌(zhong3, 掌牛放牛)
+entry_patch	撥|0|ex|4	h	兵兵撥撥	乒乒撥撥		ocr3b:兵→乒(bid8, 乒乒撥撥)
+entry_patch	播|0|litEx|0	h	烏能播種乎	鳥能播種乎		ocr3b:烏→鳥(niau1, 鳥能播種)
+entry_patch	播漿|0|sense|0	h	播漿	擂漿		ocr3b:播→擂(lui1, 擂漿調漿)
+entry_patch	擔|0|ex|2	h	搣擔	揩擔		ocr3b:搣→揩(kai1, 挑擔)
+entry_patch	擔呂|0|sense|0	h	擔呂	擔名		ocr3b:呂→名(miang2, 擔名貪名)
+entry_patch	擣鼻|0|sense|0	h	擣鼻	擤鼻		ocr3b:擣→擤(sen3, 擤鼻)
+entry_patch	擱躭|0|sense|0	h	擱躭	耽擱		ocr3b:擱躭倒置，音義合耽擱
+entry_patch	擴匀|0|sense|0	h	擴匀	摝匀		ocr3b:擴→摝(lug7, 摝匀)
+entry_patch	擷|0|ex|0	h	探擷	採擷		ocr3b:探→採(cai,採擷)
+entry_patch	擺九碗茱|0|sense|0	h	擺九碗茱	擺九碗菜		ocr3b:茱→菜(coi5, 九碗菜)
+entry_patch	擺砲|0|sense|0	h	擺砲	擺砣		ocr3b:砲→砣(to2, 擺砣)
+entry_patch	攤|0|ex|2	h	祭衣攤開來哂	祭衣攤開來晒		ocr3b:哂→晒(sai5, 曬乾)
+entry_patch	攪壤|0|sense|0	h	攪壤	攪壞		ocr3b:壤→壞(fai5, 攪壞)
+entry_patch	放|0|ex|2	h	放落雞籠	放落籮籠		ocr3b:雞→籮(lo5, 籃)
+entry_patch	放落雞籠|0|sense|0	h	放落雞籠	放落籮籠		ocr3b:雞→籮(lo5, 籃)
+entry_patch	政|0|ex|1	h	謙政王	攝政王		ocr3b:謙→攝(niab7, 攝政王)
+entry_patch	故意割人|0|sense|0	h	故意割人	故意害人		ocr3b:割→害(hoi5, 害人)
+entry_patch	敢死隊|0|sense|0	g	(appelés aussi	(appelés aussi 鐵血會 t'iêt hiêt fî) assassins politiques.		dsh:shard_3:L66351
+entry_patch	散|2|ex|0	h	霧霧散散	零零散散		ocr3b:霧霧→零零(lang2, 散亂)
+entry_patch	散網|0|sense|0	g	niòng (p'aō miòng jeter l'épervier.	jeter l'épervier.		dsh:shard_4:L39614
+entry_patch	散網|0|sense|0	r	sán	sán miòng		dsh:shard_4:L39614
+entry_patch	散脯雞|0|sense|0	h	散脯雞	散脯羅		ocr3b:雞→羅(lo2, 脯羅鍋)
+entry_patch	敬祖父|0|sense|0	h	敬祖父	敬祖公		ocr3b:父→公(gung1, 祖公)
+entry_patch	整令|0|sense|0	h	整令	整合		ocr3b:令→合(hab8, 整合)
+entry_patch	文淵閣|0|sense|0	g	le palais du	le palais du 正宰相 tchín tsaì sióng premier ministre.		dsh:shard_1:L22658
+entry_patch	料|0|litEx|0	h	不料魔鬼哄騸厄娃	不料魔鬼哄騙厄娃		ocr3b:騸→騙(pien5, 哄騙)
+entry_patch	斜|0|ex|3	h	雨斜斜落遮身唔倒	雨斜斜來遮身唔倒		ocr3b:落→來(loi2, 雨斜斜來)
+entry_patch	斫|0|ex|1	h	斫柒	斫柴		ocr3b:柒→柴(ciau2,砍柴)
+entry_patch	斫柒|0|sense|0	h	斫柒	斫柴		ocr3b:柒→柴(ciau2,砍柴)
+entry_patch	新|0|ex|4	h	新橫	新樣		ocr3b:橫→樣(iong5,新樣式)
+entry_patch	新橫|0|sense|0	h	新橫	新樣		ocr3b:橫→樣(iong5,新樣式)
+entry_patch	方|0|litEx|2	h	毋雖責他大方過餘	母雖責他大方過餘		ocr3b:毋→母(mu1,母親)
+entry_patch	於|0|ex|5	h	於船雀比辣多	於般雀比辣多		ocr3b:船→般(ban1,般雀比拉多)
+entry_patch	旗|0|ex|0	h	抓旗	掛旗		ocr3b:抓→掛(gua1, 掛旗)
+entry_patch	旨|0|ex|2	g	recevoir une réponse ou un	recevoir une réponse ou un décret de l'empereur.		dsh:shard_2:L64017
+entry_patch	旨糖|0|sense|0	h	旨糖	白糖		ocr3b:旨→白(pag8,白糖)
+entry_patch	旱|0|ex|5	g	voie de terre (par opposition à	voie de terre (par opposition à 水 路 chouì loú voie par eau).		dsh:shard_3:L13317
+entry_patch	旱路|0|sense|0	g	voie de terre (par opposition à	voie de terre (par opposition à 水 路 chouì loú voie par eau).		dsh:shard_3:L13317
+entry_patch	昌|0|ex|0	h	氷昌	光昌		ocr3b:氷→光(guong1,光昌)
+entry_patch	明友|0|sense|0	h	明友	朋友		ocr3b:明→朋(pen2, 朋友)
+entry_patch	明日|0|sense|0	g	demain (cette expression varie beaucoup selon les pays. On dit: 晨朝 | chîn tchaō gnǐt	demain (cette expression varie beaucoup selon les pays. On dit: 晨朝 | chîn tchaō gnǐt 天光 | t'iēn kouōng gnǐt 韶 早 chaô tsaò etc.).		dsh:shard_4:L9747
+entry_patch	易得謹|0|sense|0	h	易得謹	易得講		ocr3b:謹→講(gong3,易得講)
+entry_patch	昭|0|litEx|2	h	各貴信德昭著	名貴信德昭著		ocr3b:各→名(miang3,名聲)
+entry_patch	是非|0|sense|0	g	le vrai et le faux (Voir	le vrai et le faux (Voir 是 ché).		dsh:shard_1:L6274
+entry_patch	晋攤|0|sense|0	g	jeu de hasard ressemblant, en petit, au	jeu de hasard ressemblant, en petit, au 花會 fā fí (voir fí), avec cette différence que les numéros (ou les lettres) sont tirés aussitôt après la mise des enjeux. Celui qui a gagné touche trois fois son enjeu. (V. fān).		dsh:shard_2:L55641
+entry_patch	晋攤|0|sense|0	h	晋攤	番攤		ocr3b:晋→番(fan1,番攤)
+entry_patch	晚生|0|sense|0	g	jeune homme, moi (opposé à	jeune homme, moi (opposé à 先生 siēn sēn vous, monsieur).		dsh:shard_3:L74482
+entry_patch	暗殺黨|0|sense|0	g	les terroristes, assas-	les terroristes, assassins.		dsh:shard_4:L65226
+entry_patch	暢|0|ex|0	g	i'ǎt	pénétrer par l'intelligence, comprendre facilement.		dsh:shard_1:L59441
+entry_patch	暢|0|ex|0	r	tch'òng	tch'òng i'ǎt		dsh:shard_1:L59441
+entry_patch	暢達|0|sense|0	g	i'ǎt	pénétrer par l'intelligence, comprendre facilement.		dsh:shard_1:L59441
+entry_patch	暢達|0|sense|0	r	tch'òng	tch'òng i'ǎt		dsh:shard_1:L59441
+entry_patch	暮|0|litEx|2	h	自暮達且	自暮達旦		ocr3b:且→旦(dan5,達旦)
+entry_patch	暴設露骨|0|sense|0	h	暴設露骨	暴屍露骨		ocr3b:設→屍(shii1,暴屍)
+entry_patch	會慶日|0|sense|0	h	會慶日	國慶日		ocr3b:會→國(gued7,國慶)
+entry_patch	會試|0|sense|0	g	concours qui se faisait à la capitale pour le degré de	concours qui se faisait à la capitale pour le degré de 進士 tsín sé (doctorat).		dsh:shard_2:L2797
+entry_patch	有|0|ex|5	h	吂有天吂地有個時候	吂有天吂有地個時候		ocr3b:地/有互乙成有地
+entry_patch	有人爲證|0|sense|0	g	il y a des per-	il y a des personnes qui certifient; il y a des témoins.		dsh:shard_3:L58105
+entry_patch	有兜|0|sense|0	g	dans certains pays veut d	dans certains pays veut dire un grand nombre. superlatif.		dsh:shard_4:L61580
+entry_patch	有餘乖|0|sense|0	h	有餘乖	有餘剩		ocr3b:乖→剩(shin5, 有餘剩)
+entry_patch	朔|0|ex|2	h	正月朔且	正月朔旦		ocr3b:且→旦(dan5, 朔旦)
+entry_patch	望|0|ex|5	h	望櫻	望樓		ocr3b:櫻→樓(leu2, 望樓)
+entry_patch	望櫻|0|sense|0	h	望櫻	望樓		ocr3b:櫻→樓(leu2, 望樓)
+entry_patch	望港|0|sense|0	g	pour dire	pour dire 枉講 vòng kòng tu parles en vain.		dsh:shard_1:L24291
+entry_patch	未賄先知|0|sense|0	h	未賄先知	未卜先知		ocr3b:賄→卜(bug7, 未卜先知)
+entry_patch	本錢晤够|0|sense|0	h	本錢晤够	本錢唔够		ocr3b:晤→唔(m1, 唔夠)
+entry_patch	权|0|ex|0	g	fourche d'agricul-	fourche d'agriculteur.		dsh:shard_2:L67261
+entry_patch	杉|0|ex|0	h	杉櫥	杉樹		ocr3b:櫥→樹(shu5, 杉樹)
+entry_patch	杉|0|ex|2	h	杉笏	杉簕		ocr3b:笏→簕(ned8, 杉刺)
+entry_patch	杉子妠|0|sense|0	h	杉子妠	杉子簕		ocr3b:妠→簕(ned8, 杉針)
+entry_patch	杉櫥|0|sense|0	h	杉櫥	杉樹		ocr3b:櫥→樹(shu5, 杉樹)
+entry_patch	杉笏|0|sense|0	h	杉笏	杉簕		ocr3b:笏→簕(ned8, 杉刺)
+entry_patch	杠|0|ex|4	h	轎杠斷了晤利勢	轎杠斷了唔利勢		ocr3b:晤→唔(m1, 否定)
+entry_patch	柑|0|ex|3	g	orange "main de	orange "main de Bouddha (ou 五爪櫞 ng tsào yân citron "main de Bouddha").		dsh:shard_4:L14153
+entry_patch	柱|0|ex|0	h	右柱	石柱		ocr3b:右→石(shag8, 石柱)
+entry_patch	根|0|ex|5	h	佢鋨個根底晤正大	佢鋨個根底唔正大		ocr3b:晤→唔(m1, 否定)
+entry_patch	桌皿|0|sense|0	h	桌皿	桌面		ocr3b:皿→面(mien5, 桌面)
+entry_patch	梃|0|ex|0	g	armés d'é-	armés d'épées et de bâtons. (Marc. xiv. 43).		dsh:shard_1:L63694
+entry_patch	梆根|0|sense|0	h	梆根	挷根		ocr3b:梆→挷(bang1, 拔根)
+entry_patch	梆縱角|0|sense|0	h	梆縱角	挷縱角		ocr3b:梆→挷(bang1, 拉)
+entry_patch	條徃|0|sense|0	h	條徃	條件		ocr3b:徃→件(kian5, 條件)
+entry_patch	棕|0|ex|5	h	棕素	棕索		ocr3b:素→索(sog7, 棕繩)
+entry_patch	棕展|0|sense|0	h	棕展	棕屐		ocr3b:展→屐(kiag8, 木屐)
+entry_patch	棕素|0|sense|0	h	棕素	棕索		ocr3b:素→索(sog7, 棕繩)
+entry_patch	椅塾|0|sense|0	h	椅塾	椅墊		ocr3b:塾→墊(dien3, 椅墊)
+entry_patch	椰|1|ex|1	h	椰穀	椰殼		ocr3b:穀→殼(hog7, 椰殼)
+entry_patch	椰穀|0|sense|0	h	椰穀	椰殼		ocr3b:穀→殼(hog7, 椰殼)
+entry_patch	椴|0|ex|2	h	人賬該椴還個	人賬該當還個		ocr3b:椴→當，音義皆合
+entry_patch	椴|0|ex|3	h	該椴罰	該當罰		ocr3b:椴→當，該當罰合義
+entry_patch	椴|0|ex|4	h	該椴受苦	該當受苦		ocr3b:椴→當，該當合義
+entry_patch	椴|0|ex|5	h	人該椴死	人該當死		ocr3b:椴→當(dong1,該當)
+entry_patch	椴|0|litEx|0	h	門戶不相椴	門戶不相當		ocr3b:椴→當，不相當合義
+entry_patch	椴下|0|sense|0	h	椴下	當下		ocr3b:椴→當，當下為本詞
+entry_patch	椴國|0|sense|0	h	椴國	當國		ocr3b:椴→當，當國合義
+entry_patch	椴塲|0|sense|0	h	椴塲	當塲		ocr3b:椴→當，當塲合義
+entry_patch	椴家|0|sense|0	h	椴家	當家		ocr3b:椴→當，當家合義
+entry_patch	椴時|0|sense|0	h	椴時	當時		ocr3b:椴→當，當時合義
+entry_patch	椴然|0|sense|0	h	椴然	當然		ocr3b:椴→當，當然合義
+entry_patch	椴然之理|0|sense|0	h	椴然之理	當然之理		ocr3b:椴→當；理字存疑不改
+entry_patch	椴相公|0|sense|0	h	椴相公	當相公		ocr3b:椴→當，音義皆合
+entry_patch	椴門|0|sense|0	h	椴門	當門		ocr3b:椴→當，當門合義
+entry_patch	椴面|0|sense|0	h	椴面	當面		ocr3b:椴→當，當面合義
+entry_patch	椴面話|0|sense|0	h	椴面話	當面話		ocr3b:椴→當，當面話合義
+entry_patch	椴風|0|sense|0	h	椴風	當風		ocr3b:椴→當，當風合義
+entry_patch	標|0|ex|3	g	monument commémoratif, signe, souvenir quelconque. (V.	monument commémoratif, signe, souvenir quelconque. (V. 表 piaò.)		dsh:shard_4:L46716
+entry_patch	標記|0|sense|0	g	monument commémoratif, signe, souvenir quelconque. (V.	monument commémoratif, signe, souvenir quelconque. (V. 表 piaò.)		dsh:shard_4:L46716
+entry_patch	樹桃|0|sense|0	h	樹桃	樹桄		ocr3b:桃→桄(guang1, 樹枝)
+entry_patch	樹極|0|sense|0	h	樹極	樹椏		ocr3b:極→椏(a1, 樹椏分叉)
+entry_patch	橐|0|ex|1	h	橐開	橐駝		ocr3b:開→駝(to2, 橐駝=駱駝)
+entry_patch	橐開|0|sense|0	h	橐開	橐駝		ocr3b:開→駝(to2, 橐駝=駱駝)
+entry_patch	機器|0|sense|0	g	machine. (Voir	machine. (Voir 機 kī.)		dsh:shard_1:L11750
+entry_patch	機闢砲|0|sense|0	h	機闢砲	機關砲		ocr3b:闢→關(guan1, 機關砲)
+entry_patch	歇|0|ex|2	h	狐狸竈肚歇	狐狸窿肚歇		ocr3b:竈→窿(lung1, 洞裡)
+entry_patch	歇|1|ex|5	h	做戲做完停鐲歇鼓	做戲做完停鑼歇鼓		ocr3b:鐲→鑼(lo2, 鑼鼓)
+entry_patch	歊|0|ex|0	h	係藥等佢歊下子正拿來	煲藥等佢歊下子正拿來		ocr3b:係→煲(bo1, 煲藥)
+entry_patch	歌|0|litEx|0	h	你不見伯爾之神逐日歌享祭物乎	你不見伯爾之神逐日歆享祭物乎		ocr3b:歌→歆(him3, 歆享)
+entry_patch	歌|0|litEx|1	h	懇祈爾歌納我等之苦爲前罪之補贖	懇祈爾歆納我等之苦爲前罪之補贖		ocr3b:歌→歆(him3, 歆納)
+entry_patch	歎|1|ex|2	g	pousser un soupir occasion-	pousser un soupir occasionné par la plainte, gémir, murmurer.		dsh:shard_4:L55767
+entry_patch	止|0|ex|2	h	止意	止息		ocr3b:意→息(sid8, 止息=停止休息)
+entry_patch	止意|0|sense|0	h	止意	止息		ocr3b:意→息(sid8, 止息=停止休息)
+entry_patch	正月朔且|0|sense|0	h	正月朔且	正月朔旦		ocr3b:且→旦(dan5, 朔旦)
+entry_patch	武弁依合|0|sense|0	g	les officiers obéi-	les officiers obéirent. (V. S.)		dsh:shard_2:L47381
+entry_patch	武弁依合|0|sense|0	h	武弁依合	武弁依令		dsh:shard_2:L47381
+entry_patch	武弁依合|0|sense|0	r	von p'ién v lín	vōu p'ién y lín		dsh:shard_2:L47381
+entry_patch	殃|0|litEx|0	h	邪魔惡人墮受永殃	邪魔惡人墜受永殃		ocr3b:墮→墜(chui5, 墜落受苦)
+entry_patch	殊|0|ex|0	h	殊思	殊恩		ocr3b:思→恩(en1, 殊恩=特別恩典)
+entry_patch	殊思|0|sense|0	h	殊思	殊恩		ocr3b:思→恩(en1, 殊恩=特別恩典)
+entry_patch	殮|0|ex|0	h	殮屋	殮屍		ocr3b:屋→屍(shii1,殮屍)
+entry_patch	殮屋|0|sense|0	h	殮屋	殮屍		ocr3b:屋→屍(shii1,殮屍)
+entry_patch	殮設|0|sense|0	h	殮設	殮屍		ocr3b:設→屍(shii1,殮屍)
+entry_patch	殺豉|0|sense|0	h	殺豉	殺戮		ocr3b:豉→戮(liug8,殺戮)
+entry_patch	殼|1|ex|0	h	殼擺	夠擺		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼|1|ex|1	h	殼咯	夠咯		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼|1|ex|2	h	殼足	夠足		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼|1|ex|3	h	儘殼	儘夠		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼|1|ex|4	h	殼用	夠用		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼|1|ex|5	h	殼使	夠使		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼使|0|sense|0	h	殼使	夠使		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼咯|0|sense|0	h	殼咯	夠咯		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼唔殼|0|sense|0	h	殼唔殼	夠唔夠		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼擺|0|sense|0	h	殼擺	夠擺		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼攪|0|sense|0	h	殼攪	夠攪		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼用|0|sense|0	h	殼用	夠用		ocr3b:殼→夠(geu5,足夠)
+entry_patch	殼足|0|sense|0	h	殼足	夠足		ocr3b:殼→夠(geu5,足夠)
+entry_patch	每|0|ex|4	g	vóng c'est cha-	c'est chaque fois comme cela.		dsh:shard_4:L38794
+entry_patch	每|0|ex|4	h	每倭呌樸	每係咁樣		dsh:shard_4:L38794
+entry_patch	每|0|ex|4	r	mī-mī hé: àn	mī·mī hé· àn yóng		dsh:shard_4:L38794
+entry_patch	每倭呌樸|0|sense|0	g	vóng c'est cha-	c'est chaque fois comme cela.		dsh:shard_4:L38794
+entry_patch	每倭呌樸|0|sense|0	h	每倭呌樸	每係咁樣		dsh:shard_4:L38794
+entry_patch	每倭呌樸|0|sense|0	r	mī-mī hé: àn	mī·mī hé· àn yóng		dsh:shard_4:L38794
+entry_patch	比|0|ex|3	h	今你大裡晤比你還細	今你大裡唔比你還細		ocr3b:晤→唔(mu2,否定)
+entry_patch	毛指尾|0|sense|0	h	毛指尾	手指尾		ocr3b:毛→手(shu1，手指尾)
+entry_patch	毛滑|0|sense|0	h	毛滑	手滑		ocr3b:毛→手(shu3，手滑)
+entry_patch	氏|1|ex|1	h	訾背	外背		ocr3b:訾→外(ngoi5，外背)
+entry_patch	氣抽|0|sense|0	h	氣抽	抽氣		ocr3b:倒文，抽氣=haleter
+entry_patch	水上|0|sense|0	h	水上	上水		ocr3b:水上→上水(音序倒)
+entry_patch	水係汶|0|sense|0	g	l'eau est toute trou-	l'eau est toute trouble.		dsh:shard_1:L75760
+entry_patch	水師統頜|0|sense|0	h	水師統頜	水師統領		ocr3b:頜→領(leang1，統領)
+entry_patch	氷昌|0|sense|0	h	氷昌	光昌		ocr3b:氷→光(guong1,光昌)
+entry_patch	永|0|ex|4	h	天主永遠堂在	天主永遠常在		ocr3b:堂→常(shong5，常在)
+entry_patch	汶|1|ex|0	g	l'eau est toute trou-	l'eau est toute trouble.		dsh:shard_1:L75760
+entry_patch	汶|1|ex|4	h	汶水擴鮮水企	汶水摝鮮水企		ocr3b:擴→摝(lug8，攪汶水)
+entry_patch	沙僝|0|sense|0	h	沙僝	沙煲		ocr3b:僝→煲(bo1,沙煲陶鍋)
+entry_patch	沙痲|0|sense|0	h	沙痲	沙淋		ocr3b:痲→淋(lim5,沙淋病名)
+entry_patch	沙穀禾|0|sense|0	h	沙穀禾	沙穀米		ocr3b:禾→米(mi3,沙穀米西米)
+entry_patch	沙虫|0|sense|0	g	microbe qui s'atta	microbe qui s'attache à la plante des pieds, ronge l'épiderme et fait venir une plaie.		dsh:shard_2:L49672
+entry_patch	沸|0|ex|2	h	烝沸水	煲沸水		ocr3b:烝→煲(bo1,煲水燒水)
+entry_patch	沸|0|ex|4	h	沸水晤响	沸水唔响		ocr3b:晤→唔(mu2,客家否定)
+entry_patch	沸水晤响|0|sense|0	h	沸水晤响	沸水唔响		ocr3b:晤→唔(mu2,客家否定)
+entry_patch	沾|0|ex|4	g	(plus vulg.	(plus vulg. 打帮人 tà pōng gnîn) implorer l'aide de quelqu'un ; recevoir assistance de quelqu'un.		dsh:shard_3:L56815
+entry_patch	沾|1|ex|1	h	上沾	上釉		ocr3b:沾→釉(iu5,上釉)
+entry_patch	沾帮人|0|sense|0	g	implorer l'assistance de quelqu'un, recevoir assistance. (V.	implorer l'assistance de quelqu'un, recevoir assistance. (V. 沾 tchām).		dsh:shard_4:L48631
+entry_patch	沾帮人|1|sense|0	g	(plus vulg.	(plus vulg. 打帮人 tà pōng gnîn) implorer l'aide de quelqu'un ; recevoir assistance de quelqu'un.		dsh:shard_3:L56815
+entry_patch	泉|0|ex|3	h	泉水早帛裡	泉水旱帛裡		ocr3b:早→旱(hon1,泉水乾)
+entry_patch	法約|0|sense|0	h	法約	約法		ocr3b:法約倒置，音義作約法
+entry_patch	泡|2|ex|2	h	酒塞泡泡胙胙	酒塞泡泡胮胮		ocr3b:胙→胮(pang1,腫脹浮起)
+entry_patch	泰|0|litEx|0	h	泰酉	泰西		ocr3b:酉→西(si1,泰西西方)
+entry_patch	泰章|0|sense|0	h	泰章	奏章		ocr3b:泰→奏(zeu5,奏章)
+entry_patch	洒壺嘴|0|sense|0	h	洒壺嘴	酒壺嘴		ocr3b:洒→酒(ziu3，酒壺嘴)
+entry_patch	洒餠|0|sense|0	h	洒餠	酒餠		ocr3b:洒→酒(ziu1，酒餅)
+entry_patch	洵涬|0|sense|0	h	洵涬	洶涬		ocr3b:洵→洶(hiung1，音合)
+entry_patch	活茱秧|0|sense|0	h	活茱秧	活菜秧		ocr3b:茱→菜(coi5，菜秧)
+entry_patch	海鳥|0|sense|0	h	海鳥	海島		ocr3b:鳥→島(do3，海島)
+entry_patch	涇渭|0|sense|0	g	rivière du	rivière du 陝西 chàm-sī dont l'eau est trouble (V. kìn).		dsh:shard_3:L75165
+entry_patch	消閟|0|sense|0	h	消閟	消悶		ocr3b:閟→悶(mun3，消悶)
+entry_patch	涬|1|ex|0	h	洵涬	洶涬		ocr3b:洵→洶(hiung1，音合)
+entry_patch	淙|0|ex|1	h	淙荼	淙茶		ocr3b:荼→茶(茶 ca2)
+entry_patch	淙荼|0|sense|0	h	淙荼	淙茶		ocr3b:荼→茶(茶 ca2)
+entry_patch	淨|0|ex|3	h	矧淨	刮淨		ocr3b:矧→刮(刮淨, guad7)
+entry_patch	混|0|ex|3	h	混賑	混賬		ocr3b:賑→賬(混賬, zhong5)
+entry_patch	混賑|0|sense|0	h	混賑	混賬		ocr3b:賑→賬(混賬, zhong5)
+entry_patch	淺簿|0|sense|0	h	淺簿	淺薄		ocr3b:簿→薄(淺薄, pog8)
+entry_patch	渭|1|ex|0	g	rivière du	rivière du 陝西 chàm-sī dont l'eau est trouble (V. kìn).		dsh:shard_3:L75165
+entry_patch	湖|0|ex|2	h	牛汝湖	牛汶湖		ocr3b:汝→汶(vun5,牛汶湖)
+entry_patch	湯|0|ex|3	h	係湯	煲湯		ocr3b:係→煲(bo1, 煲湯)
+entry_patch	溜|2|ex|5	h	捉魚子晤穩噲溜走	捉魚子唔穩噲溜走		ocr3b:晤→唔(m1,否定詞)
+entry_patch	滑|0|ex|3	h	溜苦石滑溜溜	溜苔石滑溜溜		ocr3b:苦→苔(toi2,苔石)
+entry_patch	滿面喜色|0|sense|0	g	rayonner de嚇 倒 面 變 (ou 轉 | hâc taò mién pién	rayonner de joie.		dsh:shard_2:L51451
+entry_patch	漢|0|ex|1	g	hón gnîn homme de la race chinoise (par opposition aux Mandchoux	homme de la race chinoise (par opposition aux Mandchoux 旗人 k'i gnîn ou Barbares 蠻家 mân kā).		dsh:shard_3:L13388
+entry_patch	漢|0|ex|1	h	漢	漢人		dsh:shard_3:L13388
+entry_patch	漢|0|ex|1	r	A	hón gnîn		dsh:shard_3:L13388
+entry_patch	漬|1|ex|1	h	著呢衫過漬汙	著呢衫過漬汗		ocr3b:汙→汗(hon5, 汗水)
+entry_patch	漿|0|ex|3	h	蹍漿泥好結縛	蹍漿泥好結磚		ocr3b:縛→磚(zhon1, 結磚)
+entry_patch	潑|0|ex|5	h	潑薑	潑糞		ocr3b:薑→糞(bun5, 撒糞)
+entry_patch	潑薑|0|sense|0	h	潑薑	潑糞		ocr3b:薑→糞(bun5, 撒糞)
+entry_patch	潮州府|0|sense|0	g	préfecture de Tch'aô tchou. (Désormais il n'y a plus de	préfecture de Tch'aô tchou. (Désormais il n'y a plus de 府 fou ni de 州 tchou il n'y a que des 縣 yán. Cette réforme a été faite par la République chinoise en 1911.)		dsh:shard_2:L7636
+entry_patch	潮紙|0|sense|0	h	潮紙	潮流		ocr3b:紙→流(liu2, 輿論潮流)
+entry_patch	澍|0|sense|0	g	Pluie bienfaisante. — Gratifier. entourer de soins; bienfait, faveur.— Em-	Pluie bienfaisante. — Gratifier. entourer de soins; bienfait, faveur.— Employé pour 注 tchoú se déverser dans.		dsh:shard_4:L59892
+entry_patch	濞|0|ex|1	h	口涎濞入面	口涎濞人面		ocr3b:入→人(ngin3, 唾液人面)
+entry_patch	濟|0|ex|0	g	la traverse laite... (Pl.)	la traversée faite... (Pl.)		dsh:shard_1:L69851
+entry_patch	瀉|0|ex|2	h	愛別住瀉正好	愛別佢瀉正好		ocr3b:住→佢(gi2, 指他)
+entry_patch	灘|0|ex|2	h	挪灘	挷灘		ocr3b:挪→挷(bang1, 拉船)
+entry_patch	火利|1|sense|0	g	flamme (ailleurs	flamme (ailleurs 火焰 fò yám, fò liám).		dsh:shard_2:L32182
+entry_patch	災|0|ex|2	g	dépenser de l'argent (en superstitions pour calmer les esprits) et s'épargner des calamités. (V.	dépenser de l'argent (en superstitions pour calmer les esprits) et s'épargner des calamités. (V. 折 tchât)		dsh:shard_3:L67547
+entry_patch	炙|0|ex|0	h	炙孑	炙子		ocr3b:孑→子(zii3)
+entry_patch	炙孑|0|sense|0	h	炙孑	炙子		ocr3b:孑→子(zii3)
+entry_patch	烙|0|litEx|0	h	然後紅鈇烙其傷	然後紅鐵烙其傷		ocr3b:鈇→鐵(tied7)
+entry_patch	烝沸水|0|sense|0	h	烝沸水	煲沸水		ocr3b:烝→煲(bo1,煲水燒水)
+entry_patch	焚|0|ex|2	h	焚燒笏頭	焚燒竻頭		ocr3b:笏→竻(ned8)
+entry_patch	焚燒笏頭|0|sense|0	h	焚燒笏頭	焚燒竻頭		ocr3b:笏→竻(ned8)
+entry_patch	無流蛞|0|sense|0	g	qui n’est d’aucune classe, voyou, vaurien (voir	qui n’est d’aucune classe, voyou, vaurien (voir 蛞 kouaì).		dsh:shard_4:L34200
+entry_patch	焰|0|sense|0	g	.8 燄 86,12 爛 86,16	(V. Liám). Flamme, flamber.		dsh:shard_1:L77167
+entry_patch	焰|0|sense|0	r		Yám		dsh:shard_1:L77167
+entry_patch	煉丹|0|sense|0	g	purifier le cinabre par le feu. (Voir	purifier le cinabre par le feu. (Voir 丹 tān.)		dsh:shard_2:L33294
+entry_patch	煎|0|ex|3	h	煎鯉	煎魚		ocr3b:鯉→魚(ng, 煎魚)
+entry_patch	煎鯉|0|sense|0	h	煎鯉	煎魚		ocr3b:鯉→魚(ng, 煎魚)
+entry_patch	煤飯|0|sense|0	g	cuire le riz (dans le	cuire le riz (dans le 鍋頭 vǒc t'eoû).		dsh:shard_3:L5842
+entry_patch	煤飯|0|sense|0	h	煤飯	煠飯		ocr3b:煤→煠(sab7, 煠飯)
+entry_patch	煩|0|ex|2	h	煩閟	煩悶		ocr3b:閟→悶(mun3, 煩悶)
+entry_patch	煩閟|0|sense|0	h	煩閟	煩悶		ocr3b:閟→悶(mun3, 煩悶)
+entry_patch	熟|0|ex|3	h	雞醬熟過頭	雞春熟過頭		ocr3b:醬→春(chun1, 雞春=蛋)
+entry_patch	熟識人|0|sense|0	g	ou bien	ou bien 相 | 個人 siōng choǔc ké· gnîn homme bien connu, avec qui on a de fréquents rapports.		dsh:shard_4:L4659
+entry_patch	熬|0|ex|4	h	熬火藍	熬火鹽		ocr3b:藍→鹽(iam2, 熬火鹽)
+entry_patch	熬火藍|0|sense|0	h	熬火藍	熬火鹽		ocr3b:藍→鹽(iam2, 熬火鹽)
+entry_patch	熰|0|ex|0	h	熰笏頭	熰竻頭		ocr3b:笏→竻(ned8, 荊棘)
+entry_patch	熰笏頭|0|sense|0	h	熰笏頭	熰竻頭		ocr3b:笏→竻(ned8, 荊棘)
+entry_patch	熱|0|ex|3	h	熱杉	熱衫		ocr3b:杉→衫(sam1, 衣衫)
+entry_patch	熱杉|0|sense|0	h	熱杉	熱衫		ocr3b:杉→衫(sam1, 衣衫)
+entry_patch	熱皮|0|sense|0	h	熱皮	熟皮		ocr3b:熱→熟(shug8, 熟皮)
+entry_patch	熻|0|ex|2	h	熻壤	熻壞		ocr3b:壤→壞(fai5, 損壞)
+entry_patch	熻|0|ex|4	h	門房麼窗噲熻死人	間房麼窗噲熻死人		ocr3b:門→間(gian1, 房間)
+entry_patch	熻壤|0|sense|0	h	熻壤	熻壞		ocr3b:壤→壞(fai5, 損壞)
+entry_patch	燂|0|ex|4	h	燂燒	燂燥		ocr3b:燒→燥(zau1, 烘乾)
+entry_patch	燂燒|0|sense|0	h	燂燒	燂燥		ocr3b:燒→燥(zau1, 烘乾)
+entry_patch	燒|0|ex|2	h	燒納	燒紙		ocr3b:納→紙(zhii3, 燒紙錢)
+entry_patch	燒納|0|sense|0	h	燒納	燒紙		ocr3b:納→紙(zhii3, 燒紙錢)
+entry_patch	爍飯袋|0|sense|0	h	爍飯袋	煠飯袋		ocr3b:爍→煠(sab7, 水煮)
+entry_patch	版|0|ex|4	h	山版	出版		ocr3b:山→出(chud7, 出版)
+entry_patch	版|0|ex|5	h	山版新書	出版新書		ocr3b:山→出(chud7, 出版)
+entry_patch	牌扁|0|sense|0	g	inscription placée horizontalement au frontispice d'un bâtiment, ou au dessus d'une porte... (V.	inscription placée horizontalement au frontispice d'un bâtiment, ou au dessus d'une porte... (V. 牌 p'aî.)		dsh:shard_3:L47068
+entry_patch	牛|0|ex|4	h	闍牛	閹牛		ocr3b:闍→閹(iam1, 閹牛)
+entry_patch	牛汝湖|0|sense|0	h	牛汝湖	牛汶湖		ocr3b:汝→汶(vun5,牛汶湖)
+entry_patch	牛觸角|0|sense|0	g	le buffle donne de	le buffle donne de la corne.		dsh:shard_2:L60445
+entry_patch	牛魨|0|sense|0	h	牛魨	牛軛		ocr3b:魨→軛(ag8, 牛軛)
+entry_patch	牡|0|ex|0	h	托牡	牝牡		ocr3b:托→牝(pin3, 牝牡)
+entry_patch	物|1|ex|3	h	閉物	閑物		ocr3b:閉→閑(han5, 閑物)
+entry_patch	物倒裡頓|0|sense|0	h	物倒裡頓	物倒裡枕		ocr3b:頓→枕(zhim3, 枕)
+entry_patch	物頓|0|sense|0	h	物頓	物枕		ocr3b:頓→枕(zhim3, 枕)
+entry_patch	犁子還生|0|sense|0	h	犁子還生	梨子還生		ocr3b:犁→梨(li3, 梨子)
+entry_patch	狗閟枯|0|sense|0	h	狗閟枯	狗悶枯		ocr3b:閟→悶(mun3, 狗悶枯)
+entry_patch	猜|0|ex|2	h	猜着唔	猜唔着		ocr3b:着唔互倒，猜唔着
+entry_patch	猜着唔|0|sense|0	h	猜着唔	猜唔着		ocr3b:着唔互倒，猜唔着
+entry_patch	猪敗|0|sense|0	h	猪敗	猪販		ocr3b:敗→販(fan5, 猪販)
+entry_patch	猪油餿丁|0|sense|0	h	猪油餿丁	猪油餿了		ocr3b:丁→了(liau3,餿了)
+entry_patch	猫|0|ex|1	h	猫孑	猫子		ocr3b:孑→子(zii3,小貓)
+entry_patch	猫孑|0|sense|0	h	猫孑	猫子		ocr3b:孑→子(zii3,小貓)
+entry_patch	猴|0|ex|3	h	猴獻	猴戲		ocr3b:獻→戲(hi5,猴戲)
+entry_patch	猴獻|0|sense|0	h	猴獻	猴戲		ocr3b:獻→戲(hi5,猴戲)
+entry_patch	猶|0|ex|0	h	石猶	石獅		ocr3b:猶→獅(sii1,石獅)
+entry_patch	猶|0|ex|1	h	打猶唱曲麽面麽目	打獅唱曲麽面麽目		ocr3b:猶→獅(sii1,舞獅)
+entry_patch	獄|0|ex|3	h	在地獄肚裡有失苦覺苦雨苦	在地獄肚裡有失苦覺苦兩苦		ocr3b:雨→兩(leong3,兩苦)
+entry_patch	獼狗|0|sense|0	h	獼狗	癲狗		ocr3b:獼→癲(dien1,癲狗)
+entry_patch	王驁蟻|0|sense|0	h	王驁蟻	王驚蟻		ocr3b:驁→驚(giang1,王驚蟻)
+entry_patch	玫瑰廢|0|sense|0	g	la confrérie du Ro-	la confrérie du Rosaire.		dsh:shard_4:L6615
+entry_patch	理辦|0|sense|0	h	理辦	辦理		ocr3b:音序互換(pan5 li2,辦理)
+entry_patch	生|1|litEx|2	h	訣脫生一事是具	設脫生一事是真		ocr3b:訣→設(shad7)，具→真(zhin1)
+entry_patch	生|2|ex|0	h	生意	生理		ocr3b:意→理(li1, 生理=commerce)
+entry_patch	生|2|ex|4	h	生好	好生		ocr3b:音序作好生(hau3 sien1)
+entry_patch	生乎|0|sense|0	h	生乎	生手		ocr3b:乎→手(shu3, 生手=novice)
+entry_patch	生好|0|sense|0	h	生好	好生		ocr3b:音序作好生(hau3 sien1)
+entry_patch	生意|0|sense|0	h	生意	生理		ocr3b:意→理(li1, 生理=commerce)
+entry_patch	生流苦|0|sense|0	h	生流苦	生流苔		ocr3b:苦→苔(toi2, 長苔)
+entry_patch	生理|1|sense|0	g	commerce (V.	commerce (V. 生 sēn).		dsh:shard_1:L52349
+entry_patch	生理|1|sense|0	r	sēn lī)	sēn lī		dsh:shard_1:L52349
+entry_patch	生理闊熱|0|sense|0	h	生理闊熱	生理鬧熱		ocr3b:闊→鬧(nau5, 鬧熱)
+entry_patch	生男育仟|0|sense|0	h	生男育仟	生男育女		ocr3b:仟→女(ngi3, 育女)
+entry_patch	生雞臠|0|sense|0	h	生雞臠	生雞膥		ocr3b:臠→膥(chun1, 雞蛋)
+entry_patch	甥耍|0|sense|0	h	甥耍	嫽耍		ocr3b:甥→嫽(liau5, 遊玩)
+entry_patch	用精臣|0|sense|0	g	soutenir son attention, faire un travail de tête. c (sẵm chín forces de son esprit.	soutenir son attention, faire un travail de tête.		dsh:shard_2:L3197
+entry_patch	用精臣|0|sense|0	h	用精臣	用精		dsh:shard_2:L3197
+entry_patch	用舌嫣瓿|0|sense|0	h	用舌嫣瓿	用舌嫲舐		ocr3b:嫣→嫲(ma5)，瓿→舐(shii1)
+entry_patch	用鍪打窟|0|sense|0	h	用鍪打窟	用鍬打窟		ocr3b:鍪→鍬(ciau1, 用鍬)
+entry_patch	界玻璃|0|sense|0	g	couper le verre (v.	couper le verre (v. 解 kiaí.)		dsh:shard_3:L17595
+entry_patch	留髻婆|0|sense|0	g	(v.	(v. 留鍋启 lioû vǒc toūc) couper les cheveux ras ou bien raser la tête en laissant une touffe au sommet (enfants.)		dsh:shard_4:L16819
+entry_patch	當且貴|0|sense|0	h	當且貴	富且貴		ocr3b:當→富(fu5, 富且貴)
+entry_patch	當的|0|sense|0	h	當的	的當		ocr3b:二字互倒；的當音義合
+entry_patch	疑凍|0|sense|0	h	疑凍	凝凍		ocr3b:疑→凝；凝凍=凍結
+entry_patch	疑案|0|sense|0	g	affaire (procès) douteuse, accusation dont les preuves pour et contre ne sont pas claires. (Voir	affaire (procès) douteuse, accusation dont les preuves pour et contre ne sont pas claires. (Voir 案 ón.)		dsh:shard_1:L9207
+entry_patch	病好柱|0|sense|0	h	病好柱	病好哩		ocr3b:柱→哩(le1,病好哩)
+entry_patch	病裡一陣|0|sense|0	h	病裡一陣	痛裡一陣		ocr3b:病→痛(tung5,痛一陣)
+entry_patch	痕|0|ex|3	h	一跡	痕跡		ocr3b:一→痕(hen5,痕跡)
+entry_patch	痕|1|ex|0	h	別笏掛倒一條痕	別竻掛倒一條痕		ocr3b:笏→竻(ned7,刺)
+entry_patch	痲|0|ex|0	h	砂痲	砂痳		ocr3b:痲→痳(lim2,砂淋病)
+entry_patch	痲|0|ex|1	h	石痲	石痳		ocr3b:痲→痳(lim2,石淋病)
+entry_patch	痲|0|ex|2	h	白痲	白痳		ocr3b:痲→痳(lim2,白淋病)
+entry_patch	痲|0|ex|3	h	血痲	血痳		ocr3b:痲→痳(lim2,血淋病)
+entry_patch	瘂|0|ex|5	h	詐聾許瘂	詐聾詐瘂		ocr3b:許→詐(za5,詐聾詐啞)
+entry_patch	瘋癩|0|sense|0	h	瘋癩	瘋癲		ocr3b:癩→癲(dien1,瘋癲)
+entry_patch	瘏|0|ex|3	h	瘏膚	瘏膥		ocr3b:膚→膥(chun1,蛋)
+entry_patch	瘏膚|0|sense|0	h	瘏膚	瘏膥		ocr3b:膚→膥(chun1,蛋)
+entry_patch	癀|0|ex|4	h	癀蛉蛉	癀𧊘𧊘		ocr3b:蛉→𧊘(kia2,癀𧊘𧊘)
+entry_patch	癀蛉蛉|0|sense|0	h	癀蛉蛉	癀𧊘𧊘		ocr3b:蛉→𧊘(kia2,癀𧊘𧊘)
+entry_patch	癖|0|litEx|0	h	忍入偏癖	忍人偏癖		ocr3b:入→人(ngin1,人)
+entry_patch	登|0|ex|5	h	手指公登走來	手指公登起來		ocr3b:走→起(hi3, 登起來)
+entry_patch	發乎|0|sense|0	h	發乎	發手		ocr3b:乎→手(shu3, 手痛)
+entry_patch	發很|0|sense|0	h	發很	發狠		ocr3b:很→狠(ken3, 發狠)
+entry_patch	發燒|0|sense|0	g	avoir un	avoir un échauffement, avoir la fièvre.		dsh:shard_4:L2285
+entry_patch	發貴|0|sense|0	h	發貴	發賣		ocr3b:貴→賣(mai5, 發賣)
+entry_patch	發黃狗癲|1|sense|0	g	parler tout en dormant ; son pardon	parler tout haut en dormant ; être somnambule.		dsh:shard_1:L63245
+entry_patch	白痲|0|sense|0	h	白痲	白痳		ocr3b:痲→痳(lim2,白淋病)
+entry_patch	百合作|0|sense|0	h	百合作	百合花		ocr3b:作→花(fa2, 百合花)
+entry_patch	皆|0|ex|1	h	入皆當死	人皆當死		ocr3b:入→人(ngin5, 人皆當死)
+entry_patch	盍務|0|sense|0	h	盍務	鹽務		ocr3b:盍→鹽(iam2, 鹽務)
+entry_patch	盍霜|0|sense|0	h	盍霜	鹽霜		ocr3b:盍→鹽(iam5, 鹽霜)
+entry_patch	盝道|0|sense|0	h	盝道	鹽道		ocr3b:盝→鹽(iam2, 鹽道)
+entry_patch	盞吂化|0|sense|0	h	盞吂化	鹽吂化		ocr3b:盞→鹽(iam5,鹽未化)
+entry_patch	盟|0|ex|5	h	盟沁盟情	盟心盟情		ocr3b:沁→心(sum3,盟心盟情)
+entry_patch	盟沁盟情|0|sense|0	h	盟沁盟情	盟心盟情		ocr3b:沁→心(sum3,盟心盟情)
+entry_patch	盡子|0|sense|0	h	盡子	孻子		ocr3b:盡→孻(lai5, 孻子=子)
+entry_patch	監摺|0|sense|0	g	diplôme d'un	diplôme d'un 監生 kām sèn.		dsh:shard_2:L57278
+entry_patch	盤算入|0|sense|0	h	盤算入	盤算人		ocr3b:入→人(ngin5,盤算人)
+entry_patch	目上|0|sense|0	h	目上	目下		ocr3b:上→下(ha5,目下眼前)
+entry_patch	目眩|0|sense|0	g	avoir des éblouissements (plus vulgairement	avoir des éblouissements (plus vulgairement 眼花 niàn fā).		dsh:shard_3:L12069
+entry_patch	目采|0|sense|0	h	目采	目屎		ocr3b:采→屎(shii3,目屎眼屎)
+entry_patch	直沁人|0|sense|0	h	直沁人	直心人		ocr3b:沁→心(sum2,直心人)
+entry_patch	直覲|0|sense|0	h	直覲	直觀		ocr3b:覲→觀(guon1,直觀)
+entry_patch	直謀省|0|sense|0	h	直謀省	直隸省		ocr3b:謀→隸(li5,直隸省)
+entry_patch	相|1|ex|3	h	刻鬼叉唔噲相鬼叉噲	刻鬼又唔噲相鬼又噲		ocr3b:叉→又(iu1,又...又)
+entry_patch	相椴|0|sense|0	h	相椴	相當		ocr3b:椴→當(dong1, 相當比例)
+entry_patch	相生|0|sense|0	g	bien aller ensemble, se mélanger, se fondre ensemble. (V.	bien aller ensemble, se mélanger, se fondre ensemble. (V. 相 siōng.)		dsh:shard_4:L51199
+entry_patch	看差人|0|sense|0	g	se tromper de per-	se tromper de personne.		dsh:shard_1:L67295
+entry_patch	眞|0|ex|1	h	眞月唔開	眞目唔開		ocr3b:月→目(mug7, 目唔開)
+entry_patch	眞月唔開|0|sense|0	h	眞月唔開	眞目唔開		ocr3b:月→目(mug7, 目唔開)
+entry_patch	眩|0|ex|0	g	avoir des éblouissements (plus vulgairement	avoir des éblouissements (plus vulgairement 眼花 niàn fā).		dsh:shard_3:L12069
+entry_patch	眼床|0|sense|0	h	眼床	眠床		ocr3b:眼→眠(min2, 眠床)
+entry_patch	瞎闊|0|sense|0	h	瞎闊	瞎鬧		ocr3b:闊→鬧(nau5, 瞎鬧)
+entry_patch	瞭|1|ex|0	h	瞭開眼	睜開眼		ocr3b:瞭→睜(cang5, 睜開眼)
+entry_patch	瞭開眼|0|sense|0	h	瞭開眼	睜開眼		ocr3b:瞭→睜(cang5, 睜開眼)
+entry_patch	矧淨|0|sense|0	h	矧淨	刮淨		ocr3b:矧→刮(刮淨, guad7)
+entry_patch	石古駟|0|sense|0	h	石古駟	石古卵		ocr3b:駟→卵(lon3)，石卵=petits cailloux
+entry_patch	石板|0|sense|0	g	(pour	(pour 石磐 chǎc p'ân) dalle; ardoise d'écolier.		dsh:shard_1:L44682
+entry_patch	石猶|0|sense|0	h	石猶	石獅		ocr3b:猶→獅(sii1,石獅)
+entry_patch	石痲|0|sense|0	h	石痲	石痳		ocr3b:痲→痳(lim2,石淋病)
+entry_patch	石膏|0|sense|0	g	gypse. (Les Chinois s'en servent pour faire leurs	gypse. (Les Chinois s'en servent pour faire leurs 荳腐 t'eoú foú fromages de haricots.)		dsh:shard_2:L1929
+entry_patch	砂|0|ex|4	h	砂癩	砂痳		ocr3b:癩→痳(lim5 同疒旁)，砂痳=gravelle
+entry_patch	砂痲|0|sense|0	h	砂痲	砂痳		ocr3b:痲→痳(lim2,砂淋病)
+entry_patch	砂癩|0|sense|0	h	砂癩	砂痳		ocr3b:癩→痳(lim5 同疒旁)，砂痳=gravelle
+entry_patch	砌|0|ex|0	h	凳子砌轉向門來	凳子拗轉向門來		ocr3b:砌→拗(ngau5)，拗轉=tourner
+entry_patch	砌|0|ex|1	h	面砌轉我看阿子	面拗轉我看阿子		ocr3b:砌→拗(ngau5)，拗轉=tourne-toi
+entry_patch	砌|0|ex|2	h	聖像安倒唔正愛砌轉多少左邊去	聖像安倒唔正愛拗轉多少左邊去		ocr3b:砌→拗(ngau5)，拗轉=tourner
+entry_patch	砌|0|ex|3	h	鐘子唔直愛砌轉右邊去	鐘子唔直愛拗轉右邊去		ocr3b:砌→拗(ngau5)，拗轉=tourner
+entry_patch	砌|1|ex|3	h	砌田壘	砌田壆		ocr3b:壘→壆(bog7)，田壆=talus；砌字義正
+entry_patch	砌田壘|0|sense|0	h	砌田壘	砌田壆		ocr3b:壘→壆(bog7)，田壆=talus；砌字義正
+entry_patch	砒|0|ex|0	g	| 信 p'ai sín (ou encore	arsenic. réal-gar.		dsh:shard_3:L44409
+entry_patch	砒塲|0|sense|0	g	gran-	grandiose, apparat, beau, bien orné.		dsh:shard_4:L44411
+entry_patch	砒塲|0|sense|0	h	砒塲	排塲		dsh:shard_4:L44411
+entry_patch	砒石|0|sense|0	g	| 信 p'ai sín (ou encore	arsenic. réal-gar.		dsh:shard_3:L44409
+entry_patch	破簑絲|0|sense|0	h	破簑絲	破篾絲		ocr3b:簑→篾(med8,破篾絲)
+entry_patch	破財折災|0|sense|0	g	dépenser de l'argent (en superstitions pour calmer les esprits) et s'épargner des calamités. (V.	dépenser de l'argent (en superstitions pour calmer les esprits) et s'épargner des calamités. (V. 折 tchât)		dsh:shard_3:L67547
+entry_patch	硐|0|ex|0	g	double prunelle dans chaque œil; se dit des em-	double prunelle dans chaque œil; se dit des empereurs 舜 choún et 項羽 hóng ỳ pour marquer leur vigilance, (R. S.)		dsh:shard_1:L66962
+entry_patch	硐|0|ex|0	h	踵重硐子	踵重瞳子		dsh:shard_1:L66962
+entry_patch	硬穀虫|0|sense|0	h	硬穀虫	硬殼虫		ocr3b:穀→殼(hog7,硬殼蟲)
+entry_patch	硯|0|ex|0	h	黑硯	墨硯		ocr3b:黑→墨(med8,墨硯)
+entry_patch	硿|0|ex|2	h	我筆路落硿肚裡	我筆跌落硿肚裡		ocr3b:路→跌(died7,跌落)
+entry_patch	碎|0|ex|2	h	布列佢扯碎	布分佢扯碎		ocr3b:列→分(bun1,被佢扯碎)
+entry_patch	磕|0|ex|1	h	顙頭磕倒隻僂	額頭磕倒隻僂		ocr3b:顙→額(niag8,額頭)
+entry_patch	磨瘡|0|sense|0	h	磨瘡	磨癢		ocr3b:瘡→癢(iong2,磨癢)
+entry_patch	社打蛭|0|sense|0	h	社打蛭	社打𧊅		ocr3b:蛭→𧊅(guai3,蛙)
+entry_patch	祖公|0|sense|0	g	ancêtre (voir	ancêtre (voir 祖 tzè).		dsh:shard_4:L27597
+entry_patch	祚|1|litEx|0	h	國祚線長	國祚綿長		ocr3b:線→綿(mien2,綿長)
+entry_patch	祧|0|ex|1	g	donner deux maisons (deux familles) à son flls (vulg.	donner deux maisons (deux familles) à son flls (vulg. 抵兩房 tìn leòng fōng. V. tìn.) (Cat.)		dsh:shard_1:L62920
+entry_patch	福|0|ex|0	g	(lắc (lắc (jouissance, bonheur.	jouissance, bonheur.		dsh:shard_3:L8158
+entry_patch	福|0|ex|0	r	(où?	foûc lắc		dsh:shard_3:L8158
+entry_patch	福樂|0|sense|0	g	(lắc (lắc (jouissance, bonheur.	jouissance, bonheur.		dsh:shard_3:L8158
+entry_patch	福樂|0|sense|0	r	(où?	foûc lắc		dsh:shard_3:L8158
+entry_patch	福臨安康|0|sense|0	g	v v on r ong ou simple-ment	ou simplement 福 | foûc ōn à vous une bonne santé. (S. ép.)		dsh:shard_4:L43827
+entry_patch	福臨安康|0|sense|0	h	福臨安康	福體安康		dsh:shard_4:L43827
+entry_patch	福臨安康|0|sense|0	r	fouc	foûc t'ì ōn k'ōng		dsh:shard_4:L43827
+entry_patch	福體安康|0|sense|0	g	ou simple-	ou simplement		dsh:shard_3:L43836
+entry_patch	禾撩权|0|sense|0	g	fourche d'agricul-	fourche d'agriculteur.		dsh:shard_2:L67261
+entry_patch	禾緣|0|sense|0	h	禾緣	香緣		ocr3b:禾→香(hiong1, 香櫞)
+entry_patch	禾遏|0|sense|0	g	instrument en forme de T pour coucher le riz chargé de grains (Cf.	instrument en forme de T pour coucher le riz chargé de grains (Cf. 壓 âp)		dsh:shard_1:L43960
+entry_patch	禾龔|0|sense|0	h	禾龔	禾畢		ocr3b:龔→畢(bid8, 禾畢麻雀)
+entry_patch	秉|1|ex|5	h	桌上有雞屎拿來淨來	桌上有雞屎拿來摒淨		ocr3b:淨來→摒淨(bin3 ciang5)
+entry_patch	秋|0|ex|5	h	秋春	春秋		ocr3b:秋春→春秋(chun1 ciu1)
+entry_patch	秋春|0|sense|0	h	秋春	春秋		ocr3b:秋春→春秋(chun1 ciu1)
+entry_patch	秤|0|ex|2	h	秤砭	秤砣		ocr3b:砭→砣(to2, 秤砣)
+entry_patch	秤砭|0|sense|0	h	秤砭	秤砣		ocr3b:砭→砣(to2, 秤砣)
+entry_patch	稀|0|ex|1	h	稀盡	稀壽		ocr3b:盡→壽(shu5, 稀壽)
+entry_patch	稀|0|ex|4	h	稀土圃起來個	稀土囤起來個		ocr3b:圃→囤(tun1, 囤土)
+entry_patch	稀盡|0|sense|0	h	稀盡	稀壽		ocr3b:盡→壽(shu5, 稀壽)
+entry_patch	稱|0|ex|2	h	稱訛人	稱說人		ocr3b:訛→說(shod7, 稱說)
+entry_patch	稱訛人|0|sense|0	h	稱訛人	稱說人		ocr3b:訛→說(shod7, 稱說)
+entry_patch	穀食|0|sense|0	h	穀食	穀倉		ocr3b:食→倉(cong1, 穀倉)
+entry_patch	空受恩|0|sense|0	g	choú.ēn	recevoir un bienfait sans en témoigner sa reconnaissance.		dsh:shard_2:L5095
+entry_patch	空受恩|0|sense|0	r	k'oūng	k'oūng choú ēn		dsh:shard_2:L5095
+entry_patch	窆殼地荳|0|sense|0	h	窆殼地荳	空殼地荳		ocr3b:窆→空(kung1, 空殼)
+entry_patch	窟|0|ex|0	h	窟竈	窟窿		ocr3b:竈→窿(lung2, 窟窿)
+entry_patch	窟竈|0|sense|0	h	窟竈	窟窿		ocr3b:竈→窿(lung2, 窟窿)
+entry_patch	立力立|0|sense|0	h	立力立	立方立		ocr3b:力→方(fong1, 立方)
+entry_patch	章|0|ex|4	h	泰章	奏章		ocr3b:泰→奏(zeu5,奏章)
+entry_patch	童貞仟|0|sense|0	h	童貞仟	童貞女		ocr3b:仟→女(ng1, 童貞女)
+entry_patch	竪|0|litEx|1	h	筋暴髮竪	肋暴髮竪		ocr3b:筋→肋(lid8, 肋骨突露)
+entry_patch	端|1|ex|3	g	c'est	c'est trop lourd, je ne puis le soulever.		dsh:shard_3:L64927
+entry_patch	竹|0|ex|0	h	笏竹	竻竹		ocr3b:笏→竻(ned8, 竻竹)
+entry_patch	竹穀|0|sense|0	h	竹穀	竹殼		ocr3b:穀→殼(hog7,竹殼)
+entry_patch	竹難|0|sense|0	h	竹難	竹雞		ocr3b:難→雞(ge1,竹雞)
+entry_patch	笄頭|0|sense|0	h	笄頭	斧頭		ocr3b:笄→斧(bu3,斧頭)
+entry_patch	笏竹|0|sense|0	h	笏竹	竻竹		ocr3b:笏→竻(ned8, 竻竹)
+entry_patch	笑|0|ex|0	h	啊啊笑	呵呵笑		ocr3b:啊→呵(ho1, 呵呵笑)
+entry_patch	笓|0|litEx|0	h	以鈇笓刮聖女之胸背	以鐵笓刮聖女之胸背		ocr3b:鈇→鐵(tied7,鐵笓)
+entry_patch	笓|1|sense|0	g	Peigne fin, peigner (V.	Peigne fin, peigner (V. 比 Pí.)		dsh:shard_4:L47545
+entry_patch	笓媽虱|0|sense|0	h	笓媽虱	笓虱媽		ocr3b:媽虱→虱媽(sed7 ma5)
+entry_patch	符|0|ex|1	h	符谷	符合		ocr3b:谷→合(hab7,符合)
+entry_patch	符谷|0|sense|0	h	符谷	符合		ocr3b:谷→合(hab7,符合)
+entry_patch	筆|0|ex|0	h	一杖筆	一枝筆		ocr3b:杖→枝(gi1, 一枝筆)
+entry_patch	筆代|0|sense|0	h	筆代	代筆		ocr3b:筆代→代筆(toi5 bid7)
+entry_patch	筆挼下子|0|sense|0	h	筆挼下子	筆捘下子		ocr3b:挼→捘(zun3,轉按)
+entry_patch	等但走|0|sense|0	h	等但走	等佢走		ocr3b:但→佢(gi5,第三人稱)
+entry_patch	答|1|litEx|0	h	受鞅答	受鞭笞		ocr3b:鞅答→鞭笞(被鞭打)
+entry_patch	筩二回|0|sense|0	h	筩二回	第二回		ocr3b:筩→第(ti5,第二回)
+entry_patch	箍|0|litEx|0	h	編棘爲箍	編刺爲箍		ocr3b:棘→刺(cii5,荊刺)
+entry_patch	箫船|0|sense|0	g	amener la barque au-	amener la barque auprès; aborder.		dsh:shard_2:L3776
+entry_patch	箱|1|ex|2	h	庶箱	蔗箱		ocr3b:庶→蔗(zha5,甘蔗)
+entry_patch	箸|1|ex|2	h	鈇箸	鉄箸		ocr3b:鈇→鉄(tied7,鐵箸)
+entry_patch	簟|0|ex|1	g	coussin que l'on met sur un siège. (V.	coussin que l'on met sur un siège. (V. 墊 tièn).		dsh:shard_3:L62737
+entry_patch	簟子|0|sense|0	g	coussin que l'on met sur un siège. (V.	coussin que l'on met sur un siège. (V. 墊 tièn).		dsh:shard_3:L62737
+entry_patch	簿|0|ex|0	h	吞金簿死	吞金箔死		ocr3b:簿→箔(pog7, 金箔)
+entry_patch	簿|0|ex|1	h	錫簿包糖	錫箔包糖		ocr3b:簿→箔(pog8,錫箔)
+entry_patch	籙|0|litEx|0	h	集仙籙小說所戴種種怪誕	集仙籙小說所載種種怪誕		ocr3b:戴→載(zai5,所載)
+entry_patch	米錫|0|sense|0	h	米錫	錫米		ocr3b:米錫→錫米(音序siag7 mi3)
+entry_patch	粕|0|ex|0	h	庶粕	蔗粕		ocr3b:庶→蔗(zha5,蔗渣)
+entry_patch	粗怵|0|sense|0	h	粗怵	粗笨		ocr3b:怵→笨(bun5, 粗笨)
+entry_patch	糖|0|ex|0	h	旨糖	白糖		ocr3b:旨→白(pag8,白糖)
+entry_patch	糙|0|ex|3	h	糙米唔閃確	糙米唔閃碓		ocr3b:確→碓(doi5,石碓)
+entry_patch	糯|0|ex|0	h	糯米酉	糯米酒		ocr3b:酉→酒(ziu1,糯米酒)
+entry_patch	糯米酉|0|sense|0	h	糯米酉	糯米酒		ocr3b:酉→酒(ziu1,糯米酒)
+entry_patch	糾|1|ex|0	h	線糾尖來穿針	線紉尖來穿針		ocr3b:糾→紉(nun3, 捻線)
+entry_patch	糾|1|ex|1	h	糾長	紉長		ocr3b:糾→紉(nun1, 捻長)
+entry_patch	糾|1|ex|2	h	糾短	紉短		ocr3b:糾→紉(nun3, 捻短)
+entry_patch	糾|1|ex|4	h	糾娼	紉屈		ocr3b:糾→紉、娼→屈(kud7, 扭折)
+entry_patch	糾娼|0|sense|0	h	糾娼	紉屈		ocr3b:糾→紉、娼→屈(kud7, 扭折)
+entry_patch	糾短|0|sense|0	h	糾短	紉短		ocr3b:糾→紉(nun3, 捻短)
+entry_patch	糾長|0|sense|0	h	糾長	紉長		ocr3b:糾→紉(nun1, 捻長)
+entry_patch	約|0|ex|0	h	法約	約法		ocr3b:法約倒置，音義作約法
+entry_patch	紅皮展|0|sense|0	h	紅皮展	紅皮屐		ocr3b:展→屐(kiag8, 木屐)
+entry_patch	紋銀|0|sense|0	g	十足	十足 | chǐp tsioûc nioún argent pur.		dsh:shard_4:L43272
+entry_patch	納吉|0|sense|0	g	présenter les	présenter les 八字 pȃt sé huit lettres qui désignent l’année, le mois, le jour et l’heure de la naissance d’un jeune homme, afin que, les comparant avec les pȃt sé de la jeune fille qu’il recherche en mariage, on examine si leur union sera heureuse.		dsh:shard_1:L22204
+entry_patch	純|0|ex|0	h	純赧	純嘏		ocr3b:赧→嘏(ga5, 純嘏=大福)
+entry_patch	純|0|litEx|0	g	tchou.s'exercer à la vertu dans la seule intention de plaire à Dieu. (7 V.) l (l ( ( (	s'exercer à la vertu dans la seule intention de plaire à Dieu. (7 V.)		dsh:shard_2:L4866
+entry_patch	純|0|litEx|0	r	siou têt, choün vi t'ien	siou têt, choün vi t'ien tchou		dsh:shard_2:L4866
+entry_patch	純赧|0|sense|0	h	純赧	純嘏		ocr3b:赧→嘏(ga5, 純嘏=大福)
+entry_patch	紛|0|litEx|1	h	改難紛紛	教難紛紛		ocr3b:改→教(gau5, 教難)
+entry_patch	素|0|ex|4	h	菜素	素菜		ocr3b:菜素→素菜(音合, 素菜)
+entry_patch	紡|1|ex|4	h	紡韻	紡縎		ocr3b:韻→縎(gug7, 紡縎緊密)
+entry_patch	紡韻|0|sense|0	h	紡韻	紡縎		ocr3b:韻→縎(gug7, 紡縎緊密)
+entry_patch	索|0|ex|4	h	學補鞋愛先學捲索	學補鞋愛先學挼索		ocr3b:捲→挼(no5, 搓繩)
+entry_patch	細絲銀|0|sense|0	g	十足	十足 | chǐp tsioûc nioún argent pur.		dsh:shard_4:L43272
+entry_patch	終|0|ex|0	h	終偉	終傅		ocr3b:偉→傅(fu5, 終傅)
+entry_patch	終偉|0|sense|0	h	終偉	終傅		ocr3b:偉→傅(fu5, 終傅)
+entry_patch	終日閒孅|0|sense|0	h	終日閒孅	終日閒嫽		ocr3b:孅→嫽(liau5, 閒嫽=閒玩)
+entry_patch	絃|2|ex|0	h	絃腰來過好做工夫	繫腰來過好做工夫		ocr3b:絃→繫(ge1,束腰)
+entry_patch	絃|2|ex|1	h	絃腰帶	繫腰帶		ocr3b:絃→繫(ge1,束腰帶)
+entry_patch	絃|2|ex|2	h	絃褲頭帶	繫褲頭帶		ocr3b:絃→繫(ge1,繫褲帶)
+entry_patch	絃|2|ex|3	h	絃荷包	繫荷包		ocr3b:絃→繫(ge1,繫荷包)
+entry_patch	絃|2|ex|4	h	絃園身裙	繫圍身裙		ocr3b:絃→繫，園→圍(vi2,圍裙)
+entry_patch	絃|2|ex|5	h	赤身走一個圍身帕都唔絃	赤身走一個圍身帕都唔繫		ocr3b:末絃→繫(ge1,未繫)
+entry_patch	絃園身裙|0|sense|0	h	絃園身裙	繫圍身裙		ocr3b:絃→繫，園→圍(vi2,圍裙)
+entry_patch	絃素|0|sense|0	h	絃素	絃索		ocr3b:素→索(sog7,絃索)
+entry_patch	絃腰帶|0|sense|0	h	絃腰帶	繫腰帶		ocr3b:絃→繫(ge1,束腰帶)
+entry_patch	絃荷包|0|sense|0	h	絃荷包	繫荷包		ocr3b:絃→繫(ge1,繫荷包)
+entry_patch	絃褲頭帶|0|sense|0	h	絃褲頭帶	繫褲頭帶		ocr3b:絃→繫(ge1,繫褲帶)
+entry_patch	結成壤|0|sense|0	h	結成壤	結成塊		ocr3b:壤→塊(kuai5,成塊)
+entry_patch	結朋友|1|sense|0	g	lier	lier amitié.		dsh:shard_2:L79241
+entry_patch	結約之匱|0|sense|0	g	arche d'al-	arche d'alliance (Pr.)		dsh:shard_2:L78794
+entry_patch	統|0|ex|4	h	水師統頜	水師統領		ocr3b:頜→領(leang1，統領)
+entry_patch	統身|0|sense|0	g	tout le	tout le corps, tout, entièrement.		dsh:shard_3:L67009
+entry_patch	經過|1|sense|0	g	psser par (voir	psser par (voir 經 kēn).		dsh:shard_4:L28210
+entry_patch	綢|0|ex|0	h	綢杉	綢衫		ocr3b:杉→衫(sam1,衣服)
+entry_patch	綢杉|0|sense|0	h	綢杉	綢衫		ocr3b:杉→衫(sam1,衣服)
+entry_patch	綱|0|ex|3	g	les trois règles et les cinq vertus cardinales (voir	les trois règles et les cinq vertus cardinales (voir 常 chông).		dsh:shard_1:L24065
+entry_patch	網|0|ex|1	g	niòng (p'aō miòng jeter l'épervier.	jeter l'épervier.		dsh:shard_4:L39614
+entry_patch	網|0|ex|1	r	sán	sán miòng		dsh:shard_4:L39614
+entry_patch	緇|0|ex|1	h	觀念聯緇	觀念聯綴		ocr3b:緇→綴(zhui5,聯綴)
+entry_patch	緇|0|ex|2	h	緇旒	綴旒		ocr3b:緇→綴(zhui5,旗飾)
+entry_patch	緇|0|litEx|1	h	長其緇旒	長其綴旒		ocr3b:緇→綴(zhui5,旒飾)
+entry_patch	緇旒|0|sense|0	h	緇旒	綴旒		ocr3b:緇→綴(zhui5,旗飾)
+entry_patch	緣|0|ex|2	h	我講個緣故刪神父聽	我講個緣故分神父聽		ocr3b:刪→分(bun1,給)
+entry_patch	編|1|ex|2	h	編四服六服絲線	編四股六股絲線		ocr3b:服→股(gu3,股數)
+entry_patch	縱|2|ex|1	h	挪縱線	挷縱線		ocr3b:挪→挷(bang1,拉線)
+entry_patch	縱|2|ex|2	h	梆縱角	挷縱角		ocr3b:梆→挷(bang1, 拉)
+entry_patch	縱|2|ex|3	h	布刪你剪倒縱	布分你剪倒縱		ocr3b:刪→分(bun1,被)
+entry_patch	縺|0|ex|1	g	ourler l’habit (autrement dit	ourler l’habit (autrement dit 捎衫 ts’iaō sām).		dsh:shard_1:L33132
+entry_patch	縺衫骨|0|sense|0	g	ourler l’habit (autrement dit	ourler l’habit (autrement dit 捎衫 ts’iaō sām).		dsh:shard_1:L33132
+entry_patch	繳|0|ex|4	h	求神父繳米食刎我到割禾噲還	求神父繳米食分我到割禾噲還		ocr3b:刎→分(bun1，給)
+entry_patch	繼|0|ex|0	g	siolǐc	continuer, succéder.		dsh:shard_2:L16831
+entry_patch	繼|0|ex|0	h	繼繼續	繼續		dsh:shard_2:L16831
+entry_patch	繼|0|ex|0	r	kí	kí siõüc		dsh:shard_2:L16831
+entry_patch	繼孑|0|sense|0	h	繼孑	繼子		ocr3b:孑→子(zii3，養子)
+entry_patch	繼繼續|0|sense|0	g	siolǐc	continuer, succéder.		dsh:shard_2:L16831
+entry_patch	繼繼續|0|sense|0	h	繼繼續	繼續		dsh:shard_2:L16831
+entry_patch	繼繼續|0|sense|0	r	kí	kí siõüc		dsh:shard_2:L16831
+entry_patch	罩|0|ex|4	h	鴟鴣罩	鷓鴣罩		ocr3b:鴟→鷓(zha5，鷓鴣)
+entry_patch	置位|0|sense|0	h	置位	位置		ocr3b:字序倒，位置(vi5 zhii5)
+entry_patch	罷穴|0|sense|0	h	罷穴	龍穴		ocr3b:罷→龍(liung1，龍穴)
+entry_patch	義賬|0|sense|0	h	義賬	義賑		ocr3b:賬→賑(zhin3，救濟)
+entry_patch	翕|0|ex|2	h	翕令	翕合		ocr3b:令→合(hab8,翕合)
+entry_patch	翕令|0|sense|0	h	翕令	翕合		ocr3b:令→合(hab8,翕合)
+entry_patch	翻|0|ex|1	g	retomber malade, rechuter (on trouve aussi	retomber malade, rechuter (on trouve aussi 反生 fàn sāng 反病 fàn p'iáng).		dsh:shard_3:L5663
+entry_patch	翻|1|ex|2	h	翻衫來哂	翻衫來晒		ocr3b:哂→晒(sai5,曬衣)
+entry_patch	翻病|0|sense|0	g	retomber malade, rechuter (on trouve aussi	retomber malade, rechuter (on trouve aussi 反生 fàn sāng 反病 fàn p'iáng).		dsh:shard_3:L5663
+entry_patch	翻衫來哂|0|sense|0	h	翻衫來哂	翻衫來晒		ocr3b:哂→晒(sai5,曬衣)
+entry_patch	老弟薪曰|0|sense|0	h	老弟薪曰	老弟薪臼		ocr3b:曰→臼(kiu1,心臼)
+entry_patch	老聃|0|sense|0	g	nom donné à	nom donné à 老子 laò-tzè.		dsh:shard_1:L55250
+entry_patch	考武|0|sense|0	g	passer les examens pour un	passer les examens pour un grade militaire.		dsh:shard_2:L75494
+entry_patch	而前|0|sense|0	h	而前	面前		ocr3b:而→面(mien2,面前)
+entry_patch	耍|0|ex|0	h	甥耍	嫽耍		ocr3b:甥→嫽(liau5, 遊玩)
+entry_patch	耡|0|ex|4	h	在耡	在此		dsh:shard_4:L69144
+entry_patch	耳圈|1|sense|0	g	boucle que	boucle que les petits garçons portent à une oreille, par superstition.		dsh:shard_3:L9277
+entry_patch	耳鐏|0|sense|0	g	boucle que	boucle que les petits garçons portent à une oreille, par superstition.		dsh:shard_4:L9277
+entry_patch	耳龍|0|sense|0	h	耳龍	耳聾		ocr3b:龍→聾(loang1,耳聾)
+entry_patch	聃船|0|sense|0	h	聃船	駛船		ocr3b:聃→駛(sii3,駛船)
+entry_patch	聚|0|sense|0	g	Réunir. rassembler; réu-	Réunir. rassembler; réunion, assemblée, collection; ensemble, nombreux. Amasser, faire des provisions; provision. Réunion de maison, village, bourg.		dsh:shard_1:L70067
+entry_patch	聞一知勝|0|sense|0	h	聞一知勝	聞一知十		ocr3b:勝→十(shib8, 聞一知十)
+entry_patch	聯|0|ex|0	g	deux phrases symétriques, sorte de distique. (voir	deux phrases symétriques, sorte de distique. (voir 對 touí.)		dsh:shard_2:L33165
+entry_patch	聽喏入耳|0|sense|0	h	聽喏入耳	聽唔入耳		ocr3b:喏→唔(mu2, 聽唔入耳)
+entry_patch	肌|0|ex|3	h	肌盧	肌膚		ocr3b:盧→膚(fu1, 肌膚)
+entry_patch	肌盧|0|sense|0	h	肌盧	肌膚		ocr3b:盧→膚(fu1, 肌膚)
+entry_patch	肘|0|ex|0	g	donner un coup de coude. (V.	donner un coup de coude. (V. 手 靜 choù tsāng coude.)		dsh:shard_1:L72108
+entry_patch	肚臍窩|0|sense|0	h	肚臍窩	肚臍窟		ocr3b:窩→窟(fud7, 肚臍窟)
+entry_patch	肝|0|ex|5	g	la moitié de moimême, mon chéri. (Voir	la moitié de moimême, mon chéri. (Voir 心 sīm.)		dsh:shard_3:L23521
+entry_patch	胃|0|litEx|0	h	母親乃國王胃裔	母親乃國王胄裔		ocr3b:胃→胄(ciu5, 胄裔)
+entry_patch	胃|0|litEx|1	h	凡爲皇玉胃而未娶妻者	凡爲皇玉胄而未娶妻者		ocr3b:胃→胄(ciu5, 皇胄)
+entry_patch	胃用|0|sense|0	h	胃用	冒用		ocr3b:胃→冒(mau5, 冒用)
+entry_patch	能殼|0|sense|0	h	能殼	能夠		ocr3b:殼→夠(geu5, 能夠)
+entry_patch	能穀|0|sense|0	h	能穀	能彀		ocr3b:穀→彀(geu5,能彀)
+entry_patch	脚伸唔·直|0|sense|0	h	脚伸唔·直	脚伸唔·出		ocr3b:直→出(chud8, 伸唔出)
+entry_patch	脚凹|0|sense|0	g	le pli du jarret ( aûtrement dit	le pli du jarret (aûtrement dit 脚滑 kiôc vāt); la courbure de la plante du pied.		dsh:shard_3:L1511
+entry_patch	脛|2|ex|0	h	玻璃十分脛	玻璃十分脆		ocr3b:脛→脆(coi5,脆弱)
+entry_patch	脛|2|ex|1	h	裡樣樹係脛唔好上去	裡樣樹係脆唔好上去		ocr3b:脛→脆(coi5,不堅)
+entry_patch	脛|2|ex|2	h	牛利食哩係脛	牛利食哩係脆		ocr3b:脛→脆(coi5,爽脆)
+entry_patch	脛|2|ex|4	h	裡個花好看單單十分脛	裡個花好看單單十分脆		ocr3b:脛→脆(coi5,易謝)
+entry_patch	脛|2|ex|5	h	細人子個目汁係還脛	細人子個目汁係還脆		ocr3b:脛→脆(coi5,脆弱)
+entry_patch	脛|2|litEx|0	h	尙負此脛薄之身	尙負此脆薄之身		ocr3b:脛→脆(coi5,脆薄)
+entry_patch	脫|0|litEx|0	h	人險而脫	入險而脫		ocr3b:人→入(ngib8,入險)
+entry_patch	腌|0|ex|4	h	淋茱淋裡忒培就腌死	淋菜淋裡忒培就腌死		ocr3b:茱→菜(coi5,蔬菜)
+entry_patch	腦|1|ex|3	h	腦采穀	腦屎殼		ocr3b:采→屎、穀→殼(crâne)
+entry_patch	腦采穀|0|sense|0	h	腦采穀	腦屎殼		ocr3b:采→屎、穀→殼(crâne)
+entry_patch	腰胯肉|0|sense|0	h	腰胯肉	腰脢肉		ocr3b:胯→脢(moi2,腰脢肉)
+entry_patch	腳踹扁|0|sense|0	h	腳踹扁	腳踩扁		ocr3b:踹→踩(cai1,踩扁)
+entry_patch	腳踹死蟲|0|sense|0	h	腳踹死蟲	腳踩死蟲		ocr3b:踹→踩(cai3,踩死)
+entry_patch	腸|0|ex|3	g	les	les intestins, l'estomac, le foie et les poumons.		dsh:shard_1:L59367
+entry_patch	腸肚肝肺|0|sense|0	g	les	les intestins, l'estomac, le foie et les poumons.		dsh:shard_1:L59367
+entry_patch	膊|0|ex|0	g	petite pièce d'étoffe ou de cuir que les portefaix mettent sur l'épaule pour adoucir le frottement du bâton. (V.	petite pièce d'étoffe ou de cuir que les portefaix mettent sur l'épaule pour adoucir le frottement du bâton. (V. 肩 kiān).		dsh:shard_3:L48274
+entry_patch	臆|0|ex|0	h	臆訛	臆說		ocr3b:訛→說(shod8,臆說)
+entry_patch	臆訛|0|sense|0	h	臆訛	臆說		ocr3b:訛→說(shod8,臆說)
+entry_patch	臉|0|ex|2	g	déshonorer, humilier. (Voir	déshonorer, humilier. (Voir 面 mién.)		dsh:shard_3:L33076
+entry_patch	臍|0|ex|0	h	肚臍窩	肚臍窟		ocr3b:窩→窟(fud7, 肚臍窟)
+entry_patch	臍|0|ex|2	h	我壯臍竄麼佢個咁深	我肚臍窟麼佢個咁深		ocr3b:壯→肚(du3)，竄→窟(fud7,肚臍窟)
+entry_patch	臙子仁|0|sense|0	h	臙子仁	核子仁		ocr3b:臙→核(hag7,睪丸核子)
+entry_patch	臨下|0|sense|0	h	臨下	脅下		ocr3b:臨→脅(hiab7,腋下脅下)
+entry_patch	臭|0|ex|4	h	細人子臭乳腇	細人子臭乳臊		ocr3b:腇→臊(sau1,乳臊)
+entry_patch	臭厩虫|0|sense|0	g	punaise des	punaise des bois.		dsh:shard_3:L60262
+entry_patch	臭名|0|sense|0	g	mauvaise	mauvaise réputation.		dsh:shard_4:L39111
+entry_patch	致化人|0|sense|0	h	致化人	教化人		ocr3b:致→教(gau1,教化人)
+entry_patch	致門|0|sense|0	h	致門	教門		ocr3b:致→教(gau5,教門)
+entry_patch	舂秋幾多|0|sense|0	h	舂秋幾多	春秋幾多		ocr3b:舂→春(chun1,春秋)
+entry_patch	與揚聖體|0|sense|0	h	與揚聖體	舉揚聖體		ocr3b:與→舉(gi3,舉揚聖體)
+entry_patch	舉人|1|sense|0	g	(kị (gần (devenir licencier.	devenir licencier.		dsh:shard_4:L60965
+entry_patch	舉人|1|sense|0	h	舉人	中舉人		dsh:shard_4:L60965
+entry_patch	舉人|1|sense|0	r	(chống	tchoúng kí gnìn		dsh:shard_4:L60965
+entry_patch	般|0|sense|0	g	Manière, sorte. (Transporter un objet. V.	Manière, sorte. (Transporter un objet. V. 搬 pān.)		dsh:shard_1:L44584
+entry_patch	般抛錨|0|sense|0	h	般抛錨	船抛錨		ocr3b:般→船(shon2, 船抛錨)
+entry_patch	船右邊|0|sense|0	g	tribord. (Les Chinois Hac-Ka expriment différemment ces termes, selon les pays. Ils disent	tribord. (Les Chinois Hac-Ka expriment différemment ces termes, selon les pays. Ils disent 灶前 tsaó ts'iên devant la bouche du foyer; 灶背 tsaó poé derrière la bouche du foyer, comme nous disons tribord et bâbord. Mais tribord et bâbord dépendent de la position du foyer dans les barques Hac-Ka; car l'ouverture se trouve à gauche dans un genre de barques et à droite dans un autre genre de barques. On dit encore (來 loi) bâbord (壓 âp) tribord.		dsh:shard_2:L3762
+entry_patch	良禽擇本|0|sense|0	h	良禽擇本	良禽擇木		ocr3b:本→木(mug7, 良禽擇木)
+entry_patch	芥|0|ex|4	h	香芥蘭菜	番芥蘭菜		ocr3b:香→番(fan1, 番芥蘭菜)
+entry_patch	花苾|0|sense|0	h	花苾	花蕊		ocr3b:苾→蕊(lui3, 花蕊)
+entry_patch	花鬃|0|sense|0	h	花鬃	花鬚		ocr3b:鬃→鬚(si1, 花鬚)
+entry_patch	茂|0|ex|3	h	茂朴	茂林		ocr3b:朴→林(lim5, 茂林)
+entry_patch	茂朴|0|sense|0	h	茂朴	茂林		ocr3b:朴→林(lim5, 茂林)
+entry_patch	茶几|0|sense|0	g	petit escabeau que l'on place sur le	petit escabeau que l'on place sur le 匠床 k'óng ts'óng canapé et sur lequel on sert le thé.		dsh:shard_3:L16316
+entry_patch	荒材|0|sense|0	h	荒材	荒村		ocr3b:材→村(cun1, 荒村)
+entry_patch	莧|0|ex|2	h	假莧茱	假莧菜		ocr3b:茱→菜(coi5，假莧菜)
+entry_patch	菇|0|ex|4	g	pis, téton, mamelle. (Voir	pis, téton, mamelle. (Voir 乳 nén.)		dsh:shard_2:L24740
+entry_patch	菜素|0|sense|0	h	菜素	素菜		ocr3b:菜素→素菜(音合, 素菜)
+entry_patch	菩殺|0|sense|0	g	celui qui répand ses bienfaits sur tous les êtres: Bouddha in-carné. (Voir	celui qui répand ses bienfaits sur tous les êtres: Bouddha in-carné. (Voir 菩 p'oû.)		dsh:shard_4:L50369
+entry_patch	華|0|ex|2	h	華麗之飭物	華麗之飾物		ocr3b:飭→飾(shid7, 飾物)
+entry_patch	華宗|0|sense|0	g	du même nom de famille (synonyme de	du même nom de famille (synonyme de 祖叔 tzè choǔc).		dsh:shard_4:L73854
+entry_patch	萃|0|ex|0	h	拔手其萃	拔乎其萃		ocr3b:手→乎(fu2, 拔乎其萃)
+entry_patch	萬里長城|0|sense|0	g	la gran-	la grande muraille de Chine.		dsh:shard_1:L2190
+entry_patch	著展|0|sense|0	h	著展	著屐		ocr3b:展→屐(kiag8, 著屐)
+entry_patch	蓄電羸|0|sense|0	g	b'în bouteille de I	bouteille de Leyde, pile électrique, isolateur.		dsh:shard_1:L63459
+entry_patch	蓄電羸|0|sense|0	h	蓄電羸	蓄電甁		dsh:shard_1:L63459
+entry_patch	蓄電羸|0|sense|0	r	hioûc t'ién	hioûc t'ién p'în		dsh:shard_1:L63459
+entry_patch	蓬|0|ex|0	h	鑽笏頭蓬	鑽竻頭蓬		ocr3b:笏→竻(ned8, 刺)
+entry_patch	蓬|0|ex|1	h	笏頭蓬你喊我去鑽	竻頭蓬你喊我去鑽		ocr3b:笏→竻(ned8, 刺)
+entry_patch	薪|0|ex|1	h	老弟薪曰	老弟薪臼		ocr3b:曰→臼(kiu1,心臼)
+entry_patch	薪|0|ex|3	h	取薪曰	取薪臼		ocr3b:曰→臼(kiu1, 心臼)
+entry_patch	藏頭靈尾|0|sense|0	h	藏頭靈尾	藏頭露尾		ocr3b:靈→露(lu5, 藏頭露尾)
+entry_patch	虎虎|0|sense|0	h	虎虎	虎將		ocr3b:虎→將(ziong5, 虎將)
+entry_patch	號|1|ex|3	h	宇號	字號		ocr3b:宇→字(sii5, 字號)
+entry_patch	號衣|0|sense|0	g	uniforme, vêtement de pen-	uniforme, vêtement de pension, ou de soldats.		dsh:shard_2:L76061
+entry_patch	虫吃東西|0|sense|0	h	虫吃東西	虫齧東西		ocr3b:吃→齧(ngad7, 虫齧東西)
+entry_patch	虫蛙東西|0|sense|0	h	虫蛙東西	虫蛀東西		ocr3b:蛙→蛀(zhu5, 虫蛀東西)
+entry_patch	虱女|0|sense|0	g	on trouve aussi	( on trouve aussi | 媽 sêt mâ ) arrière-petite-fille.		dsh:shard_3:L51497
+entry_patch	虱孑|0|sense|0	h	虱孑	虱子		ocr3b:孑→子(zii3, 虱子)
+entry_patch	虹|1|ex|0	h	虹樓	登樓		ocr3b:虹→登(den, 登樓)
+entry_patch	虹|1|ex|1	h	虹位	登位		ocr3b:虹→登(den, 登位)
+entry_patch	虹|1|ex|2	h	虹位之日	登位之日		ocr3b:虹→登(den, 登位之日)
+entry_patch	虹|1|ex|3	h	虹脚上來看	登脚上來看		ocr3b:虹→登(den, 登脚上來看)
+entry_patch	虹|1|ex|4	h	虹簿	登簿		ocr3b:虹→登(den, 登簿)
+entry_patch	虹|1|ex|5	h	虹程	登程		ocr3b:虹→登(den, 登程)
+entry_patch	虹位|0|sense|0	h	虹位	登位		ocr3b:虹→登(den, 登位)
+entry_patch	虹位之日|0|sense|0	h	虹位之日	登位之日		ocr3b:虹→登(den, 登位之日)
+entry_patch	虹出|0|sense|0	h	虹出	登出		ocr3b:虹→登(den, 登出)
+entry_patch	虹對|0|sense|0	h	虹對	登對		ocr3b:虹→登(den, 登對)
+entry_patch	虹席|0|sense|0	h	虹席	登席		ocr3b:虹→登(den, 登席)
+entry_patch	虹新聞紙|0|sense|0	h	虹新聞紙	登新聞紙		ocr3b:虹→登(den, 登新聞紙)
+entry_patch	虹樓|0|sense|0	h	虹樓	登樓		ocr3b:虹→登(den, 登樓)
+entry_patch	虹程|0|sense|0	h	虹程	登程		ocr3b:虹→登(den, 登程)
+entry_patch	虹簿|0|sense|0	h	虹簿	登簿		ocr3b:虹→登(den, 登簿)
+entry_patch	虹臺|0|sense|0	h	虹臺	登臺		ocr3b:虹→登(den, 登臺)
+entry_patch	虹記|0|sense|0	h	虹記	登記		ocr3b:虹→登(den, 登記)
+entry_patch	虹錄|0|sense|0	h	虹錄	登錄		ocr3b:虹→登(den, 登錄)
+entry_patch	蚋|1|litEx|0	h	憶蚋而吞駝	濾蚋而吞駝		ocr3b:憶→濾(li5, 濾蚋吞駝)
+entry_patch	蚢蜰|0|sense|0	g	espèce de punaise des bois qui s’attaque au	espèce de punaise des bois qui s’attaque au 龍眼樹 lioûng niàn choú. (V.蜰 p’ì).		dsh:shard_4:L24396
+entry_patch	蚤夸網|0|sense|0	h	蚤夸網	蝲夸網		ocr3b:蚤→蝲(la3, 蝲夸網)
+entry_patch	蚤蛉結網|0|sense|0	h	蚤蛉結網	蝲夸結網		ocr3b:蚤→蝲、蛉→夸(蜘蛛結網)
+entry_patch	蛇打蟶|0|sense|0	h	蛇打蟶	蛇打怪		ocr3b:蟶→怪(guai3, 蛙)
+entry_patch	蜂|0|ex|5	h	蜂釘	蜂針		ocr3b:釘→針(zhim1, 蜂針)
+entry_patch	蜂釘|0|sense|0	h	蜂釘	蜂針		ocr3b:釘→針(zhim1, 蜂針)
+entry_patch	蜆|0|ex|0	h	摸蜆彀	摸蜆殼		ocr3b:彀→殼(hog7, 蜆殼)
+entry_patch	蝥蚢庀|0|sense|0	g	espèce de punaise des boisquis'attaque au	espèce de punaise des bois qui s'attaque au 龍眼樹 lioúng niàn choú.		dsh:shard_1:L46307
+entry_patch	蝥蚢庀|0|sense|0	h	蝥蚢庀	蝥蚢蜰		dsh:shard_1:L46307
+entry_patch	螯|1|litEx|0	h	如蜜蜂螯人	如蜜蜂螫人		ocr3b:螯→螫(sid8, 蜂螫人)
+entry_patch	蟶|0|ex|0	h	青竹蟶	青竹怪		ocr3b:蟶→怪(guai3, 雨蛙)
+entry_patch	蟶|0|ex|1	h	蛇打蟶	蛇打怪		ocr3b:蟶→怪(guai3, 蛙)
+entry_patch	蟶|0|ex|2	h	蛇走帛裡蟶伸腰	蛇走帛裡怪伸腰		ocr3b:蟶→怪(guai3, 蛙)
+entry_patch	蟶|0|ex|3	h	講噲投死蟶子	講噲投死怪子		ocr3b:蟶→怪(guai3, 蛙)
+entry_patch	蟻|0|ex|4	h	王驁蟻	王驚蟻		ocr3b:驁→驚(giang1,王驚蟻)
+entry_patch	蠔|0|ex|1	h	蠔鼓	蠔豉		ocr3b:鼓→豉(shii5, 蠔豉)
+entry_patch	蠔鼓|0|sense|0	h	蠔鼓	蠔豉		ocr3b:鼓→豉(shii5, 蠔豉)
+entry_patch	蠢怵|0|sense|0	h	蠢怵	蠢笨		ocr3b:怵→笨(bun5, 蠢笨)
+entry_patch	蠶|1|ex|3	g	(ou 吐 絲	(ou 吐絲 t'oú sē) le ver fait sa soie.		dsh:shard_4:L67989
+entry_patch	蠶子牽絲|0|sense|0	g	(ou 吐 絲	(ou 吐絲 t'oú sē) le ver fait sa soie.		dsh:shard_4:L67989
+entry_patch	血痲|0|sense|0	h	血痲	血痳		ocr3b:痲→痳(lim2,血淋病)
+entry_patch	衆|0|ex|1	g	vous tous, cette assem-	vous tous, cette assemblée.		dsh:shard_3:L60994
+entry_patch	行事拙劣|0|sense|0	g	commettre un	commettre un impair.		dsh:shard_1:L59534
+entry_patch	行嫺|0|sense|0	h	行嫺	行嫽		ocr3b:嫺→嫽(liau5, 行嫽遊走)
+entry_patch	行禱|0|sense|0	h	行禱	行禮		ocr3b:禱→禮(li2, 行禮 saluer)
+entry_patch	衕|0|litEx|0	h	心術壤	心術壞		ocr3b:壤→壞(fai5, 心術壞)
+entry_patch	街|1|ex|3	h	巷街	街巷		ocr3b:音序倒，街巷音義合
+entry_patch	衣|0|ex|4	g	uniforme, vêtement de pen-	uniforme, vêtement de pension, ou de soldats.		dsh:shard_2:L76061
+entry_patch	表|0|ex|0	h	表両	表面		ocr3b:両→面(mien5, 表面 extérieur)
+entry_patch	表両|0|sense|0	h	表両	表面		ocr3b:両→面(mien5, 表面 extérieur)
+entry_patch	袈娑|0|sense|0	h	袈娑	袈裟		ocr3b:娑→裟(sa1, 袈裟法衣)
+entry_patch	袈衣|1|sense|0	g	chápe du prêtre (pour ne pas dire	chápe du prêtre (pour ne pas dire 袈 娑 kā sā qui est la chape du bonze).		dsh:shard_3:L76072
+entry_patch	袋饌爆|0|sense|0	h	袋饌爆	袋撐爆		ocr3b:饌→撐(cang5, 袋撐爆)
+entry_patch	被|1|ex|0	g	il a été battu. (Syn. de	il a été battu. (Syn. de 刳 poun).		dsh:shard_4:L46322
+entry_patch	被人打|0|sense|0	g	il a été battu. (Syn. de	il a été battu. (Syn. de 刳 poun).		dsh:shard_4:L46322
+entry_patch	裒心貨|0|sense|0	h	裒心貨	良心貨		ocr3b:裒→良(leong2, 良心貨)
+entry_patch	褪|0|ex|2	g	se faner. (Plus vulg.	se faner. (Plus vulg. 脫色 t'ôt sêt.)		dsh:shard_4:L66606
+entry_patch	褪色|0|sense|0	g	se faner. (Plus vulg.	se faner. (Plus vulg. 脫色 t'ôt sêt.)		dsh:shard_4:L66606
+entry_patch	褲|0|ex|4	h	褲襪	褲襠		ocr3b:襪→襠(nong5, 褲襠)
+entry_patch	褲|0|ex|5	h	開襪褲	開襠褲		ocr3b:襪→襠(nong5, 開襠褲)
+entry_patch	褲襪|0|sense|0	h	褲襪	褲襠		ocr3b:襪→襠(nong5, 褲襠)
+entry_patch	褷栅|0|sense|0	h	褷栅	褲栅		ocr3b:褷→褲(fu5, 褲縫)
+entry_patch	襤|1|ex|1	h	襤弱	腍弱		ocr3b:襤→腍(nem5, 軟弱)
+entry_patch	襤|1|ex|2	h	襤雞	腍雞		ocr3b:襤→腍(nem5, 病弱雞)
+entry_patch	襤|1|ex|3	h	襤兵	腍兵		ocr3b:襤→腍(nem5, 弱兵)
+entry_patch	襤|1|ex|4	h	你荳腐忒襤	你荳腐忒腍		ocr3b:襤→腍(nem5, 豆腐太軟)
+entry_patch	襤兵|0|sense|0	h	襤兵	腍兵		ocr3b:襤→腍(nem5, 弱兵)
+entry_patch	襤弱|0|sense|0	h	襤弱	腍弱		ocr3b:襤→腍(nem5, 軟弱)
+entry_patch	襤雞|0|sense|0	h	襤雞	腍雞		ocr3b:襤→腍(nem5, 病弱雞)
+entry_patch	要感|0|sense|0	h	要感	惡感		ocr3b:要→惡(og7, 惡感)
+entry_patch	見高|0|sense|0	h	見高	高見		ocr3b:見高→高見(音義倒置)
+entry_patch	觀念聯緇|0|sense|0	h	觀念聯緇	觀念聯綴		ocr3b:緇→綴(zhui5,聯綴)
+entry_patch	觀音竹|0|sense|0	g	bambou de la déesse kouôn ym, bambou nain à petites	bambou de la déesse kouōn ym, bambou nain à petites feuilles, recherché pour ornementation.		dsh:shard_1:L60335
+entry_patch	訓|0|ex|5	h	你攜子麼規矩愛敎訓佢	你孻子麼規矩愛敎訓佢		ocr3b:攜→孻(lai5, 孻子=兒子)
+entry_patch	託|0|ex|4	h	託人傲事	託人做事		ocr3b:傲→做(zo5, 做事)
+entry_patch	託人傲事|0|sense|0	h	託人傲事	託人做事		ocr3b:傲→做(zo5, 做事)
+entry_patch	訢寃無門|0|sense|0	h	訢寃無門	訴寃無門		ocr3b:訢→訴(sii5, 訴冤無門)
+entry_patch	訣|0|ex|0	h	訣另	訣別		ocr3b:另→別(pied7, 訣別)
+entry_patch	訣另|0|sense|0	h	訣另	訣別		ocr3b:另→別(pied7, 訣別)
+entry_patch	許嘴|0|sense|0	h	許嘴	揞嘴		ocr3b:許→揞(em1, 掩嘴)
+entry_patch	許燒|0|sense|0	h	許燒	揞燒		ocr3b:許→揞(em1, 揞燒)
+entry_patch	許細人子|0|sense|0	h	許細人子	揞細人子		ocr3b:許→揞(em1, 抱小孩)
+entry_patch	許鼻公|0|sense|0	h	許鼻公	揞鼻公		ocr3b:許→揞(em1, 掩鼻)
+entry_patch	訾背|0|sense|0	h	訾背	外背		ocr3b:訾→外(ngoi5，外背)
+entry_patch	詐聾許瘂|0|sense|0	h	詐聾許瘂	詐聾詐瘂		ocr3b:許→詐(za5,詐聾詐啞)
+entry_patch	該椴受苦|0|sense|0	h	該椴受苦	該當受苦		ocr3b:椴→當，該當合義
+entry_patch	該椴罰|0|sense|0	h	該椴罰	該當罰		ocr3b:椴→當，該當罰合義
+entry_patch	詷|0|ex|0	g	dans le	dans le 四川 Sí-tch'ōn.		dsh:shard_2:L66982
+entry_patch	詷州府|0|sense|0	g	dans le	dans le 四川 Sí-tch'ōn.		dsh:shard_2:L66982
+entry_patch	誓|0|litEx|0	h	誓反致	誓反教		ocr3b:致→教(gau5, 誓反教)
+entry_patch	誘|0|ex|5	g	cé	céder à une tentation du diable.		dsh:shard_3:L79495
+entry_patch	誠|0|ex|4	g	comme vous êtes dévot! (parole de politesse adressée entre païens quand ils rencontrent quelqu'un allant à la pagode; synonyme de l'expression chrétienne	comme vous êtes dévot! (parole de politesse adressée entre païens quand ils rencontrent quelqu'un allant à la pagode; synonyme de l'expression chrétienne 熱心 gnět sim).		dsh:shard_4:L3217
+entry_patch	誠|1|ex|5	h	上三誠愛天主下七誡愛人如己	上三誡愛天主下七誡愛人如己		ocr3b:誠→誡(形近, 誡命)
+entry_patch	誹|0|ex|0	h	誹謗入非	誹謗人非		ocr3b:入→人(形近, 誹謗人非)
+entry_patch	誹謗入非|0|sense|0	h	誹謗入非	誹謗人非		ocr3b:入→人(形近, 誹謗人非)
+entry_patch	諰|0|ex|0	g	après sa mort on lui donna le nom d'Oreille plate. (Nom donné à	après sa mort on lui donna le nom d'Oreille plate. (Nom donné à 老 子 Laò tzè.) (R.S.)		dsh:shard_1:L2777
+entry_patch	諰日聃|0|sense|0	g	après sa mort on lui donna le nom d'Oreille plate. (Nom donné à	après sa mort on lui donna le nom d'Oreille plate. (Nom donné à 老 子 Laò tzè.) (R.S.)		dsh:shard_1:L2777
+entry_patch	諱|0|ex|5	g	(1862) qui est	(1862) qui est 載淳 tsai choún s'écrit 載湻.		dsh:shard_4:L75118
+entry_patch	諱坐|0|sense|0	h	諱坐	請坐		ocr3b:諱→請(ciang3，請坐)
+entry_patch	諳|0|litEx|2	h	汝宣諳習規則	汝宜諳習規則		ocr3b:宣→宜(ni5, 汝宜)
+entry_patch	諸仇慚恧|0|sense|0	g	tous ses adversaires demeurèrent confus. (Luc XIII.	tous ses adversaires demeurèrent confus. (Luc XIII. 17).		dsh:shard_4:L68026
+entry_patch	謙政王|0|sense|0	h	謙政王	攝政王		ocr3b:謙→攝(niab7, 攝政王)
+entry_patch	謹客話|0|sense|0	h	謹客話	講客話		ocr3b:謹→講(gong3, 講客話)
+entry_patch	證|0|ex|4	g	il y a des per-	il y a des personnes qui certifient; il y a des témoins.		dsh:shard_3:L58105
+entry_patch	證不吻令|0|sense|0	g	leurs dé-	leurs dépositions ne s'accordaient pas. (Marc. XIV: 56.)		dsh:shard_4:L75988
+entry_patch	證不吻令|0|sense|0	h	證不吻令	證不吻合		ocr3b:令→合(hab8, 吻合)
+entry_patch	讀|1|litEx|1	h	王來見侍讀問諜	王來見侍讀問謀		ocr3b:諜→謀(meu2, 問謀)
+entry_patch	讒|0|ex|0	h	莫聽人個言讒	莫聽人個讒言		ocr3b:言讒→讒言(cam2 nian2)
+entry_patch	讒|0|ex|2	h	讒誘	讒謗		ocr3b:誘→謗(bong3, 讒謗)
+entry_patch	讒|0|ex|3	h	讒謟	讒諂		ocr3b:謟→諂(cam3, 讒諂)
+entry_patch	讒守天神|0|sense|0	h	讒守天神	護守天神		ocr3b:讒→護(fu5, 護守天神)
+entry_patch	讒誘|0|sense|0	h	讒誘	讒謗		ocr3b:誘→謗(bong3, 讒謗)
+entry_patch	讒謟|0|sense|0	h	讒謟	讒諂		ocr3b:謟→諂(cam3, 讒諂)
+entry_patch	讓|0|ex|2	h	忽讓	忍讓		ocr3b:忽→忍(niun1, 忍讓)
+entry_patch	讓|0|ex|3	h	兩儕忽讓一步就麼事	兩儕忍讓一步就麼事		ocr3b:忽→忍(niun1, 忍讓)
+entry_patch	讓但嬴|0|sense|0	h	讓但嬴	讓佢贏		ocr3b:但→佢(gi3)、嬴→贏(iang5)
+entry_patch	讓列我|0|sense|0	h	讓列我	讓分我		ocr3b:列→分(bun1，分我=給我)
+entry_patch	讖懺|0|sense|0	h	讖懺	讀懺		ocr3b:讖→讀(tug8,讀懺)
+entry_patch	象|0|ex|2	g	cớ.	cornac.		dsh:shard_2:L53196
+entry_patch	豪|0|litEx|0	h	記先古豪傑之勇續	記先古豪傑之勇績		ocr3b:續→績(zid7，勇績)
+entry_patch	貌像|0|sense|0	h	貌像	相貌		ocr3b:音序與釋義皆作相貌
+entry_patch	貞廳|0|sense|0	h	貞廳	官廳		ocr3b:貞→官(guon1，官廳)
+entry_patch	財子難掌|0|sense|0	h	財子難掌	賊子難掌		ocr3b:財→賊(ced8，捉賊)
+entry_patch	貨|1|ex|0	h	貨借	貸借		ocr3b:貨→貸(toi5，借貸)
+entry_patch	貨|1|ex|1	h	我麽送個我貨借個	我麽送個我貸借個		ocr3b:貨→貸(toi1，借貸)
+entry_patch	貨|1|ex|3	h	寛貨	寛貸		ocr3b:貨→貸(toi5, 寬貸)
+entry_patch	貨借|0|sense|0	h	貨借	貸借		ocr3b:貨→貸(toi5，借貸)
+entry_patch	責|0|ex|4	h	責咸	責成		ocr3b:咸→成(shin5，責成)
+entry_patch	責咸|0|sense|0	h	責咸	責成		ocr3b:咸→成(shin5，責成)
+entry_patch	費|0|ex|3	h	盤費唔穀去唔得	盤費唔夠去唔得		ocr3b:穀→夠(geu5，唔夠)
+entry_patch	貼|2|ex|2	g	(V.	ajouter pour compléter le titre de l'argent.— Quand c'est celui qui reçoit qui doit compléter le titre, on dit 伸 水 chīn chouì; quand c'est celui qui paye qui doit compenser le titre, on dit 貼 水 t'iâp chouì, (V. 伸 chīn.)		dsh:shard_3:L63160
+entry_patch	貼水|1|sense|0	g	(V.	ajouter pour compléter le titre de l'argent.— Quand c'est celui qui reçoit qui doit compléter le titre, on dit 伸 水 chīn chouì; quand c'est celui qui paye qui doit compenser le titre, on dit 貼 水 t'iâp chouì, (V. 伸 chīn.)		dsh:shard_3:L63160
+entry_patch	賄|0|ex|1	h	賄卦	卜卦		ocr3b:賄→卜(bug7，卜卦)
+entry_patch	賄|0|ex|2	h	賄吉凶	卜吉凶		ocr3b:賄→卜(bug7，卜吉凶)
+entry_patch	賄|0|ex|4	h	賄卦算命	卜卦算命		ocr3b:賄→卜(bug7，卜卦)
+entry_patch	賄|0|ex|5	h	未賄先知	未卜先知		ocr3b:賄→卜(bug7, 未卜先知)
+entry_patch	賄卦|0|sense|0	h	賄卦	卜卦		ocr3b:賄→卜(bug7，卜卦)
+entry_patch	賄卦算命|0|sense|0	h	賄卦算命	卜卦算命		ocr3b:賄→卜(bug7，卜卦)
+entry_patch	賄吉凶|0|sense|0	h	賄吉凶	卜吉凶		ocr3b:賄→卜(bug7，卜吉凶)
+entry_patch	賜|0|ex|2	h	賜賞	賞賜		ocr3b:音序義皆作賞賜
+entry_patch	賜賞|0|sense|0	h	賜賞	賞賜		ocr3b:音序義皆作賞賜
+entry_patch	賞鬱|0|sense|0	h	賞鬱	賞心		ocr3b:鬱→心(sim1，賞心)
+entry_patch	賠|1|ex|5	h	賠褲	賠補		ocr3b:褲→補(bu1，賠補=賠償)
+entry_patch	賠褲|0|sense|0	h	賠褲	賠補		ocr3b:褲→補(bu1，賠補=賠償)
+entry_patch	賡|0|litEx|0	h	悅樂歌賡	悅樂賡歌		ocr3b:歌賡→賡歌，音gang1 go1
+entry_patch	質|1|ex|1	g	il	il faut retenir quelqu'un comme otage (H.S.)		dsh:shard_4:L64300
+entry_patch	質品|0|sense|0	h	質品	品質		ocr3b:質品→品質，音pin3 zhid7
+entry_patch	賬|0|ex|1	h	賬目晤分明	賬目唔分明		ocr3b:晤→唔(mu2，唔=不)
+entry_patch	賴錯人|1|sense|0	g	accuser à tort, s'en	accuser à tort, s'en prendre à tort à quelqu'un.		dsh:shard_1:L72728
+entry_patch	走|0|ex|4	h	我馬走你馬唔羸	我馬走你馬唔贏		ocr3b:羸→贏(iang2，贏=勝)
+entry_patch	走馬燈|0|sense|0	g	lanterne dans la-	lanterne dans laquelle on voit tourner de petits chevaux en papier.		dsh:shard_3:L61410
+entry_patch	赵濟|0|sense|0	g	la traverse laite... (Pl.)	la traversée faite... (Pl.)		dsh:shard_1:L69851
+entry_patch	起|0|ex|5	h	輻起來	企起來		ocr3b:輻→企(ki1，企=站)
+entry_patch	起忒|0|sense|0	h	起忒	起心		ocr3b:忒→心(sum2，起心=起意)
+entry_patch	超|0|ex|0	h	超度靈瑰	超度靈魂		ocr3b:瑰→魂(fun2，靈魂)
+entry_patch	超度靈瑰|0|sense|0	h	超度靈瑰	超度靈魂		ocr3b:瑰→魂(fun2，靈魂)
+entry_patch	趕|1|ex|0	h	山猪趕阿來	山猪趠阿來		ocr3b:趕→趠(chog7, 撲衝)
+entry_patch	趕|1|ex|1	h	鷂婆趕雞子	鷂婆趠雞子		ocr3b:趕→趠(chog7, 撲下)
+entry_patch	足|0|ex|2	h	還足	遠足		ocr3b:還→遠(ian3, 遠足)
+entry_patch	趵|1|ex|0	h	直去麽趵路	直去麽岔路		ocr3b:趵→岔(ca5, 岔路)
+entry_patch	趵|1|ex|1	h	路趵走唔知那裡去	路岔走唔知那裡去		ocr3b:趵→岔(ca5, 分岔)
+entry_patch	趵|1|ex|3	h	趵阿上	岔阿上		ocr3b:趵→岔(ca5, 分岔)
+entry_patch	趵|1|ex|4	h	趵河口	岔河口		ocr3b:趵→岔(ca5, 岔河)
+entry_patch	趵河口|0|sense|0	h	趵河口	岔河口		ocr3b:趵→岔(ca5, 岔河)
+entry_patch	趵阿上|0|sense|0	h	趵阿上	岔阿上		ocr3b:趵→岔(ca5, 分岔)
+entry_patch	跌|0|ex|3	h	犁子分風吹跌了	梨子分風吹跌了		ocr3b:犁→梨(li3, 梨子)
+entry_patch	跌晤爛|0|sense|0	h	跌晤爛	跌唔爛		ocr3b:晤→唔(m1, 唔)
+entry_patch	跕低背|0|sense|0	h	跕低背	跍低背		ocr3b:跕→跍(bu1, 彎身)
+entry_patch	跨|2|ex|0	h	跨脚列細人過	跨脚分細人過		ocr3b:列→分(bun1, 分人過)
+entry_patch	跨|2|ex|4	h	跨入	跨人		ocr3b:入→人(ngin5, 跨人)
+entry_patch	跨|3|ex|3	h	我一步跨三個壩	我一步跨三個磴		ocr3b:壩→磴(don5, 石階)
+entry_patch	跨入|0|sense|0	h	跨入	跨人		ocr3b:入→人(ngin5, 跨人)
+entry_patch	路指|0|sense|0	h	路指	指路		ocr3b:路指→指路(音義倒置)
+entry_patch	跳|0|ex|0	h	跳舜	跳舞		ocr3b:舜→舞(mu1, 跳舞)
+entry_patch	跳|0|ex|1	h	審人中意跳	番人中意跳		ocr3b:審→番(fan1，番人=歐洲人)
+entry_patch	跳|2|ex|3	h	跳素	跳索		ocr3b:素→索(sog7，跳繩)
+entry_patch	跳素|0|sense|0	h	跳素	跳索		ocr3b:素→索(sog7，跳繩)
+entry_patch	跳舜|0|sense|0	h	跳舜	跳舞		ocr3b:舜→舞(mu1, 跳舞)
+entry_patch	跳蛋|0|sense|0	h	跳蛋	跳蚤		ocr3b:蛋→蚤(zau3，跳蚤)
+entry_patch	跳陲|0|sense|0	g	lancer de l'eau dans la rizière au moyen d'un seau. (Voir	lancer de l'eau dans la rizière au moyen d'un seau. (Voir 戽 foú).		dsh:shard_1:L4753
+entry_patch	跳陲|0|sense|0	h	跳陲	跳水		dsh:shard_1:L4753
+entry_patch	踏|0|ex|0	h	踹踏	踩踏		ocr3b:踹→踩(cai1，踩踏)
+entry_patch	踏|0|ex|2	h	午踹踏禾	牛踹踏禾		ocr3b:午→牛(niu2, 水牛踏禾)
+entry_patch	踏|0|ex|5	h	踏確	踏碓		ocr3b:確→碓(doi5，踏碓舂米)
+entry_patch	踏確|0|sense|0	h	踏確	踏碓		ocr3b:確→碓(doi5，踏碓舂米)
+entry_patch	踐|0|ex|3	g	traiter quelqu'un avec mépris. (Cf.	traiter quelqu'un avec mépris. (Cf. 賤 ts'ién.)		dsh:shard_3:L71111
+entry_patch	踩|0|ex|0	g	Jérusalem sera foulée aux pieds pas les gentils. (Luc. XXI,	Jérusalem sera foulée aux pieds pas les gentils. (Luc. XXI, 24.)		dsh:shard_2:L79414
+entry_patch	踩|0|ex|0	h	日路撒冷爲異邦人踩踐	日路撒冷爲異邦人蹂踐		ocr3b:踩→蹂(iu5，蹂踐)
+entry_patch	踩|0|litEx|0	h	都城踩躙	都城蹂躙		ocr3b:踩→蹂(iu2，蹂躪)
+entry_patch	踩|0|litEx|1	h	互相踩踐	互相蹂踐		ocr3b:踩→蹂(iu2，蹂踐)
+entry_patch	踵重硐子|0|sense|0	g	double prunelle dans chaque œil; se dit des em-	double prunelle dans chaque œil; se dit des empereurs 舜 choún et 項羽 hóng ỳ pour marquer leur vigilance, (R. S.)		dsh:shard_1:L66962
+entry_patch	踵重硐子|0|sense|0	h	踵重硐子	踵重瞳子		dsh:shard_1:L66962
+entry_patch	踹踏|0|sense|0	h	踹踏	踩踏		ocr3b:踹→踩(cai1，踩踏)
+entry_patch	踺峰山|0|sense|0	h	踺峰山	尖峰山		dsh:shard_4:L70258
+entry_patch	蹣删|0|sense|0	g	boîter, ne	boîter, ne pouvoir avancer, tourner, se mouvoir en rond.		dsh:shard_3:L49979
+entry_patch	躁|0|ex|5	h	躁爭性	躁急性		ocr3b:爭→急(gib7，躁急性)
+entry_patch	躁爭性|0|sense|0	h	躁爭性	躁急性		ocr3b:爭→急(gib7，躁急性)
+entry_patch	躲|0|ex|0	h	躲避入	躲避人		ocr3b:入→人(ngin3,躲避人)
+entry_patch	躲避入|0|sense|0	h	躲避入	躲避人		ocr3b:入→人(ngin3,躲避人)
+entry_patch	軒|0|ex|1	h	軒輕	軒輊		ocr3b:輕→輊(zhii5,軒輊)
+entry_patch	軒輕|0|sense|0	h	軒輕	軒輊		ocr3b:輕→輊(zhii5,軒輊)
+entry_patch	軒輕|1|sense|0	h	軒輕	軒輊		ocr3b:輕→輊(zhii5,軒輊)
+entry_patch	輕|2|ex|0	h	軒輕	軒輊		ocr3b:輕→輊(zhii5,軒輊)
+entry_patch	輻起來|0|sense|0	h	輻起來	企起來		ocr3b:輻→企(ki1，企=站)
+entry_patch	轆軸|0|sense|0	g	ou 碌'磚 loûc tch'oǔc rouleau à côtes des agriculteurs. (Voir	ou 碌'磚 loûc tch'oǔc rouleau à côtes des agriculteurs. (Voir 磚 tch'oǔc.)		dsh:shard_1:L60422
+entry_patch	轎扛|0|sense|0	h	轎扛	扛轎		ocr3b:轎扛→扛轎(音義吻合)
+entry_patch	轔|0|ex|3	h	轔子晤肯轉	轔子唔肯轉		ocr3b:晤→唔(m1,不肯)
+entry_patch	轔|0|ex|4	h	轔子晤肯行	轔子唔肯行		ocr3b:晤→唔(m1，否定)
+entry_patch	轔飛砲|0|sense|0	h	轔飛砲	轔飛砣		ocr3b:砲→砣(to2，飛砣投石索)
+entry_patch	辦|0|ex|0	h	理辦	辦理		ocr3b:音序互換(pan5 li2,辦理)
+entry_patch	辨|0|ex|2	h	神魂兩樣愛辨分明	神鬼兩樣愛辨分明		ocr3b:魂→鬼(gui3，神鬼)
+entry_patch	辯謹|0|sense|0	h	辯謹	辯護		ocr3b:謹→護(fu，辯護)
+entry_patch	迅|0|litEx|1	h	迅如風雷	迅如風電		ocr3b:雷→電(tien5，風電)
+entry_patch	迦|0|litEx|0	h	鼙迦牟尼	釋迦牟尼		ocr3b:鼙→釋(shid8，釋迦)
+entry_patch	送皁|0|sense|0	h	送皁	送鬼		ocr3b:皁→鬼(gui3，送鬼)
+entry_patch	送飯|0|sense|0	g	manger quelque chose avec le riz (synonyme de	manger quelque chose avec le riz (synonyme de 帮 pòng).		dsh:shard_2:L54625
+entry_patch	逃|0|ex|2	h	逃下	逃走		ocr3b:下→走(zeu3，逃走)
+entry_patch	逃下|0|sense|0	h	逃下	逃走		ocr3b:下→走(zeu3，逃走)
+entry_patch	逆|0|ex|1	h	逆氷	逆水		ocr3b:氷→水(shui3，逆水)
+entry_patch	逆|0|ex|4	h	逆孑	逆子		ocr3b:孑→子(zii3，逆子)
+entry_patch	逆孑|0|sense|0	h	逆孑	逆子		ocr3b:孑→子(zii3，逆子)
+entry_patch	逆氷|0|sense|0	h	逆氷	逆水		ocr3b:氷→水(shui3，逆水)
+entry_patch	逐|1|ex|3	h	逐恒	逐佢		ocr3b:恒→佢(gi3，逐佢)
+entry_patch	逐恒|0|sense|0	h	逐恒	逐佢		ocr3b:恒→佢(gi3，逐佢)
+entry_patch	逕|0|ex|5	h	笏頭蓬還濕逕倒一身	竻頭蓬還濕逕倒一身		ocr3b:笏→竻(ned8, 荊棘)
+entry_patch	逢|0|ex|2	h	母逢三六九就係紆日	每逢三六九就係紆日		ocr3b:母→每(mi1, 每逢)
+entry_patch	逮|0|ex|1	h	塘面搭一個棚刴東爪好逮藤	塘面搭一個棚刴東瓜好逮藤		ocr3b:爪→瓜(gua1, 冬瓜)
+entry_patch	進門|0|sense|0	g	faire son entrée, commencer (synonyme de	faire son entrée, commencer (synonyme de 入 門 gnǐp moún ).		dsh:shard_4:L71534
+entry_patch	逵|1|litEx|0	h	逵蠻地	逩蠻地		ocr3b:逵→逩(bun5, 奔逃)
+entry_patch	遊擊|0|sense|0	g	k�t	lieutenant-colonel		dsh:shard_1:L79333
+entry_patch	遊擊|0|sense|0	r	yoû	yoû k�t		dsh:shard_1:L79333
+entry_patch	運|0|ex|1	h	脾胃運化合物	脾胃運化食物		ocr3b:合→食(shid8, 運化食物)
+entry_patch	過堂|0|sense|0	g	aller au	aller au yamen.		dsh:shard_2:L65337
+entry_patch	遏|0|ex|0	g	instrument en forme de T pour coucher le riz chargé de grains (Cf.	instrument en forme de T pour coucher le riz chargé de grains (Cf. 壓 âp)		dsh:shard_1:L43960
+entry_patch	遒|0|ex|0	h	遒八	遒人		ocr3b:八→人(ngin3, 遒人官名)
+entry_patch	遒八|0|sense|0	h	遒八	遒人		ocr3b:八→人(ngin3, 遒人官名)
+entry_patch	道推|0|sense|0	g	gouverneur d'un	gouverneur d'un 府 fou.		dsh:shard_3:L64780
+entry_patch	達|0|litEx|2	h	自暮達且	自暮達旦		ocr3b:且→旦(dan5, 達旦至晨)
+entry_patch	違|0|ex|0	h	違令	違命		ocr3b:令→命(min5, 違命)
+entry_patch	違|0|ex|4	h	違絃	違法		ocr3b:絃→法(fab7, 違法)
+entry_patch	違令|0|sense|0	h	違令	違命		ocr3b:令→命(min5, 違命)
+entry_patch	違絃|0|sense|0	h	違絃	違法		ocr3b:絃→法(fab7, 違法)
+entry_patch	遞|0|ex|0	h	遞皇子	遞呈子		ocr3b:皇→呈(chin1, 遞呈子)
+entry_patch	遞皇子|0|sense|0	h	遞皇子	遞呈子		ocr3b:皇→呈(chin1, 遞呈子)
+entry_patch	遠祝眼|0|sense|0	h	遠祝眼	遠視眼		ocr3b:祝→視(shii5, 遠視眼)
+entry_patch	遮|0|ex|2	h	用笠媽遮葢水紅	用笠媽遮葢水缸		ocr3b:紅→缸(gong1, 水缸)
+entry_patch	遺|0|ex|4	h	佢遺下兩個盤子	佢遺下兩個孻子		ocr3b:盤→孻(lai5, 孻子=兒子)
+entry_patch	邂|0|ex|0	h	邂近之緣	邂逅之緣		ocr3b:近→逅(heu5, 邂逅之緣)
+entry_patch	邂近之緣|0|sense|0	h	邂近之緣	邂逅之緣		ocr3b:近→逅(heu5, 邂逅之緣)
+entry_patch	還足|0|sense|0	h	還足	遠足		ocr3b:還→遠(ian3, 遠足)
+entry_patch	邅|0|ex|0	h	邅命	遵命		ocr3b:邅→遵(zun1, 遵命)
+entry_patch	邅|0|ex|2	h	邅行	遵行		ocr3b:邅→遵(zun1, 遵行)
+entry_patch	邅|0|ex|3	h	邅從	遵從		ocr3b:邅→遵(zun1, 遵從)
+entry_patch	邅|0|ex|4	h	邅行聖敎會各樣規矩	遵行聖敎會各樣規矩		ocr3b:邅→遵(zun1, 遵行)
+entry_patch	邅|0|ex|5	h	神父咁樣個安排你邅唔邅	神父咁樣個安排你遵唔遵		ocr3b:邅→遵(zun1, 遵唔遵)
+entry_patch	邅命|0|sense|0	h	邅命	遵命		ocr3b:邅→遵(zun1, 遵命)
+entry_patch	邅從|0|sense|0	h	邅從	遵從		ocr3b:邅→遵(zun1, 遵從)
+entry_patch	邅法|0|sense|0	h	邅法	遵法		ocr3b:邅→遵(zun1, 遵法)
+entry_patch	邅行|0|sense|0	h	邅行	遵行		ocr3b:邅→遵(zun1, 遵行)
+entry_patch	邢佀性|0|sense|0	g	tì māc ké	quel drôle de caractère il a !		dsh:shard_4:L52850
+entry_patch	邢佀性|0|sense|0	h	邢佀性	佢性唔知那個性		dsh:shard_4:L52850
+entry_patch	邢佀性|0|sense|0	r	kiā sín mǎ	kiā sín mǧ tī māc ké sín		dsh:shard_4:L52850
+entry_patch	那|3|ex|2	g	hìn、(ou	(ou 樣般 nióng pān) comment ?		dsh:shard_2:L40459
+entry_patch	那|3|ex|2	r	nà	nà hìn		dsh:shard_2:L40459
+entry_patch	那個朝伐|0|sense|0	h	那個朝伐	那個朝代		ocr3b:伐→代(toi1, 朝代)
+entry_patch	那形|0|sense|0	g	hìn、(ou	(ou 樣般 nióng pān) comment ?		dsh:shard_2:L40459
+entry_patch	那形|0|sense|0	r	nà	nà hìn		dsh:shard_2:L40459
+entry_patch	邦|0|ex|0	h	邦番	番邦		ocr3b:音fan1 bang1，應作番邦
+entry_patch	邦番|0|sense|0	h	邦番	番邦		ocr3b:音fan1 bang1，應作番邦
+entry_patch	邪色|0|sense|0	g	volupté, plaisir des sens, dé-	volupté, plaisir des sens, débauche. (V. 邪 siâ).		dsh:shard_3:L51457
+entry_patch	鄉|0|ex|0	h	鄉卞	鄉下		ocr3b:卞→下(ha1, 鄉下)
+entry_patch	鄉卞|0|sense|0	h	鄉卞	鄉下		ocr3b:卞→下(ha1, 鄉下)
+entry_patch	鄧|0|ex|0	h	鄧人	鄙人		ocr3b:鄧→鄙(be3, 卑劣人)
+entry_patch	鄧|0|ex|1	h	鄧貨	鄙貨		ocr3b:鄧→鄙(be3, 劣貨)
+entry_patch	鄧|0|ex|4	h	講人個鄧處	講人個鄙處		ocr3b:鄧→鄙(be3, 短處)
+entry_patch	鄧|1|ex|0	h	鄧畐	鄙陋		ocr3b:鄧→鄙、畐→陋(leu5)
+entry_patch	鄧|1|ex|1	h	鄧視人	鄙視人		ocr3b:鄧→鄙(pi3, 鄙視)
+entry_patch	鄧|1|ex|2	h	裡個人可鄧至極	裡個人可鄙至極		ocr3b:鄧→鄙(pi3, 可鄙)
+entry_patch	鄧|1|litEx|0	h	鄧溥世物	鄙溥世物		ocr3b:鄧→鄙(pi3, 輕視)
+entry_patch	鄧人|0|sense|0	h	鄧人	鄙人		ocr3b:鄧→鄙(be3, 卑劣人)
+entry_patch	鄧畐|0|sense|0	h	鄧畐	鄙陋		ocr3b:鄧→鄙、畐→陋(leu5)
+entry_patch	鄧視人|0|sense|0	h	鄧視人	鄙視人		ocr3b:鄧→鄙(pi3, 鄙視)
+entry_patch	鄧貨|0|sense|0	h	鄧貨	鄙貨		ocr3b:鄧→鄙(be3, 劣貨)
+entry_patch	酖|0|ex|1	h	酖洒	酖酒		ocr3b:洒→酒(ziu, 毒酒)
+entry_patch	酖洒|0|sense|0	h	酖洒	酖酒		ocr3b:洒→酒(ziu, 毒酒)
+entry_patch	酥|0|litEx|0	h	凍得體酥血停	凍得骨酥血停		ocr3b:體→骨(gud7, 骨酥)
+entry_patch	醃鹹|0|sense|0	g	sal	saler, rendre salé, ajouter du sel par dessus.		dsh:shard_4:L10237
+entry_patch	醋|0|ex|4	h	裡酸醋唔兕	裡酸醋唔凶		ocr3b:兕→凶(hiung1, 不烈)
+entry_patch	重新|0|sense|0	g	renou-	renouveler, à neuf.		dsh:shard_1:L52801
+entry_patch	金整|0|sense|0	h	金整	金幣		ocr3b:整→幣(bi5, 金幣)
+entry_patch	金銅鑽|0|sense|0	h	金銅鑽	金剛鑽		ocr3b:銅→剛(gong1, 金剛鑽)
+entry_patch	金鯊|0|sense|0	h	金鯊	金魚		ocr3b:鯊→魚(ng, 金魚)
+entry_patch	釘定目期|0|sense|0	h	釘定目期	釘定日期		ocr3b:目→日(ngid8，定日期)
+entry_patch	釘展|0|sense|0	h	釘展	釘屐		ocr3b:展→屐(kiug8, 木屐)
+entry_patch	針|1|ex|4	h	鰕哥針	滑哥針		ocr3b:鰕→滑(vad8，鯰魚)
+entry_patch	釣|0|ex|1	g	tch�m	hameçon.		dsh:shard_2:L62858
+entry_patch	釣|0|ex|1	r	tiaó	tiaó tch�m		dsh:shard_2:L62858
+entry_patch	釣|0|litEx|0	h	馬上舉目望釣	馬上舉目眺望		ocr3b:望釣→眺望，音義俱合
+entry_patch	釣針|0|sense|0	g	tch�m	hameçon.		dsh:shard_2:L62858
+entry_patch	釣針|0|sense|0	r	tiaó	tiaó tch�m		dsh:shard_2:L62858
+entry_patch	鈇箸|0|sense|0	h	鈇箸	鉄箸		ocr3b:鈇→鉄(tied7,鐵箸)
+entry_patch	鈴|0|litEx|0	h	封之鈴印	封之鈐印		ocr3b:鈴→鈐(kiam5，蓋印)
+entry_patch	鈴|0|litEx|1	h	約書三張鈴璽	約書三張鈐璽		ocr3b:鈴→鈐(kiam5，鈐璽)
+entry_patch	鉎|1|ex|0	h	鉎杖可擕	拄杖可擕		ocr3b:鉎→拄(zhu5，拄杖)
+entry_patch	鉎|1|litEx|0	h	鉎棍摩路回家	拄棍摩路回家		ocr3b:鉎→拄(zhu5，拄棍)
+entry_patch	鉎杖可擕|0|sense|0	h	鉎杖可擕	拄杖可擕		ocr3b:鉎→拄(zhu5，拄杖)
+entry_patch	鉛粉|0|sense|0	h	鉛粉	鉛錫		ocr3b:粉→錫(siag7，鉛錫)
+entry_patch	銀|0|ex|4	h	銀圖	銀團		ocr3b:圖→團(ton2，銀團)
+entry_patch	銀圖|0|sense|0	h	銀圖	銀團		ocr3b:圖→團(ton2，銀團)
+entry_patch	錄|0|ex|3	g	scribe (dans les mandarinats. Aujourd’hui on ne les appelle plus que	scribe (dans les mandarinats. Aujourd’hui on ne les appelle plus que 書記 choū kí).		dsh:shard_4:L34430
+entry_patch	錄事|0|sense|0	g	scribe (dans les mandarinats. Aujourd’hui on ne les appelle plus que	scribe (dans les mandarinats. Aujourd’hui on ne les appelle plus que 書記 choū kí).		dsh:shard_4:L34430
+entry_patch	錠妻戀妾|0|sense|0	g	rejeter sa	rejeter sa femme pour une concubine.		dsh:shard_1:L63783
+entry_patch	錠妻戀妾|0|sense|0	h	錠妻戀妾	丢妻戀妾		dsh:shard_1:L63783
+entry_patch	錫|0|ex|1	h	米錫	錫米		ocr3b:米錫→錫米(音序siag7 mi3)
+entry_patch	錫簿包糖|0|sense|0	h	錫簿包糖	錫箔包糖		ocr3b:簿→箔(pog8,錫箔)
+entry_patch	鍪|0|ex|1	h	用鍪打窟	用鍬打窟		ocr3b:鍪→鍬(ciau1, 用鍬)
+entry_patch	鑱|0|ex|2	h	杉子鑱倒裡笏	杉子鑱倒裡竻		ocr3b:笏→竻(ned8, 杉刺)
+entry_patch	鑽|1|ex|3	h	鑽笏頭蓬	鑽竻頭蓬		ocr3b:笏→竻(ned7, 荊棘)
+entry_patch	鑽|2|ex|0	h	一鑽枝	一枝鑽		ocr3b:鑽枝→枝鑽(量詞+鑽)
+entry_patch	鑽|2|ex|3	h	金銅鑽	金剛鑽		ocr3b:銅→剛(gong1, 金剛鑽)
+entry_patch	鑽笏頭蓬|0|sense|0	h	鑽笏頭蓬	鑽竻頭蓬		ocr3b:笏→竻(ned8, 刺)
+entry_patch	鑽笏頭蓬|1|sense|0	h	鑽笏頭蓬	鑽竻頭蓬		ocr3b:笏→竻(ned7, 荊棘)
+entry_patch	長|0|ex|4	h	長孑	長子		ocr3b:孑→子(zii3, 長子)
+entry_patch	長孑|0|sense|0	h	長孑	長子		ocr3b:孑→子(zii3, 長子)
+entry_patch	門|1|ex|0	h	門門	閂門		ocr3b:門→閂(con1, 閂門)
+entry_patch	門|1|ex|2	h	上門有小息	上閂有小息		ocr3b:門→閂(con1, 上閂)
+entry_patch	門門|0|sense|0	h	門門	閂門		ocr3b:門→閂(con1, 閂門)
+entry_patch	閃|0|litEx|0	h	力光一閃秀頭落地	刀光一閃秀頭落地		ocr3b:力→刀(dau1, 刀光)
+entry_patch	閉物|0|sense|0	h	閉物	閑物		ocr3b:閉→閑(han5, 閑物)
+entry_patch	開襪褲|0|sense|0	h	開襪褲	開襠褲		ocr3b:襪→襠(nong5, 開襠褲)
+entry_patch	闇|0|ex|1	h	闇狐狸竈	闇狐狸窿		ocr3b:竈→窿(lung2,狐穴)
+entry_patch	闇狐狸竈|0|sense|0	h	闇狐狸竈	闇狐狸窿		ocr3b:竈→窿(lung2,狐穴)
+entry_patch	闊出大事|0|sense|0	h	闊出大事	鬧出大事		ocr3b:闊→鬧(nau5,鬧出大事)
+entry_patch	闊綱|0|sense|0	h	闊綱	闊網		ocr3b:綱→網(miong3,髮網類)
+entry_patch	闍牛|0|sense|0	h	闍牛	閹牛		ocr3b:闍→閹(iam1, 閹牛)
+entry_patch	闍猪師|0|sense|0	h	闍猪師	閹猪師		ocr3b:闍→閹(iam1,閹猪師)
+entry_patch	闤|0|ex|0	h	闤闇	闤闠		ocr3b:闇→闠(kui5,闤闠市場)
+entry_patch	闤闇|0|sense|0	h	闤闇	闤闠		ocr3b:闇→闠(kui5,闤闠市場)
+entry_patch	阿|1|ex|0	h	廢阿桌上去	拂阿桌上去		ocr3b:廢→拂(fud8,丟拂)
+entry_patch	附|0|ex|4	h	費用賑附內	費用帳附內		ocr3b:賑→帳(zhong5,費用帳)
+entry_patch	附鍊|0|sense|0	h	附鍊	附錄		ocr3b:鍊→錄(liug8,附錄)
+entry_patch	陡|0|ex|1	h	十然發病	斗然發病		ocr3b:十→斗(deu3, 斗然=突然)
+entry_patch	陣吟|0|sense|0	h	陣吟	呻吟		ocr3b:陣→呻(shin1, 呻吟)
+entry_patch	陰眼|0|sense|0	h	陰眼	瞎眼		ocr3b:陰→瞎(had7,瞎眼)
+entry_patch	陷|0|ex|1	h	陷肄	陷阱		ocr3b:肄→阱(ziang3,陷阱)
+entry_patch	陷肄|0|sense|0	h	陷肄	陷阱		ocr3b:肄→阱(ziang3,陷阱)
+entry_patch	隔靴抓瘡|0|sense|0	h	隔靴抓瘡	隔靴抓癢		ocr3b:瘡→癢(iong1, 抓癢)
+entry_patch	障|0|litEx|1	h	貧富貴賤皆稱爲木地之保障	貧富貴賤皆稱爲本地之保障		ocr3b:木→本(bun3, 本地)
+entry_patch	障|0|litEx|3	h	有障酒大金餠	有障酒大金瓶		ocr3b:餠→瓶(pin1, 大金瓶)
+entry_patch	隹偶|0|sense|0	h	隹偶	佳偶		ocr3b:隹→佳(ga1，佳偶)
+entry_patch	雁船|0|sense|0	h	雁船	雇船		ocr3b:雁→雇(gu5, 雇船)
+entry_patch	雙竈|0|sense|0	g	grand fourneau qui porte deux	grand fourneau qui porte deux 鍋 vǒc poëles.		dsh:shard_1:L68542
+entry_patch	雜參|0|sense|0	h	雜參	參雜		ocr3b:雜參→參雜(cam1 cab8)
+entry_patch	雞|1|ex|0	g	une	une poule.		dsh:shard_1:L15357
+entry_patch	雞媽生膂|0|sense|0	h	雞媽生膂	雞媽生膥		ocr3b:膂→膥(chun1, 蛋)
+entry_patch	難服人忒|0|sense|0	h	難服人忒	難服人心		ocr3b:忒→心(sum2, 難服人心)
+entry_patch	電霆|0|sense|0	h	電霆	雷霆		ocr3b:電→雷(lui2, 雷霆)
+entry_patch	霆|0|ex|0	h	電霆	雷霆		ocr3b:電→雷(lui2, 雷霆)
+entry_patch	霓拿前來|0|sense|0	h	霓拿前來	凳拿前來		ocr3b:霓→凳(den5, 凳拿前來)
+entry_patch	霧霧散散|0|sense|0	h	霧霧散散	零零散散		ocr3b:霧霧→零零(lang2, 散亂)
+entry_patch	青竹蟶|0|sense|0	h	青竹蟶	青竹怪		ocr3b:蟶→怪(guai3, 雨蛙)
+entry_patch	非|0|ex|5	g	le vrai et le faux (Voir	le vrai et le faux (Voir 是 ché).		dsh:shard_1:L6274
+entry_patch	面色|1|sense|0	g	air du	air du visage, apparence extérieure.		dsh:shard_3:L51448
+entry_patch	鞋桶|0|sense|0	h	鞋桶	靴桶		ocr3b:鞋→靴(hio1, 靴桶)
+entry_patch	韆|0|ex|1	g	(ou dit aussi	(ou dit aussi 打重重 v. 打長長 tà tch'oūng tch'oūng, ou tà tch'ōng tch'ōng), jouer à l'escarpolette, se balancer.		dsh:shard_1:L71654
+entry_patch	頁|0|ex|3	h	煎膚一頁熟一頁生	煎膥一頁熟一頁生		ocr3b:膚→膥(chun1, 煎蛋)
+entry_patch	項好個|0|sense|0	h	項好個	頂好個		ocr3b:項→頂(din3, 頂好)
+entry_patch	順氷|0|sense|0	h	順氷	順水		ocr3b:氷→水(shui5, 順水)
+entry_patch	順首拜|0|sense|0	h	順首拜	頓首拜		ocr3b:順→頓(dun3, 頓首)
+entry_patch	頌|0|ex|1	h	揚頌	頌揚		ocr3b:揚頌→頌揚(音序對調)
+entry_patch	頓|0|ex|0	h	頓骨	枕骨		ocr3b:頓→枕(zhim3, 枕骨)
+entry_patch	頓|0|ex|2	h	物頓	物枕		ocr3b:頓→枕(zhim3, 枕)
+entry_patch	頓|0|ex|3	h	物倒裡頓	物倒裡枕		ocr3b:頓→枕(zhim3, 枕)
+entry_patch	頓|1|ex|4	h	頓闊	頓關		ocr3b:闊→關(guan1, 關倉)
+entry_patch	頓闊|0|sense|0	h	頓闊	頓關		ocr3b:闊→關(guan1, 關倉)
+entry_patch	頓骨|0|sense|0	h	頓骨	枕骨		ocr3b:頓→枕(zhim3, 枕骨)
+entry_patch	頭哪好癢|0|sense|0	g	la tête me	la tête me démange.		dsh:shard_4:L78905
+entry_patch	頭帮荼|0|sense|0	h	頭帮荼	頭帮茶		ocr3b:荼→茶(ca2, 頭幫茶)
+entry_patch	頷|0|ex|1	h	挽下頷	兜下頷		ocr3b:挽→兜(deu1,托下巴)
+entry_patch	顏|0|ex|4	g	homme sans vergogne (plus vulg.	homme sans vergogne (plus vulg. 面皮坋 mién p'i p'oun).		dsh:shard_4:L42514
+entry_patch	顛眞倒|0|sense|0	h	顛眞倒	顛顛倒		ocr3b:眞→顛(dien1, 顛倒)
+entry_patch	顯|0|ex|2	h	愛浸藥水正曉得出來	愛浸藥水正曉得顯出		ocr3b:出來→顯出(hien3 zhud7, 顯影)
+entry_patch	飛子|0|sense|0	g	(pour	(pour 滙 子 fī tzè) billet à ordre.		dsh:shard_1:L6341
+entry_patch	食多少飯|0|sense|0	g	manger un	manger un peu de riz.		dsh:shard_3:L5846
+entry_patch	食晤落頦|0|sense|0	h	食晤落頦	食唔落頦		ocr3b:晤→唔(m1, 食唔落)
+entry_patch	食氷|0|sense|0	h	食氷	食水		ocr3b:氷→水(shui3, 食水)
+entry_patch	食消化|0|sense|0	h	食消化	食唔消		ocr3b:消→唔、化→消(m1 siau1)
+entry_patch	食酒薑|0|sense|0	h	食酒薑	食薑酒		ocr3b:酒薑→薑酒(giong1 ziu3)
+entry_patch	飭|0|ex|2	h	飭飭喝喝	呵呵喝喝		ocr3b:飭→呵(ho1, 呵呵喝喝)
+entry_patch	飭|0|ex|3	h	飭飭响	呵呵响		ocr3b:飭→呵(ho1, 呵呵响)
+entry_patch	飭|0|ex|4	h	飭飭大笑	呵呵大笑		ocr3b:飭→呵(ho1, 呵呵大笑)
+entry_patch	飭|0|ex|5	h	飭聲一下	呵聲一下		ocr3b:飭→呵(ho1, 呵聲一下)
+entry_patch	飭聲一下|0|sense|0	h	飭聲一下	呵聲一下		ocr3b:飭→呵(ho1, 呵聲一下)
+entry_patch	飭飭响|0|sense|0	h	飭飭响	呵呵响		ocr3b:飭→呵(ho1, 呵呵响)
+entry_patch	飭飭喝喝|0|sense|0	h	飭飭喝喝	呵呵喝喝		ocr3b:飭→呵(ho1, 呵呵喝喝)
+entry_patch	飭飭大笑|0|sense|0	h	飭飭大笑	呵呵大笑		ocr3b:飭→呵(ho1, 呵呵大笑)
+entry_patch	飯|0|ex|4	g	cuire le riz (dans le	cuire le riz (dans le 鍋頭 vǒc t'eoû).		dsh:shard_3:L5842
+entry_patch	飯|0|ex|4	h	煤飯	煠飯		ocr3b:煤→煠(sab7, 煠飯)
+entry_patch	飯爱保綿|0|sense|0	h	飯爱保綿	飯爱煲綿		ocr3b:保→煲(bo1, 煲綿煮粥)
+entry_patch	飯瓿|0|sense|0	h	飯瓿	飯甑		ocr3b:瓿→甑(zen5, 飯甑)
+entry_patch	飲|0|ex|3	g	comm	commettre des excès dans le boire et le manger.		dsh:shard_4:L78248
+entry_patch	飲食過度|0|sense|0	g	comm	commettre des excès dans le boire et le manger.		dsh:shard_4:L78248
+entry_patch	餓壤|0|sense|0	h	餓壤	餓壞		ocr3b:壤→壞(fai5, 餓壞)
+entry_patch	餘|0|ex|2	h	有餘乖	有餘剩		ocr3b:乖→剩(shin5, 有餘剩)
+entry_patch	餿|0|ex|0	h	猪油餿丁	猪油餿了		ocr3b:丁→了(liau3,餿了)
+entry_patch	饌|1|ex|1	h	袋饌爆	袋撐爆		ocr3b:饌→撐(cang5, 袋撐爆)
+entry_patch	饒|0|ex|1	h	饒怒	饒恕		ocr3b:怒→恕(shu2, 寬恕)
+entry_patch	饒怒|0|sense|0	h	饒怒	饒恕		ocr3b:怒→恕(shu2, 寬恕)
+entry_patch	首|0|ex|2	h	順首拜	頓首拜		ocr3b:順→頓(dun3, 頓首)
+entry_patch	香櫟|0|sense|0	h	香櫟	香櫞		ocr3b:櫟→櫞(ian2, 香櫞)
+entry_patch	香爪|0|sense|0	h	香爪	香瓜		ocr3b:爪→瓜(gua1, 香瓜)
+entry_patch	香芥蘭菜|0|sense|0	h	香芥蘭菜	番芥蘭菜		ocr3b:香→番(fan1, 番芥蘭菜)
+entry_patch	駁展脚|0|sense|0	h	駁展脚	駁屐脚		ocr3b:展→屐(kiag8, 木屐)
+entry_patch	駓|0|sense|0	g	Cheval jaune et blanc.-	Cheval jaune et blanc.- Marcher vite.		dsh:shard_1:L46158
+entry_patch	駟|1|ex|0	h	駟馬	馹馬		ocr3b:駟→馹(ngid8, 馹馬)
+entry_patch	駟馬|0|sense|0	h	駟馬	馹馬		ocr3b:駟→馹(ngid8, 馹馬)
+entry_patch	騎馬扶棍|0|sense|0	g	s'aider de son	s'aider de son bâton en allant à cheval; excès de précaution.		dsh:shard_1:L49031
+entry_patch	騙|0|litEx|1	h	刑役將十字堅立穩插於地騙去	刑役將十字豎立穩插於地騙去		ocr3b:堅→豎(shu5, 豎立)
+entry_patch	驗|0|ex|2	g	見 | kián niám l'effet a répondu à la prévision ou à la prédiction. (V.	l'effet a répondu à la prévision ou à la prédiction. (V. 應 ýn ).		dsh:shard_1:L42350
+entry_patch	驗明斤両|0|sense|0	h	驗明斤両	驗明斤兩		ocr3b:両→兩(leong1, 斤兩)
+entry_patch	驗設|0|sense|0	h	驗設	驗屍		ocr3b:設→屍(shii1, 驗屍)
+entry_patch	體仁閣|0|sense|0	g	le palais du	le palais du 副宰相 foú tsaì sióng ministre en second.		dsh:shard_4:L22660
+entry_patch	高木展|0|sense|0	h	高木展	高木屐		ocr3b:展→屐(kiag8, 木屐)
+entry_patch	髣|0|litEx|0	h	變化我心髣鬍耶穌聖心之聖	變化我心髣髴耶穌聖心之聖		ocr3b:鬍→髴(fud8, 髣髴)
+entry_patch	髫|0|ex|0	h	髫齒	髫齡		ocr3b:齒→齡(lin2, 髫齡)
+entry_patch	髫齒|0|sense|0	h	髫齒	髫齡		ocr3b:齒→齡(lin2, 髫齡)
+entry_patch	髻|0|ex|4	g	(v.	(v. 留鍋启 lioû vǒc toūc) couper les cheveux ras ou bien raser la tête en laissant une touffe au sommet (enfants.)		dsh:shard_4:L16819
+entry_patch	鬼崇|0|sense|0	h	鬼崇	鬼祟		ocr3b:崇→祟(sui5, 鬼祟)
+entry_patch	魄|0|ex|0	g	les trois principes supérieurs et les sept principes inférieurs de l'âme. (V.	les trois principes supérieurs et les sept principes inférieurs de l'âme. (V. 魂 foûn.)		dsh:shard_2:L44299
+entry_patch	魚卯|0|sense|0	h	魚卯	魚卵		ocr3b:卯→卵(lon3, 魚卵)
+entry_patch	魚子撥卯|0|sense|0	h	魚子撥卯	魚子撥卵		ocr3b:卯→卵(lon3, 魚卵)
+entry_patch	魚膂|0|sense|0	h	魚膂	魚膥		ocr3b:膂→膥(chun1, 魚膥)
+entry_patch	魚苗|0|sense|0	g	(ng (这里原图为“ng”可能存在识别错误，但按要求只处理文本内容) miaô frai de poisson.	frai de poisson.		dsh:shard_1:L39221
+entry_patch	魚苗|0|sense|0	r	ng	ng miaô		dsh:shard_1:L39221
+entry_patch	鯁鯉挖籠|0|sense|0	h	鯁鯉挖籠	鯪鯉挖籠		ocr3b:鯁→鯪(lien2, 鯪鯉)
+entry_patch	鰕哥針|0|sense|0	h	鰕哥針	滑哥針		ocr3b:鰕→滑(vad8，鯰魚)
+entry_patch	鳥娘|0|sense|0	h	鳥娘	舅娘		ocr3b:鳥→舅(kiu1,舅娘)
+entry_patch	鴟鴣罩|0|sense|0	h	鴟鴣罩	鷓鴣罩		ocr3b:鴟→鷓(zha5，鷓鴣)
+entry_patch	鵰|0|ex|0	h	鵰鞍	鵰竇		ocr3b:鞍→竇(deu5,鳥竇)
+entry_patch	鵰鞍|0|sense|0	h	鵰鞍	鵰竇		ocr3b:鞍→竇(deu5,鳥竇)
+entry_patch	鹹|0|ex|5	g	sal	saler, rendre salé, ajouter du sel par dessus.		dsh:shard_4:L10237
+entry_patch	鹹|1|ex|1	h	鹹打打	夾打打		ocr3b:鹹→夾(giab7,味澀)
+entry_patch	鹹|1|ex|2	h	鹹荅荅	夾荅荅		ocr3b:鹹→夾(giab7,味澀)
+entry_patch	鹹打打|0|sense|0	h	鹹打打	夾打打		ocr3b:鹹→夾(giab7,味澀)
+entry_patch	鹹茱形|0|sense|0	h	鹹茱形	鹹菜形		ocr3b:茱→菜(coi5,鹹菜)
+entry_patch	鹹荅荅|0|sense|0	h	鹹荅荅	夾荅荅		ocr3b:鹹→夾(giab7,味澀)
+entry_patch	鹻|0|ex|1	h	青菜煮唔熱有鹻味	青菜煮唔熟有鹻味		ocr3b:熱→熟(shug8,煮唔熟)
+entry_patch	麝|0|ex|3	g	gnìn,tzè you chá	l'enfant est malade pour avoir été infecté avec quelque exhalaison malsaine.		dsh:shard_2:L1876
+entry_patch	麼|1|ex|4	g	R.	avez-vous faim ? R. non.		dsh:shard_1:L39662
+entry_patch	麼甾色|0|sense|0	h	麼甾色	麼面色		ocr3b:甾→面(mien5,面色)
+entry_patch	麼蒔可治|0|sense|0	h	麼蒔可治	麼藥可治		ocr3b:蒔→藥(iog8,藥可治)
+entry_patch	麽脬|0|sense|0	g	pour dire	pour dire 麽爭 mô tsāng il ne s'en faut pas du tout.		dsh:shard_4:L68333
+entry_patch	麽菉帮飯|0|sense|0	h	麽菉帮飯	麽菜帮飯		ocr3b:菉→菜(coi5,菜帮飯)
+entry_patch	黃蜂鼓|0|sense|0	h	黃蜂鼓	黃蜂竇		ocr3b:鼓→竇(deu5,蜂竇)
+entry_patch	黑|0|ex|5	g	le noir ou le blanc, le fau	le noir ou le blanc, le faux et le vrai, ce qui est mal et ce qui est bien; synonyme de 是 非 ché fī.		dsh:shard_1:L11331
+entry_patch	黑十|0|sense|0	h	黑十	黑土		ocr3b:十→土(tu3,黑土鴉片)
+entry_patch	黑硯|0|sense|0	h	黑硯	墨硯		ocr3b:黑→墨(med8,墨硯)
+entry_patch	點|0|ex|1	h	點點了行	點點仔行		ocr3b:了→仔(zii3,點點仔行)
+entry_patch	點點了行|0|sense|0	h	點點了行	點點仔行		ocr3b:了→仔(zii3,點點仔行)
+entry_patch	鼻|0|ex|2	h	鼻寵	鼻窿		ocr3b:寵→窿(lung2, 鼻窿)
+entry_patch	鼻寵|0|sense|0	h	鼻寵	鼻窿		ocr3b:寵→窿(lung2, 鼻窿)
+entry_patch	齋茱|0|sense|0	h	齋茱	齋菜		ocr3b:茱→菜(coi1, 齋菜)
+entry_patch	齒牙|0|sense|0	h	齒牙	齧牙		ocr3b:齒→齧(ngad8, 齧牙)
+entry_patch	𥏘|0|ex|4	h	𥏘手痳瘋	𥏘手痲瘋		ocr3b:痳→痲(ma2, 痲瘋)
+entry_patch	𥏘手痳瘋|0|sense|0	h	𥏘手痳瘋	𥏘手痲瘋		ocr3b:痳→痲(ma2, 痲瘋)

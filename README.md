@@ -11,7 +11,7 @@ examples, and proofreading indices — built for seamless integration with
 
 | 代碼 | 書目 | 年代 | 方言 | 條目數 | 檔案 | 狀態 |
 |---|---|---:|---|---:|---|---|
-| `rey1926` | 雷卻利（Ch. Rey）《客法大辭典》(*Dictionnaire Chinois-Français dialecte Hac-ka*) | 1926 | 嘉應州 | 33,342 | [`data/rey1926/rey1926.json.gz`](data/rey1926/rey1926.json.gz) | 已收錄 |
+| `rey1926` | 雷卻利（Ch. Rey）《客法大辭典》(*Dictionnaire Chinois-Français dialecte Hac-ka*) | 1926 | 嘉應州 | 33,328 | [`data/rey1926/rey1926.json.gz`](data/rey1926/rey1926.json.gz) | 已收錄（v0.3.0） |
 | `maciver1926` | 紀多納（D. MacIver）《客英大詞典》(*A Chinese-English Dictionary: Hakka-Dialect*) | 1926 | 嘉應州 | — | — | 規劃中 |
 | `schaank1897` | S. H. Schaank《陸豐方言》(*Het Loeh-Foeng-Dialect*) | 1897 | 陸豐 | — | — | 規劃中 |
 
@@ -20,25 +20,34 @@ examples, and proofreading indices — built for seamless integration with
 ```text
 data/
   rey1926/
-    rey1926.json.gz      # 結構化詞條（33,342 詞頭：單字 6,111 + 多字口語複詞 27,231）
+    rey1926.json.gz      # 結構化詞條（33,328 詞頭：單字 6,111 + 多字口語複詞 27,217，含 gZh 參考中譯）
+    corrections.tsv      # 經程式化核驗的三層校勘補丁表（高頻字音 OCR 規則 + 跨行搶救／低頻錯字修復）
     ocr_issues.jsonl.gz  # Unihan 康熙部首/筆畫自動檢出的待校勘字頭與候選正字
     stats.json           # 數量、校驗與轉換準確率統計
 docs/
   schema.md              # 數據格式規範與雷氏注音 → H++ 轉換規則
 scripts/
-  parse_rey1926.py       # 確定性解析與 H++ 轉換腳本
-  translate_rey1926.py   # 非同步批次法→繁中參考譯文生成、質檢與合併腳本
+  parse_rey1926.py             # 確定性解析 v4、H++ 轉換與校勘補丁套用腳本
+  translate_rey1926.py         # 非同步批次／增量法→繁中參考譯文生成、質檢與合併腳本
+  audit_rey1926_ocr.py         # 第二層：音字互證 OCR 錯字聚類與疑難隊列匯出
+  proofread_rey1926_ocr.py     # 第三層：低頻字音疑點保守審校腳本
+  rescue_rey1926_context.py    # 第三層：跨行／斷詞原始 Markdown 上下文搶救腳本
+  consolidate_rey1926_patches.py # 防幻覺程式化驗證與 corrections.tsv 彙總腳本
 ```
 
 ## `rey1926` 概要
 
-- **字頭與子條目**：自正文 1,417 頁解析 `8,987` 條字頭、`50,440` 條子條目（口語 `46,642` / 文言 `3,798`）；經 Unihan `kRSUnicode` 驗證後匯出信任字頭 `7,072` 條（含 `ok` 6,412、`stroke±1` 466、唯一聲韻部首復原 `recovered_unique` 276）。
+- **字頭與子條目**：自正文 1,417 頁解析 `8,987` 條字頭、`50,916` 條子條目（口語 `47,071` / 文言 `3,845`）；經 Unihan `kRSUnicode` 驗證後匯出信任字頭 `7,072` 條（含 `ok` 6,412、`stroke±1` 466、唯一聲韻部首復原 `recovered_unique` 276）。
 - **雷氏注音 → 擴展客拼（H++）雙層轉換**：
   1. **規則層**：聲母、韻母、入聲韻尾與六調變音符號確定性轉換，保留嘉應州 `zh/ch/sh` 與 `z/c/s` 對立。
   2. **詞典校準層**：以 `1926綜合.tsv` 與梅縣音表進行單字級校驗與聲調對齊（不翻轉字頭送氣）。
-  - 單讀音 `ok` 字頭校驗（`n=4,377`）：純規則聲韻準確率 **94.2%**、純規則含調 **79.1%**、雙層校準含調 **94.3%**。
-  - 全庫 `161,827 / 161,827`（**100.00%**）音節通過 `@hakkacl/hakka`（`meixian`）解析。
-- **原書忠實保留與參考中譯**：每條詞義與例句均同時保存 `hpp`（擴展客拼）與 `r`（原書拼寫，如 `fag7` / `Fâc`、`bod7 mung5` / `pōt moúng`），釋義完整保留 1926 年法語原文 `g`（零改動），並自 `v0.2.0` 起另附全量繁體中文參考譯文 `gZh`（`33,342` 詞頭、`37,259` 義項、`17,223` 口語例句、`3,276` 文言書證全覆蓋；嚴重 OCR 殘缺處標記 `dmg: true`）。
+  - 單讀音 `ok` 字頭校驗（`n=4,414`）：純規則聲韻準確率 **94.1%**、純規則含調 **79.1%**、雙層校準含調 **94.2%**。
+  - 全庫 `166,412 / 166,412`（**100.00%**）音節通過 `@hakkacl/hakka`（`meixian`）解析。
+- **三層校勘（`v0.3.0`）**：
+  - 第 1 層解析器 v4：修復 `mฤ/Ṣt/guîn/ke͘ 5` 等 OCR 異體符號與停用詞截斷，音節錯配由 `2,408` 降至 `1,187`（**-50.7%**）。
+  - 第 2 層音字互證：寫入 `23` 條高頻鐵證規則（如 `噌/voi→噲`、`扐/ng→魚`、`皿/hied→血`、`田/mang→吂`）。
+  - 第 3 層上下文搶救＋低頻審校：經程式化防幻覺核驗後寫入 `1,787` 條 `entry_patch`（`corrections.tsv`），殘缺標記 `dmg` 由 `337` 降至 **`152`**（**-54.9%**；義項 `109`、口語例句 `42`、文言書證 `1`）。
+- **原書忠實保留與參考中譯**：每條詞義與例句均同時保存 `hpp`（擴展客拼）與 `r`（原書拼寫，如 `fag7` / `Fâc`、`bod7 mung5` / `pōt moúng`），釋義保留 1926 年法語原文 `g`，並另附全量繁體中文參考譯文 `gZh`（`33,328` 詞頭、`37,482` 義項、`17,279` 口語例句、`3,318` 文言書證全覆蓋，簡體殘留 `0`、法語殘留 `0`、書目標籤洩漏 `0`）。
 
 ## 數據格式與轉換規範
 

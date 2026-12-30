@@ -1067,6 +1067,7 @@ async def async_main() -> None:
     ap.add_argument("--full", action="store_true", help="Translate all entries in input bundle (resumable)")
     ap.add_argument("--qa-only", action="store_true", help="Skip API calls; run QA on existing --out-jsonl")
     ap.add_argument("--retranslate-ids", default="", help="Comma-separated headwords to force re-translation and deduplicate")
+    ap.add_argument("--retranslate-file", type=Path, default=None, help="Newline-delimited file of headwords to force re-translation and deduplicate")
     ap.add_argument("--merge-bundle", type=Path, default=None, help="Write merged bundle (with gZh/dmg) to this path")
     ap.add_argument("--merge-only", action="store_true", help="Only run merge step without API calls")
     ap.add_argument("--version-bump", default="0.2.0", help="Bundle version written during merge")
@@ -1105,6 +1106,10 @@ async def async_main() -> None:
     print(f"Selected {len(selected):,} entries: {dict(Counter(s for _, s in selected))}", flush=True)
 
     retranslate_set = {x.strip() for x in args.retranslate_ids.split(",") if x.strip()}
+    if args.retranslate_file and args.retranslate_file.exists():
+        for ln in args.retranslate_file.read_text(encoding="utf-8").splitlines():
+            if ln.strip():
+                retranslate_set.add(ln.strip())
     args.out_jsonl.parent.mkdir(parents=True, exist_ok=True)
     results = load_jsonl_results(args.out_jsonl)
     todo = [(t, s) for t, s in selected if (t not in results or t in retranslate_set)]
