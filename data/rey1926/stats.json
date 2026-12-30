@@ -1,0 +1,32 @@
+{
+  "source": "rey1926",
+  "version": "0.1.0",
+  "headwordsTotal": 8987,
+  "headwordsTrusted": 7072,
+  "subentriesTotal": 50440,
+  "subentriesColloquial": 46642,
+  "subentriesLiterary": 3798,
+  "unihanValidation": {
+    "ok": 6412,
+    "strokeOffBy1": 466,
+    "recoveredUnique": 276,
+    "radicalMismatch": 1447,
+    "missingChar": 386
+  },
+  "reyToHppValidation": {
+    "evalSample": 4377,
+    "ruleSegmentalAccuracy": 0.942,
+    "ruleFullToneAccuracy": 0.791,
+    "hybridFullToneAccuracy": 0.943,
+    "hakkaLibValidSyllables": 161827,
+    "hakkaLibTotalSyllables": 161827
+  },
+  "exported": {
+    "titlesTotal": 33342,
+    "singleChars": 6111,
+    "compounds": 27231,
+    "rawBytes": 6781648,
+    "gzip9Bytes": 2174176,
+    "ocrIssuesGzip9Bytes": 183679
+  }
+}
