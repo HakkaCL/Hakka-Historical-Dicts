@@ -58,7 +58,7 @@ python3 scripts/parse_rey1926.py \
 ## 授權
 
 - **程式碼與解析腳本（`scripts/`）**：[MIT License](LICENSE)。
-- **數據集（`data/`）**：原書文本已屬公有領域；本庫之數位化、結構化切分、Unihan 校勘與 Hakka Pinyin Plus (H++) 轉換整理成果以 [CC BY 4.0](LICENSE-DATA) 釋出，使用時請標示本庫名稱及原書出處。
+- **數據集（`data/`）**：原書文本已屬公有領域；本庫之數位化、結構化切分、Unihan 校勘、Hakka Pinyin Plus (H++) 轉換與繁體中文參考譯文（`gZh`）整理成果以 [CC BY 4.0](LICENSE-DATA) 釋出，使用時請標示本庫名稱及原書出處。
 - **HakkaCL 姊妹專案**：[`OpenHakka-web`](https://github.com/HakkaCL/OpenHakka-web)（客家話開放詞典）、[`HakkaAtlas`](https://github.com/HakkaCL/HakkaAtlas)（客家方言數字地圖集）、[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)（客家話字音表）、[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables)（客家話詞音表）、[`Hakka-CLDF`](https://github.com/HakkaCL/Hakka-CLDF)（229 點方言比較數據集）、[`hakka`](https://github.com/HakkaCL/hakka)（多語言計算語言學庫）。
 
 ## 參考文獻
