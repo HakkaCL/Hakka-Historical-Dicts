@@ -1,6 +1,11 @@
-# 客家話歷史辭書資料集（Hakka Historical Dictionaries）
+# 客家話歷史辭書數據集｜Hakka-Historical-Dicts
 
-公有領域客家歷史辭書的結構化資料集，收錄原書讀音、擴展客拼（H++）轉換、原書釋義與例句，以及待校勘索引。資料採統一 JSON 結構，便於與 [OpenHakka](https://openhakka.com) 及各類客家語言學研究工具整合，並支援多部歷史辭書並行匯流。
+Structured public-domain Hakka historical dictionaries with original book
+romanizations, **Hakka Pinyin Plus (H++)** conversions, verbatim glosses and
+examples, and proofreading indices — built for seamless integration with
+[`OpenHakka`](https://openhakka.com) and comparative Hakka linguistics.
+
+公有領域客家歷史辭書的結構化數據集，收錄原書讀音、**擴展客拼（H++）**轉換、原書釋義與例句，以及待校勘索引，作為 [`OpenHakka-web`](https://github.com/HakkaCL/OpenHakka-web) 歷史辭書分片與跨時期客家方言研究的統一數據源，並與 [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)、[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables)、[`Hakka-CLDF`](https://github.com/HakkaCL/Hakka-CLDF) 及 [`hakka`](https://github.com/HakkaCL/hakka) 採同一套 H++ 體例與分倉架構。
 
 ## 收錄清單
 
@@ -19,7 +24,7 @@ data/
     ocr_issues.jsonl.gz  # Unihan 康熙部首/筆畫自動檢出的待校勘字頭與候選正字
     stats.json           # 數量、校驗與轉換準確率統計
 docs/
-  schema.md              # 資料格式規範與雷氏注音 → H++ 轉換規則
+  schema.md              # 數據格式規範與雷氏注音 → H++ 轉換規則
 scripts/
   parse_rey1926.py       # 確定性解析與 H++ 轉換腳本
 ```
@@ -27,14 +32,14 @@ scripts/
 ## `rey1926` 概要
 
 - **字頭與子條目**：自正文 1,417 頁解析 `8,987` 條字頭、`50,440` 條子條目（口語 `46,642` / 文言 `3,798`）；經 Unihan `kRSUnicode` 驗證後匯出信任字頭 `7,072` 條（含 `ok` 6,412、`stroke±1` 466、唯一聲韻部首復原 `recovered_unique` 276）。
-- **雷氏注音 → H++ 雙層轉換**：
+- **雷氏注音 → 擴展客拼（H++）雙層轉換**：
   1. **規則層**：聲母、韻母、入聲韻尾與六調變音符號確定性轉換，保留嘉應州 `zh/ch/sh` 與 `z/c/s` 對立。
   2. **詞典校準層**：以 `1926綜合.tsv` 與梅縣音表進行單字級校驗與聲調對齊（不翻轉字頭送氣）。
   - 單讀音 `ok` 字頭校驗（`n=4,377`）：純規則聲韻準確率 **94.2%**、純規則含調 **79.1%**、雙層校準含調 **94.3%**。
   - 全庫 `161,827 / 161,827`（**100.00%**）音節通過 `@hakkacl/hakka`（`meixian`）解析。
 - **原書忠實保留**：每條詞義與例句均同時保存 `hpp`（擴展客拼）與 `r`（原書拼寫，如 `fag7` / `Fâc`、`bod7 mung5` / `pōt moúng`），釋義保留法語原文。
 
-## 資料格式與轉換規範
+## 數據格式與轉換規範
 
 欄位定義、文言出處標記、異讀格式與雷氏拼寫對應表見 [`docs/schema.md`](docs/schema.md)。
 
@@ -51,8 +56,9 @@ python3 scripts/parse_rey1926.py \
 
 ## 授權
 
-- **原書與結構化資料（`data/`）**：原書已屬公有領域；本庫所做之數位化、結構化與音標對位貢獻以 [CC0 1.0](LICENSE) 釋出。
 - **程式碼與解析腳本（`scripts/`）**：[MIT License](LICENSE)。
+- **數據集（`data/`）**：原書文本已屬公有領域；本庫之數位化、結構化切分、Unihan 校勘與 Hakka Pinyin Plus (H++) 轉換整理成果以 [CC BY 4.0](LICENSE-DATA) 釋出，使用時請標示本庫名稱及原書出處。
+- **HakkaCL 姊妹專案**：[`OpenHakka-web`](https://github.com/HakkaCL/OpenHakka-web)（客家話開放詞典）、[`HakkaAtlas`](https://github.com/HakkaCL/HakkaAtlas)（客家方言數字地圖集）、[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)（客家話字音表）、[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables)（客家話詞音表）、[`Hakka-CLDF`](https://github.com/HakkaCL/Hakka-CLDF)（229 點方言比較數據集）、[`hakka`](https://github.com/HakkaCL/hakka)（多語言計算語言學庫）。
 
 ## 參考文獻
 
