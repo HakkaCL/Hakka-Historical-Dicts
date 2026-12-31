@@ -12,7 +12,7 @@ examples, and proofreading indices — built for seamless integration with
 | 代碼 | 書目 | 年代 | 方言 | 條目數 | 檔案 | 狀態 |
 |---|---|---:|---|---:|---|---|
 | `rey1926` | 雷卻利（Ch. Rey）《客法大辭典》(*Dictionnaire Chinois-Français dialecte Hac-ka*) | 1926 | 嘉應州 | 33,328 | [`data/rey1926/rey1926.json.gz`](data/rey1926/rey1926.json.gz) | 已收錄（v0.3.0） |
-| `maciver1926` | 紀多納（D. MacIver）《客英大詞典》(*A Chinese-English Dictionary: Hakka-Dialect*) | 1926 | 嘉應州 | — | — | 規劃中 |
+| `maciver1926` | 紀多納（D. MacIver）《客英大詞典》(*A Chinese-English Dictionary: Hakka-Dialect*, rev. M. C. MacKenzie) | 1926 | 嘉應州 | 32,836 | [`data/maciver1926/maciver1926.json.gz`](data/maciver1926/maciver1926.json.gz) | 已收錄（v0.1.0） |
 | `schaank1897` | S. H. Schaank《陸豐方言》(*Het Loeh-Foeng-Dialect*) | 1897 | 陸豐 | — | — | 規劃中 |
 
 ## 目錄結構
@@ -24,8 +24,13 @@ data/
     corrections.tsv      # 經程式化核驗的三層校勘補丁表（高頻字音 OCR 規則 + 跨行搶救／低頻錯字修復）
     ocr_issues.jsonl.gz  # Unihan 康熙部首/筆畫自動檢出的待校勘字頭與候選正字
     stats.json           # 數量、校驗與轉換準確率統計
+  maciver1926/
+    maciver1926.json.gz  # 結構化詞條（32,836 詞頭：單字 9,676 + 多字詞 23,160，含 gZh 參考中譯）
+    corrections.tsv      # 三層校勘補丁表（char_syl_ocr + hw_char_patch + entry_patch，共 972 條）
+    ocr_issues.jsonl.gz  # 缺字／IDS 待校勘字頭索引
+    stats.json           # 數量、校驗與轉換準確率統計
 docs/
-  schema.md              # 數據格式規範與雷氏注音 → H++ 轉換規則
+  schema.md              # 數據格式規範與雷氏／紀氏注音 → H++ 轉換規則
 scripts/
   parse_rey1926.py             # 確定性解析 v4、H++ 轉換與校勘補丁套用腳本
   translate_rey1926.py         # 非同步批次／增量法→繁中參考譯文生成、質檢與合併腳本
@@ -33,6 +38,11 @@ scripts/
   proofread_rey1926_ocr.py     # 第三層：低頻字音疑點保守審校腳本
   rescue_rey1926_context.py    # 第三層：跨行／斷詞原始 Markdown 上下文搶救腳本
   consolidate_rey1926_patches.py # 防幻覺程式化驗證與 corrections.tsv 彙總腳本
+  parse_maciver1926.py         # MacIver (1926) 確定性解析、三層 H++ 校準與補丁套用腳本
+  audit_maciver1926_ocr.py     # MacIver 第二層：音字互證與字頭疑點匯出
+  proofread_maciver1926_ocr.py # MacIver 第三層：低頻詞條與單字字頭保守審校腳本
+  consolidate_maciver1926_patches.py # MacIver 兩階段防幻覺驗證與 corrections.tsv 彙總腳本
+  translate_maciver1926.py     # MacIver 非同步英→繁中參考譯文生成、質檢與合併腳本
 ```
 
 ## `rey1926` 概要
@@ -48,6 +58,13 @@ scripts/
   - 第 2 層音字互證：寫入 `23` 條高頻鐵證規則（如 `噌/voi→噲`、`扐/ng→魚`、`皿/hied→血`、`田/mang→吂`）。
   - 第 3 層上下文搶救＋低頻審校：經程式化防幻覺核驗後寫入 `1,787` 條 `entry_patch`（`corrections.tsv`），殘缺標記 `dmg` 由 `337` 降至 **`152`**（**-54.9%**；義項 `109`、口語例句 `42`、文言書證 `1`）。
 - **原書忠實保留與參考中譯**：每條詞義與例句均同時保存 `hpp`（擴展客拼）與 `r`（原書拼寫，如 `fag7` / `Fâc`、`bod7 mung5` / `pōt moúng`），釋義保留 1926 年法語原文 `g`，並另附全量繁體中文參考譯文 `gZh`（`33,328` 詞頭、`37,482` 義項、`17,279` 口語例句、`3,318` 文言書證全覆蓋，簡體殘留 `0`、法語殘留 `0`、書目標籤洩漏 `0`）。
+
+## `maciver1926` 概要
+
+- **字頭與子條目**：自正文 1,216 頁解析 `13,162` 條字頭（有效漢字 `11,903`）、`34,369` 條子條目（漢字口語 `28,747`、純拼音口語 `5,185`、雙拼拆條 `624`、折行拼接 `1,830`）；`do.` 還原 `1,763` 條。匯出 `32,836` 詞頭（單字 `9,676` + 多字詞 `23,160`）、`38,372` 義項、`15,963` 例詞／例句。
+- **紀氏注音 → 擴展客拼（H++）三層轉換**：依原書 p. viii 調類規則（陰平無號 `1`、陽平 `^` `2`、上聲 `´` `3`、去聲 `` ` `` `5`、陰入無號 `7`、陽入 `´` `8`）及 `1926綜合.tsv` → `core_chars` 梅縣 → MacIver 本書帶調單讀字頭三層校準，保留 `ny-→ngi-` 與 `zh/ch/sh` 對立。全庫 `114,215 / 114,215`（**100.00%**）音節通過 `@hakkacl/hakka` 解析。
+- **三層校勘（`v0.1.0`）**：共寫入 `972` 條經程式化核驗的補丁（`char_syl_ocr` `35`、`hw_char_patch` `235` 含官方勘誤 `7` 條如 `鴨↔狎`／`御·啣→銜`／`禊→褉`／`崔→雀`、`entry_patch` `702` 含 `dsh` 上下文搶救 `209/209` 與低頻審校 `290`），`badSenseH=0`、`pipe_senses=0`、`pipe_ex=0`，與 OpenHakka 105k 詞表重合升至 `8,704`。
+- **原書忠實保留與參考中譯**：保留 1926 年英文原文 `g` 逐位元組不變，並另附全量繁體中文參考譯文 `gZh`（`32,836` 詞頭、`38,372` 義項、`15,963` 例詞全覆蓋；`dmg` 義項 `17`、例詞 `4`；OpenCC 復核無簡體殘留、英文殘留 `0`、豎線殘留 `0`）。
 
 ## 數據格式與轉換規範
 
@@ -73,3 +90,4 @@ python3 scripts/parse_rey1926.py \
 ## 參考文獻
 
 - Rey, Charles. *Dictionnaire Chinois-Français dialecte Hac-ka, précédé de quelques notions et exercices sur les tons*. Hong Kong: Imprimerie de la Société des Missions-Étrangères, 1926.
+- MacIver, D. *A Chinese-English Dictionary: Hakka-Dialect as Spoken in Kwang-Tung Province*, revised and rearranged by M. C. MacKenzie. Shanghai: Presbyterian Mission Press, 1926.

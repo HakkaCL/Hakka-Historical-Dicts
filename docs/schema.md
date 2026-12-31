@@ -101,9 +101,25 @@
 - **舒聲**：長音符 `ā` / 波浪符 `ã` / 無標記 → `1`（陰平）；揚抑符 `â` → `2`（陽平）；抑音符 `à` → `3`（上聲）；銳音符 `á` → `5`（去聲）。
 - **入聲（`-b/-d/-g`）**：揚抑符 `â` / 反短音符 `ȃ` / 長音符 `ā` / 無標記 → `7`（陰入）；抑揚符 `ǎ` / 短音符 `ă` / 銳音符 `á` / 分音符 `ä` / 抑音符 `à` → `8`（陽入）。
 
-## 3. 校勘補丁與待校勘清單（`corrections.tsv` / `ocr_issues.jsonl.gz`）
+## 3. 紀氏注音（MacIver 1926）→ 擴展客拼（H++）轉換規則
+
+### 聲母與韻尾
+
+- 送氣區分：`ph/p → p/b`、`th/t → t/d`、`kh/k → k/g`、`chh/ch → ch/zh`、`tsh·ths/ts → c/z`、`sh → sh`、`s → s`。
+- 鼻音與半元音：`ny → ngi`（後接 `i` 不重複，如 `nyák → ngiag8`）、`ngw/kw/khw → ngu/gu/ku`、`y → 零聲母 + i`。
+- 舌尖元音：`tsṳ/tsz → zii`、`tshṳ/tshz → cii`、`sṳ/sz → sii`、`chṳ/chz → zhii`、`chhṳ/chhz → chii`、`shṳ/shz → shii`。
+- 塞音韻尾：`-p → -b`、`-t → -d`、`-k → -g`。
+
+### 六調變音符（原書 p. viii：`Fu, Fû, Fá, Fù, Fúk, Fuk`）
+
+- **舒聲**：無標記 → `1`（陰平）；揚抑符 `^` → `2`（陽平）；銳音符 `´` → `3`（上聲）；抑音符 `` ` `` → `5`（去聲）。（與雷氏上／去調符號相反。）
+- **入聲（`-b/-d/-g`）**：無標記 → `7`（陰入）；銳音符 `´`／垂線／抑音符／揚抑符 → `8`（陽入）。
+- **方言區域縮寫（原書 p. vii）**：`K.` = Ka-yin-chu（嘉應州）、`F.` = Fui-chu-fu（惠州府）、`C.` = Ch'au-chu-fu（潮州府）。
+
+## 4. 校勘補丁與待校勘清單（`corrections.tsv` / `ocr_issues.jsonl.gz`）
 
 - **`corrections.tsv`**：以確定性規則與三層審校驗證後產出的可追溯校勘表（UTF-8 TSV，欄位：`kind\tkey\tfield\tfrom_val\tto_val\tpattern\tnote`）：
-  - `char_syl_ocr`：僅在漢字數與音節數精確對齊且該音節符合 `pattern` 正則時替換高頻 OCR 錯字（如 `噌/voi→噲`、`扐/ng→魚`、`皿/hied→血`、`田/mang→吂`）。
+  - `char_syl_ocr`：僅在漢字數與音節數精確對齊且該音節符合 `pattern` 正則時替換高頻 OCR 錯字（如 `噌/voi→噲`、`扐/ng→魚`、`皿/hied→血`、`田/mang→吂`、`傅/chon→傳`、`品/hi→器`）。
+  - `hw_char_patch`：依原始 Markdown 行號（如 `L396`）在解析期替換單字字頭 OCR 誤字或官方勘誤（如 `鴨↔狎`、`御/啣→銜`），並連動修正該字頭下所有 `|` / `丨` 展開。
   - `entry_patch`：依 `title|sense_idx|sub_kind|sub_idx` 鍵位套用經原始 OCR Markdown 或字音表程式化核驗之 `h`/`r`/`g` 修復（複詞 `sense.h` 變更時安全重鍵移動並重算 `hpp`）。
 - **`ocr_issues.jsonl.gz`**：保留所有未通過 Unihan `kRSUnicode` 精確核對的字頭（`missing_char`、`radical_mismatch`、`stroke_off_by_1`），每行附原頁碼、部首筆畫與按聲母／韻尾／元音／`1926綜合.tsv` 收錄度排序的前 5 個候選正字，供後續人工覆核。

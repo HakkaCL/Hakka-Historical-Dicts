@@ -1,0 +1,43 @@
+{
+  "source": "maciver1926",
+  "version": "0.1.0",
+  "headwordsTotal": 13162,
+  "headwordsValidHanzi": 11903,
+  "subentriesTotal": 34369,
+  "subentriesColloquial": 28747,
+  "subentriesColloquialRom": 5185,
+  "maciverToHppValidation": {
+    "evalSample": 7669,
+    "ruleSegmentalAccuracy": 0.741,
+    "ruleFullToneAccuracy": 0.616,
+    "hybridFullToneAccuracy": 0.78,
+    "hakkaLibValidSyllables": 114215,
+    "hakkaLibTotalSyllables": 114215
+  },
+  "exported": {
+    "titlesTotal": 32836,
+    "singleChars": 9676,
+    "compounds": 23160,
+    "rawBytes": 6777478,
+    "gzip9Bytes": 2118115,
+    "ocrIssuesGzip9Bytes": 34133
+  },
+  "proofreading": {
+    "correctionsFile": "data/maciver1926/corrections.tsv",
+    "charSylOcrRules": 35,
+    "hwCharPatchRows": 235,
+    "entryPatchRows": 702,
+    "layer3aContextRescueAccepted": 209,
+    "layer3bLowFreqOcrAccepted": 290,
+    "layer3bHeadwordAccepted": 228,
+    "officialErrataHeadwords": 7
+  },
+  "zhTranslation": {
+    "entriesTranslated": 32836,
+    "sensesTranslated": 38372,
+    "exTranslated": 15963,
+    "damagedSenses": 17,
+    "damagedExamples": 4,
+    "model": "deepseek-v4.1-flash"
+  }
+}

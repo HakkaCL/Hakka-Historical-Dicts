@@ -1,0 +1,973 @@
+kind	key	field	from_val	to_val	pattern	note
+char_syl_ocr	傅	h	傅	傳	^chon[0-9]$	OCR 傅→傳 (傳敎/傳道理)
+char_syl_ocr	菽	h	菽	荳	^teu[0-9]$	OCR 菽→荳 (刀板荳/吊荳)
+char_syl_ocr	最	h	最	正	^zhin[0-9]$	OCR 最→正 (公正/改正)
+char_syl_ocr	談	h	談	該	^goi[0-9]$	OCR 談→該 (唔該/堪該)
+char_syl_ocr	客	h	客	窰	^iau[0-9]$	OCR 客→窰 (出窰/瓦窰)
+char_syl_ocr	僉	h	僉	兼	^giam[0-9]$	OCR 僉→兼 (相兼/兼且)
+char_syl_ocr	訣	h	訣	設	^shed[0-9]$	OCR 訣→設 (設立/設局)
+char_syl_ocr	煽	h	煽	翕	^hib[0-9]$	OCR 煽→翕 (分被翕緊/欺翕)
+char_syl_ocr	蠍	h	蠍	結	^ged[0-9]$	OCR 蠍→結 (唔敢結/完結)
+char_syl_ocr	菅	h	菅	夠	^geu[0-9]$	OCR 菅→夠 (唔夠本/夠足)
+char_syl_ocr	感	h	感	惑	^fed[0-9]$	OCR 感→惑 (誘惑/迷惑)
+char_syl_ocr	率	h	率	牽	^ken[0-9]$	OCR 率→牽 (牽牛/牽手)
+char_syl_ocr	誠	h	誠	誡	^gai[0-9]$	OCR 誠→誡 (上五誡/下五誡)
+char_syl_ocr	品	h	品	器	^hi[0-9]$	OCR 品→器 (兵器/利器)
+char_syl_ocr	憫	h	憫	悶	^mun[0-9]$	OCR 憫→悶 (作悶/愁悶)
+char_syl_ocr	櫃	h	櫃	籠	^lung[0-9]$	OCR 櫃→籠 (一隻籠/椶籠)
+char_syl_ocr	也	h	也	乜	^mag[0-9]$	OCR 也→乜 (乜個時途/乜個東西)
+char_syl_ocr	佢	h	佢	誰	^shu[0-9]$	OCR 佢→誰 (誰人/是誰)
+char_syl_ocr	停	h	停	彈	^tan[0-9]$	OCR 停→彈 (彈彈跳跳)
+char_syl_ocr	弧	h	弧	瓠	^pu[0-9]$	OCR 弧→瓠 (冬瓠/瓠瓜)
+char_syl_ocr	瓴	h	瓴	涵	^ham[0-9]$	OCR 瓴→涵 (塘涵/暗涵)
+char_syl_ocr	鵓	h	鵓	鷓	^zha[0-9]$	OCR 鵓→鷓 (打鷓鴣/莊鷓鴣)
+char_syl_ocr	敘	h	敘	繳	^giau[0-9]$	OCR 敘→繳 (繳案/繳存)
+char_syl_ocr	絖	h	絖	坊	^fong[0-9]$	OCR 絖→坊 (書坊/染坊)
+char_syl_ocr	睘	h	睘	癬	^sien[0-9]$	OCR 睘→癬 (濕癬/牛皮癬)
+char_syl_ocr	過	h	過	遏	^od[0-9]$	OCR 過→遏 (禾遏/遏慾)
+char_syl_ocr	嗔	h	嗔	咁	^gan[0-9]$	OCR 嗔→咁 (係咁恭敬/唔愛咁迫)
+char_syl_ocr	陳	h	陳	咁	^gan[0-9]$	OCR 陳→咁 (也無咁定)
+char_syl_ocr	冰	h	冰	水	^shui[0-9]$	OCR 冰→水 (水井)
+char_syl_ocr	屠	h	屠	遲	^chi[0-9]$	OCR 屠→遲 (凌遲)
+char_syl_ocr	成	h	成	臣	^chin[0-9]$	OCR 成→臣 (君臣/君敬臣忠)
+char_syl_ocr	跋	h	跋	跛	^bai[0-9]$	OCR 跋→跛 (手瘸腳跛/打跛)
+char_syl_ocr	豆	h	豆	豉	^shi[0-9]$	OCR 豆→豉 (欖豉/豉油)
+char_syl_ocr	后	h	后	篤	^dug[0-9]$	OCR 后→篤 (到篤/尾篤)
+char_syl_ocr	懼	h	懼	嗇	^seb[0-9]$	OCR 懼→嗇 (儉嗇)
+hw_char_patch	L232	h	毒	毐		hw3b:「毒」與「毐」形近；毐讀 Ai，正有荒淫義，與英文釋義完全吻合。
+hw_char_patch	L290	h	𩚚	𩛟		errata:4a
+hw_char_patch	L318	h	鶴	鵪		hw3b:Am/Em 與「鵪」合，且釋義明言 quail。
+hw_char_patch	L319	h	盒	盦		hw3b:Am「盤蓋」正合盦之訓，盦從皿音奄；盒從合，音義不合。
+hw_char_patch	L365	h	黔	黭		hw3b:Àm 及「變黑；忽然」義與「黭」合，亦可有 Yám 讀。
+hw_char_patch	L396	h	鴨	狎		errata:6a
+hw_char_patch	L402	h	狎	鴨		errata:6a
+hw_char_patch	L742	h	詰	詀		hw3b:「詰」與「詀」形近；Cham 音及 joke/chaff 義正合「詀」。
+hw_char_patch	L1111	h	旂	旃		hw3b:「曲柄旗」正是旃的定義；旃、旂同㫃旁形近，音 Chen（陰平）亦合。
+hw_char_patch	L1723	h	輕	輊		hw3b:Chì 讀音及「前低之戰車」正是「輊」義，且形近。
+hw_char_patch	L1853	h	同	呞		hw3b:讀 Chhi 且義為反芻咀嚼，正字作「呞」；「同」為形近 OCR 誤認。
+hw_char_patch	L2309	h	霪	霃		hw3b:Chhîm/chim2 音合「霃」，義為久雨久陰，與 Long continue
+hw_char_patch	L2311	h	魷	魫		hw3b:「魚卵」義正字為魫，音 Chhîm 吻合，魷為形近誤認。
+hw_char_patch	L2626	h	醒	酲		hw3b:「酲」謂酒醉不醒、醉而醒，讀 Chhîn，與醒字形近而義合。
+hw_char_patch	L2722	h	羈	縶		hw3b:Chip／zhib7 與「繫馬、拘束」義正合「縶」。
+hw_char_patch	L2766	h	郵	郅		hw3b:釋義「to ascend, flourishing, very」與「郅」完全相同
+hw_char_patch	L2782	h	屋	厔		hw3b:音 Chit/zhid7，釋義「山溪曲折」合「厔」，且「屋」「厔」形近。
+hw_char_patch	L2871	h	鷲	鶒		hw3b:Chhit 對應「鶒」，一種水鳥。
+hw_char_patch	L3133	h	鼻	齅		hw3b:「鼻」不讀 Chhiù；英文 To smell 與客家音 chiu5 正合「齅」
+hw_char_patch	L3419	h	剝	剶		hw3b:「Chhon」即剶；剶有修剪樹木之義，且為同音候選首字，字形亦同从刀。
+hw_char_patch	L3423	h	傅	傳		hw3b:傅與傳形近；讀音 Chhôn 合傳，釋義口傳、傳播、疾病蔓延亦全合。
+hw_char_patch	L3459	h	葬	荈		hw3b:「荈」正是老茶葉，讀 Chhón，與釋義相符。
+hw_char_patch	L3500	h	塚	堟		hw3b:「堟」從土彖聲，義為耕田，音義合且與「塚」形近。
+hw_char_patch	L3513	h	縛	縳		hw3b:「縳」從專得聲，義為白鮮色，與「縛」形近，讀 Chhòn 亦合。
+hw_char_patch	L3581	h	郭	鄣		hw3b:音 Chong、義為山東古國，正字當為右邑旁之「鄣」，OCR 誤作郭。
+hw_char_patch	L3875	h	鷩	氅		hw3b:Chhóng 對應「氅」，義為鶴等羽翎。
+hw_char_patch	L4398	h	鉎	鉒		hw3b:「鉒」從金主聲，客語讀 Chù；義為以財物送死者及金礦苗，與音義及「鉎」形近誤認
+hw_char_patch	L5144	h	衡	衠		hw3b:Chun/zhun1 與「Genuine, pure」正合「衠」；衡為形近誤認。
+hw_char_patch	L5693	h	捶	揰		hw3b:「捶」右旁垂與「揰」右旁重形近；Chhùng 音、cands 列「揰」、釋義「T
+hw_char_patch	L6373	h	裹	褱		hw3b:Fài/fai5「carry in sleeve or bosom; enwra
+hw_char_patch	L7190	h	感	惑		hw3b:音 Fét、義「欺騙、迷惑；懷疑」正合「惑」，且「感／惑」形近。
+hw_char_patch	L9120	h	鷹	鳸		hw3b:Fù 對應「鳸」，舊釋為雀類通名。
+hw_char_patch	L9254	h	霍	翬		hw3b:Fui 音正合「翬」，義為五彩雉，與 Variegated; a pheasan
+hw_char_patch	L9378	h	恫	恛		hw3b:「恫」「恛」同為心旁，同、回形近；恛有昏亂恍惚義，讀 Fui，與 Blurred
+hw_char_patch	L10438	h	湏	澒		hw3b:「澒」有水大、廣大無際之義，與釋義 Vast, infinite 完全吻合；字形
+hw_char_patch	L11231	h	誠	諴		hw3b:「誠」與「諴」形近；Hâm 音及 sincerity 義正合「諴」。
+hw_char_patch	L11232	h	御	銜		errata:164a
+hw_char_patch	L11239	h	啣	銜		errata:164b
+hw_char_patch	L11478	h	符	筕		hw3b:筕讀 Hâng，義為竹席，正合「coarse bamboo mat」。
+hw_char_patch	L11521	h	蓋	盍		hw3b:Háp 音、英文 Why not? 正合「盍＝何不」；字形與「蓋」極近。
+hw_char_patch	L11854	h	根	拫		hw3b:拫有牽引、制止義，音 Hên；根、拫形近誤認。
+hw_char_patch	L12208	h	响	呴		hw3b:讀 Hi、義為吹氣，正字作「呴」；口向與口句形近。
+hw_char_patch	L12554	h	品	器		hw3b:讀 Hì、義為器皿器具，正字為「器」；OCR 漏「犬」而誤作「品」。
+hw_char_patch	L12922	h	晶	皛		hw3b:「晶」為三日，「皛」為三白，形近；讀音 Hiáu 與釋義 Bright, whi
+hw_char_patch	L13289	h	研	硎		hw3b:Hîn 音、釋義 A whetstone 與「硎」完全吻合，且「研/硎」同為石部
+hw_char_patch	L13421	h	麝	麘		hw3b:Hiong 對應「麘」，即麝香/麝鹿臍部。
+hw_char_patch	L13546	h	閣	闟		hw3b:Hip/Thap 兩讀、戟及安定義皆專屬「闟」，閣為形近誤認。
+hw_char_patch	L13657	h	彖	豖		hw3b:彖、豖僅一筆之差；豖正訓「絆足之豕」，與釋義完全吻合。
+hw_char_patch	L14493	h	麝	麚		hw3b:Ka 對應「麚」，義為牡鹿。
+hw_char_patch	L14668	h	骼	髂		hw3b:「髂」義為骨盆、臀骨，與英文 Pelvis、Haunch-bones 完全吻合；
+hw_char_patch	L14960	h	誠	誡		hw3b:「誠」與「誡」形近；Kài/gai5 對應「戒」音，英文「commandment
+hw_char_patch	L14975	h	妳	妎		hw3b:「妎」有嫉妒、妒害之義，讀 Kài；字形女旁及右旁介、尔可相混，音義完全吻合。
+hw_char_patch	L15121	h	搭	揢		hw3b:Khák/Ak 音、握持義均合「揢」，且「搭」與「揢」同為扌旁，右旁形近可誤。
+hw_char_patch	L15148	h	嗑	喀		hw3b:Khak 音與「喀血」義吻合，「嗑／喀」形近而為 OCR 誤認。
+hw_char_patch	L15580	h	衍	衎		hw3b:衍、衎形近；衎音 Khán/Khón，義為和樂、喜悅，與釋義及讀音完全吻合。
+hw_char_patch	L15934	h	圻	圿		hw3b:「圻」與「圿」土旁形近，圿讀 kad7，義為垢穢、垃圾。
+hw_char_patch	L16768	h	罄	罊		hw3b:Khè／ke5 與「器中盡也」義正合「罊」，且罄、罊形近，屬 OCR 誤認。
+hw_char_patch	L16772	h	禊	褉		errata:256a
+hw_char_patch	L17521	h	荅	茖		hw3b:Allium victoriale 即茖蔥，讀 Ket/Kak；荅、茖形近。
+hw_char_patch	L18032	h	軻	軥		hw3b:Keu 讀音及「軛端、車軸突出處」正是「軥」之釋義。
+hw_char_patch	L18039	h	褙	褠		hw3b:Keu/geu1「single garments with narrow sle
+hw_char_patch	L18043	h	芫	艽		hw3b:讀 Keu、Giles read Kau，且為治風濕藥用植物，正字應為「艽」；芫
+hw_char_patch	L18109	h	者	耇		hw3b:Kéu／geu3 與老人面容枯瘦義正合「耇」，且耇、者形近。
+hw_char_patch	L18180	h	樞	摳		hw3b:樞、摳同从區聲旁，僅木旁與手旁形近；Kheu 音及「提、摸、刮取」等義均合「摳」
+hw_char_patch	L18273	h	恂	怐		hw3b:「恂」「怐」同為心旁，旬、句形近；怐讀若寇，義為愚，與 Khèu、Simple,
+hw_char_patch	L18409	h	裙	裾		hw3b:Ki/gi1 與「衣襟、裙」義合「裾」，且裙、裾形近。
+hw_char_patch	L18460	h	尻	居		hw3b:音 Ki/gi1，釋義「To inhabit」正是「居」，且「尻」「居」形近。
+hw_char_patch	L18894	h	羂	罽		hw3b:Kì／gi5 正合「罽」；罽為駝毛粗毯，且與羂形近。
+hw_char_patch	L19952	h	拈	拑		hw3b:拈、拑形近（占/甘），拑音 khiâm，義以夾具夾取，與 pinch、force
+hw_char_patch	L20409	h	蒺	荍		hw3b:「荍」即荊葵、錦葵類，古稱可及蜀葵，讀 Khiau 與釋義吻合。
+hw_char_patch	L21193	h	履	屩		hw3b:音 Kiok/giog7，釋義「木底鞋、屐」正是「屩」，且與「履」形近。
+hw_char_patch	L21521	h	茇	芨		hw3b:讀 Khip 的蘭科粉紅花藥用植物即白芨；「茇」與「芨」形近。
+hw_char_patch	L21822	h	栢	桕		hw3b:烏桕樹即 tallow tree，客讀 khiu；栢、桕形近而誤。
+hw_char_patch	L21917	h	芫	艽		hw3b:讀 Khiû、Giles read Kau，葉似萵苣之藥用植物即秦艽；正字為「艽
+hw_char_patch	L21919	h	蚪	虯		hw3b:虯指幼龍、蜷曲，客音 khiu，且形近被 OCR 成蚪。
+hw_char_patch	L21951	h	麌	麔		hw3b:Khiù 對應「麔」，義為牡鹿/雄麋。
+hw_char_patch	L22007	h	銅	鋦		hw3b:「鋦」讀 Khiúk，義為以鐵圈箍物，正合英文釋義；金旁且右部同/局形近。
+hw_char_patch	L22009	h	輦	輂		hw3b:Khiúk 讀音及運土、糞車義與「輂」相合，且「共/㚘」上部易混。
+hw_char_patch	L22050	h	鵝	鵴		hw3b:杜鵑鳥正字為鵴，音 Khiuk 與釋義吻合，鵝為形近誤認。
+hw_char_patch	L22062	h	菑	筁		hw3b:「筁」為編竹葦之粗盤，讀 Khiuk，與釋義及字形相符。
+hw_char_patch	L22157	h	晉	巹		hw3b:婚禮交杯之器作「合巹」，音 Kiún 合，字形近訛作晉。
+hw_char_patch	L22476	h	升	廾		hw3b:釋義明言「Radical No. 55」及兩手拱合，正字必為「廾」；音亦合。
+hw_char_patch	L22542	h	笫	筇		hw3b:筇讀 Khiung，為竹名，正合「strong bamboo」釋義。
+hw_char_patch	L22552	h	蒻	藭		hw3b:「藭」為芎藭藥根，讀 Khiùng，與藥根釋義相符。
+hw_char_patch	L22556	h	柳	桏		hw3b:Khiung 音合桏；桏為木名，釋義列棕梠類樹木，且與「柳」同从木旁而形近。
+hw_char_patch	L22914	h	談	該		hw3b:Koi/goi1 與「proper, ought, to deserve」及指示
+hw_char_patch	L23340	h	催	傕		hw3b:「催」形近誤認自「傕」；Kok 音、候選字及釋義「李傕，三國志將軍」完全吻合。
+hw_char_patch	L23438	h	崔	雀		errata:358b
+hw_char_patch	L24394	h	鹽	盬		hw3b:Kú 對應「盬」，義為鹽池/引鹽水之溝。
+hw_char_patch	L24459	h	涸	凅		hw3b:凅義凍結，讀 gu5；涸、凅形近。
+hw_char_patch	L24500	h	跕	跍		hw3b:Khu 音與「蹲」義均合「跍」；跕、跍同从足，占/古形近誤認。
+hw_char_patch	L24851	h	副	剮		hw3b:「Kwá」即剮；剮義為切割人體，與「cut up; hack in pieces
+hw_char_patch	L24924	h	註	詿		hw3b:「註」與「詿」形近；Kwà 音及欺騙義正合「詿」。
+hw_char_patch	L25532	h	局	扃		hw3b:音 Kwen/guen1，釋義「門閂、橫栓」正是「扃」，且與「局」形近。
+hw_char_patch	L25572	h	洞	泂		hw3b:泂有水貌、地名義，讀 guen3，與洞形近。
+hw_char_patch	L25656	h	膕	摑		hw3b:Kwet「to slap, to strike」正合「摑」；膕為形近誤認
+hw_char_patch	L25764	h	裏	裹		hw3b:Kwó/Kó「To wrap up, wind round」正是「裹」；裏為形近
+hw_char_patch	L29230	h	屨	履		hw3b:音 Lì/li5，釋義「草鞋、涼鞋」及 Giles 讀 Lí 均合「履」，且「屨
+hw_char_patch	L29974	h	涷	湅		hw3b:湅義煮生絲，讀 lien5，與涷右旁形近。
+hw_char_patch	L30020	h	測	洌		hw3b:洌義水清，讀 lied8；測右「則」與洌右「列」形近。
+hw_char_patch	L30163	h	荅	苓		hw3b:讀 Lin、釋義菌核即茯苓；荅、苓形近。
+hw_char_patch	L30222	h	答	笭		hw3b:笭讀 Lín，為竹器，合「bamboo tray」義。
+hw_char_patch	L30355	h	跟	踉		hw3b:Liông/Lông 表跳躍，正是「踉」；跟(艮)與踉(良)形近。
+hw_char_patch	L31051	h	垠	埌		hw3b:「垠」與「埌」右旁艮、良形近；埌讀 long5，義為荒野、曠野。
+hw_char_patch	L31326	h	瘤	癗		hw3b:Lúi 正合「小瘡、小水皰」義；癗從疒畾聲，OCR 與瘤形近相混。
+hw_char_patch	L32539	h	撼	搣		hw3b:Mét 入聲音與拔、扯出、剝義完全合「搣」，且同為扌旁而誤。
+hw_char_patch	L33490	h	筤	笢		hw3b:笢讀 Mîn，義為竹膚，正合「outer skin of bamboo」。
+hw_char_patch	L33681	h	塵	塺		hw3b:「塺」義即塵埃，音 Môi/Mô 相合，字形與「塵」近。
+hw_char_patch	L33756	h	鄭	鄚		hw3b:「鄚」為姓氏，讀 Mok，字形與鄭相近，音義全合。
+hw_char_patch	L34174	h	糜	穈		hw3b:「穈」為赤苗嘉穀，與糜字形相近，讀 Mún，且正合紅稈小米釋義。
+hw_char_patch	L34209	h	豐	璺		hw3b:mun5 音、瓷器裂紋釋義皆吻合「璺」，候選亦列「璺」；原字「豐」音義不合。
+hw_char_patch	L34726	h	箇	笝		hw3b:笝讀 Náp，義為竹索，正合「rope; hawser」。
+hw_char_patch	L35387	h	餒	餀		hw3b:音 Ngài、義 Tainted food 正合「餀」，食部右旁與「餒」形近。
+hw_char_patch	L35663	h	梗	硬		hw3b:硬讀 ngang5，義為堅硬、固執；梗、硬形近且右旁同。」
+hw_char_patch	L36723	h	恪	悋		hw3b:「恪」「悋」同為心旁，各、吝形近；悋為吝嗇異體，讀 Nin，與 stingy 釋
+hw_char_patch	L37072	h	柄	枘		hw3b:「柄」「枘」形近；Nùi/nui5 音合枘，且枘正是器具柄柄之義。
+hw_char_patch	L37758	h	茶	苶		hw3b:讀 Nyap、釋義「Worn-out; exhausted」正合「苶」；茶、苶形
+hw_char_patch	L38249	h	闌	闑		hw3b:Nyet/ngied 音、門檻及側門義皆合「闑」。
+hw_char_patch	L38565	h	執	埶		hw3b:「埶」與「執」形極近；埶為藝之古字，客音 ngi5，義同前兩條。
+hw_char_patch	L40061	h	聖	堊		hw3b:Ok／og7 與塗抹、粉刷義正合「堊」。
+hw_char_patch	L40229	h	過	遏		hw3b:Ot 讀音及「制止、抑制」正是「遏」義，且「咼/曷」形近易混。
+hw_char_patch	L40236	h	闕	閼		hw3b:Ot/Hot 音與阻止、阻塞義合「閼」，且同具門旁。
+hw_char_patch	L40282	h	妃	妑		hw3b:「妑」為女子名用字，讀 Pa；右旁「巴」與 OCR「妃」之「己」形近，音義俱合。
+hw_char_patch	L40424	h	跋	跛		hw3b:「跛」从足皮聲，音 bai1，義為跛行、瘸腿；與「跋」同足旁且右件形近，候選亦列
+hw_char_patch	L40521	h	徠	徘		hw3b:徠與徘同彳部形近；徘 Phài/Fui 義「行走（徘徊）」，合釋義。
+hw_char_patch	L40921	h	販	眅		hw3b:「眅」从目反，義為多白眼／翻白眼，音 ban1，與英文釋義及字形（貝旁誤認）皆合
+hw_char_patch	L41768	h	耕	絣		hw3b:Pen／ben1 與接合、粗縫、疏縫義正合「絣」。
+hw_char_patch	L42112	h	不	丕		hw3b:釋義為姓氏，Phi 音與「丕」相符；「不」應為「丕」之形近 OCR 誤認。
+hw_char_patch	L42493	h	袁	裒		hw3b:Phiau/Féu「To be collected. To assemble」正
+hw_char_patch	L42827	h	昇	昪		hw3b:昪訓喜樂，音 Phién 去聲，且「昪」與「昇」同從日而形近。
+hw_char_patch	L43920	h	幡	皤		hw3b:幡 Phô 與釋義「White; grey.」不合；皤（白+番）形近、音 Phô
+hw_char_patch	L44143	h	簿	簙		hw3b:釋義「古代博戲」、讀音 Pok 正合「簙」；「簿」「簙」形近，且候選即列簙。
+hw_char_patch	L44341	h	霧	霶		hw3b:Phông/pong2 音合「霶」，義為大雨，與 A heavy fall of
+hw_char_patch	L44552	h	弧	瓠		hw3b:弧 Phû「葫蘆」當為瓠（瓜+夸），形近音合義正。
+hw_char_patch	L44586	h	痛	痡		hw3b:Phú「病弱、困苦」正是痡字釋義，痡從疒甫聲；痛音義不合。
+hw_char_patch	L44857	h	扉	厞		hw3b:「厞」與「扉」形近，音 Phùi/pui5，釋義隱、低、卑正合。
+hw_char_patch	L44908	h	漢	濮		hw3b:「濮」為水名，亦古部族名，與 A river in Shantung. An a
+hw_char_patch	L45707	h	擦	摋		hw3b:Sat 入聲音及「See Tshat」的擦拭義合「摋」，且與「擦」同為扌旁而形近
+hw_char_patch	L45718	h	箱	筲		hw3b:釋義為蒸飯盛器，讀音 Sau 正合「筲」；「箱」與「筲」形近且音義皆不符。
+hw_char_patch	L45760	h	溲	溞		hw3b:「溞」義為淘米聲，正合 The sound of washing rice；音 
+hw_char_patch	L45857	h	霖	罧		hw3b:Sem/sem1 音合「罧」，義為捕魚具，與 A fish-trap 吻合。
+hw_char_patch	L46050	h	鄭	鄋		hw3b:「鄋」為北方部族名（鄋瞞），讀 Seu，與釋義完全吻合。
+hw_char_patch	L46151	h	閣	闍		hw3b:Shâ 音且為佛書譯音用字，正字為「闍」。
+hw_char_patch	L46667	h	訣	設		hw3b:「訣」與「設」形近；Shet 音、set up/establish/if 義均合
+hw_char_patch	L46741	h	鳩	鳲		hw3b:杜鵑即鳲鳩之鳲，音 Shi/Chhi 與釋義吻合，鳩為形近誤認。
+hw_char_patch	L46964	h	豆	豉		hw3b:讀音 shi5 與英文「豆豉、醬油」釋義完全指向「豉」；字形上「豉」去「支」即為
+hw_char_patch	L48155	h	謫	謪		hw3b:「謫」與「謪」右旁形近；Shong 音及「deliberate」義正合「謪（商議
+hw_char_patch	L49380	h	彌	弰		hw3b:義「弓之末端」正為弰（弓+肖）；彌、弰同弓部形近，音 siau 合。
+hw_char_patch	L49382	h	潚	瀟		hw3b:「瀟」有風雨瀟瀟之聲，且瀟水在湖南，與 Sound of beating win
+hw_char_patch	L49628	h	廨	廯		hw3b:廨 Sién「倉」不合；廯（广+鮮）音 sién、義為倉，且與廨同广部形近。
+hw_char_patch	L49722	h	媒	媟		hw3b:「媟」讀 Siet，義為輕慢、污辱婦女；女旁右旁某、枼形近，音義完全吻合。
+hw_char_patch	L49728	h	症	疶		hw3b:Siet 與「痢疾」義正合疶字，疶從疒世聲，OCR 誤作症。
+hw_char_patch	L49732	h	麝	屑		hw3b:Siet 對應「屑」，義為米屑/碎米。
+hw_char_patch	L49744	h	薜	薛		hw3b:Siet 音、草名釋義合「薛」；草頭字形與「薜」相近。
+hw_char_patch	L50086	h	願	顖		hw3b:音 Sin/Sim、義為囟門，正字應為「顖」；右形頁與 OCR「願」相近。
+hw_char_patch	L50366	h	鯊	鯗		hw3b:鹽乾魚正字為鯗，音 Sióng 與釋義吻合，鯊為誤認。
+hw_char_patch	L50504	h	雪	霫		hw3b:音 Síp/sib8 與「霫」合，義為大雨，與 Heavy rains 吻合。
+hw_char_patch	L50908	h	慄	憟		hw3b:音 Siuk、義「諂媚、巴結」合「憟」，且「慄／憟」形近。
+hw_char_patch	L51145	h	稍	矟		hw3b:禾旁與矛旁形近誤認；矟音 Sok，義為長矛，與音義完全吻合。
+hw_char_patch	L51254	h	嗦	嗓		hw3b:Sóng 音、喉嚨義均合「嗓」，且「嗓／嗦」形近。
+hw_char_patch	L51357	h	涹	浽		hw3b:浽義小雨迷濛，讀 sui1；涹、浽形近。
+hw_char_patch	L51798	h	帥	率		hw3b:音 Sut/sud7，釋義「率領」正是「率」，且「帥」「率」形近。
+hw_char_patch	L52019	h	侯	俟		hw3b:Sù/su5 音與「Wait for」義正合「俟」，侯/俟形近誤認。
+hw_char_patch	L52127	h	筒	笥		hw3b:笥讀 Sù，義為竹箱，正合「A box, trunk」。
+hw_char_patch	L52518	h	快	忲		hw3b:義「奢侈；浪費」正為忲；忲與快同忄部，从太/夬形近，音 thài 合。
+hw_char_patch	L53327	h	湯	溻		hw3b:「溻」義為浸濕、滲透，正合 To moisten; to soak into；音
+hw_char_patch	L53547	h	本	夲		hw3b:「本」「夲」形近；Thau 音合夲，且有進取、進入之義。
+hw_char_patch	L53861	h	鼕	鼟		hw3b:Ten 對應「鼟」，義為鼓聲隆隆；从登得聲。
+hw_char_patch	L53865	h	打	玎		hw3b:「玎」與「打」形近，音 Ten/den1，義為叮玲聲正合。
+hw_char_patch	L54153	h	吱	吺		hw3b:讀 Teu、義為多言，正字作「吺」，與「吱」形近。
+hw_char_patch	L54475	h	實	竇		hw3b:音 Thèu/teu5 與釋義「孔洞、排水、弊端」均合「竇」，且「實」「竇」鉛印
+hw_char_patch	L55005	h	摘	揥		hw3b:Thì/Tî 音與搔頭長簪義完全合「揥」，且「啇」旁易誤作「帝」旁。
+hw_char_patch	L55167	h	葳	蒧		hw3b:「蒧」為草名，讀 Tiám，與「葳」形近而音義相符。
+hw_char_patch	L55209	h	居	扂		hw3b:音 Tiàm/diam5，釋義「閂門」正是「扂」，且「居」「扂」形近。
+hw_char_patch	L56004	h	損	搷		hw3b:「損」右旁員與「搷」右旁真形近；Thiên 音、cands 列「搷」、釋義擊鼓正
+hw_char_patch	L56077	h	摕	墆		hw3b:Tiet 音與囤積義合「墆」，扌旁誤作土旁，形近且候選首列。
+hw_char_patch	L56128	h	餐	餮		hw3b:音 Thiet、義 Gluttonous 正合「餮」，且上部與「餐」形近可致 O
+hw_char_patch	L56130	h	蛺	蛈		hw3b:蛈為一種蜘蛛，讀 Thiet/tied7，與蛺形近而誤。
+hw_char_patch	L56378	h	鶴	翟		hw3b:Thít 對應「翟」，即長尾雉/白鷴類。
+hw_char_patch	L56393	h	侗	倜		hw3b:Thit 音、tid7 拼及「Unrestrained; free」義正合「倜」
+hw_char_patch	L56401	h	菽	蔋		hw3b:「蔋」義為乾枯、旱死，讀 Thit，與釋義及形近 OCR 相符。
+hw_char_patch	L56856	h	給	紿		hw3b:「紿」從台得聲，讀 Thòi/Thùi，有欺哄、纏繞義，且與「給」形近。
+hw_char_patch	L56921	h	詠	諑		hw3b:「詠」與「諑」形近；Tok 音及 accuse/vilify 義正合「諑」。
+hw_char_patch	L56953	h	澤	凙		hw3b:「凙」義為冰柱、懸冰，正合 An icicle；音 Thók 相符，且與「澤」僅
+hw_char_patch	L57015	h	祏	袥		hw3b:示旁與衣旁形近誤認；袥音 Thok，義為解衣領，與音義完全吻合。
+hw_char_patch	L57172	h	搏	摶		hw3b:「搏」右旁尃與「摶」右旁專形近；Thôn 音、cands 列「摶」、釋義圓/以手
+hw_char_patch	L57194	h	溥	漙		hw3b:「漙」義為露水濃重，正合 A heavy fall of dew；音 Thôn 
+hw_char_patch	L57196	h	愽	慱		hw3b:音 Thôn、義「憂傷」合「慱」，且「愽／慱」偏旁相同、右旁形近。
+hw_char_patch	L57620	h	惕	愓		hw3b:音 Thóng、義「放蕩、奢侈」合「愓」；且「惕／愓」形近易混。
+hw_char_patch	L57866	h	鞬	靫		hw3b:Tsha/tsha 音合「靫」，義為箭袋，與 A quiver 完全吻合。
+hw_char_patch	L58578	h	寔	寁		hw3b:「寁」義為急速、匆忙，與 Tsám 音及「To be hasty」相合；宀下是、
+hw_char_patch	L59001	h	羴	羼		hw3b:「羊相廁也」及混亂義為「羼」，且與羴形近。
+hw_char_patch	L59067	h	羴	羼		hw3b:羼从尸下羴，有羊欄、羊廁之義，Tshàn 去聲亦合。
+hw_char_patch	L59313	h	鏟	鍤		hw3b:「鍤」讀 Tshap，義為鍬、鐵扦、簪，完全合於英文三義；金旁產/臿形近。
+hw_char_patch	L59885	h	鄭	鄵		hw3b:「鄵」為春秋鄭邑名，讀 Tshàu，右邑旁，音義均合。
+hw_char_patch	L59893	h	麵	麨		hw3b:Tshàu 對應「麨」，即乾糧/炒米屑。
+hw_char_patch	L60356	h	萊	茦		hw3b:「茦」即草木芒刺，讀音有 Tshet/Tshù 之異，與釋義完全吻合。
+hw_char_patch	L60766	h	堅	埾		hw3b:「埾」從土取聲，義為聚土堆積，音義皆合，且與「堅」形近。
+hw_char_patch	L62062	h	杆	杄		hw3b:「杆」與「杄」形近；Tshien/cien1 音合杄，且杄為樹名，合釋義。
+hw_char_patch	L63095	h	穡	穱		hw3b:穱讀 Tsiok，義為種麥，正合釋義。
+hw_char_patch	L64027	h	鶩	鶖		hw3b:Tshiu 對應「鶖」，義為鶴/禿鸛；今字形近誤作「鶩」。
+hw_char_patch	L65080	h	趕	趠		hw3b:「趠」从走卓聲，音 zog7，義為急走、疾行；與「趕」同走旁而右件形近，英文釋義
+hw_char_patch	L65182	h	門	閂		hw3b:Tshon/con 與「閂」門閂義完全吻合，門為閂之形近誤認。
+hw_char_patch	L65202	h	弗	丳		hw3b:義「串肉之籤」正為丳；音 Tshón/Tshán 合，形亦近。
+hw_char_patch	L65360	h	鶴	鶬		hw3b:Tshong 對應「鶬」，義為鶴類。
+hw_char_patch	L65822	h	鶩	鸀		hw3b:Tshúk 對應「鸀」，即赤目水鴨；釋義與字形皆合。
+hw_char_patch	L66007	h	憍	懏		hw3b:音 Tsùn、義「聰慧敏捷」正合「懏」，且同為心旁形近字。
+hw_char_patch	L66322	h	穗	稯		hw3b:稯讀 Tsúng，義為禾束，正合「A sheaf of grain」。
+hw_char_patch	L66909	h	束	朿		hw3b:「束」「朿」形近；Tshṳ̀/cii5 音合朿，且符合同上條之異體關係。
+hw_char_patch	L67068	h	默	斁		hw3b:Tu 對應「斁」，義為敗壞；又有 Yit 讀，義為厭倦。
+hw_char_patch	L67186	h	茶	荼		hw3b:讀 Thû、釋義苦菜（sowthistle）即「荼」；茶、荼形近。
+hw_char_patch	L67485	h	后	㞘		hw3b:讀 Tuk、義為末端底部，客家俗字作「㞘」。
+hw_char_patch	L67512	h	裘	裻		hw3b:Tuk/dug7「The seam at the back of a garme
+hw_char_patch	L67702	h	拖	扽		hw3b:拖、扽形近（它/屯），扽音 tùn，義拉動、震動，與 move、shake 吻合
+hw_char_patch	L67763	h	底	庉		hw3b:底 Thún 音義不合；庉（广+屯）與底（广+氐）形近，音 Thún、義「聚居；
+hw_char_patch	L68487	h	痃	痜		hw3b:Thut 正合「禿瘡、禿頭」義，痜從疒禿聲，與痃形近易混。
+hw_char_patch	L68873	h	院	皖		hw3b:Ván 音及明、亮義合「皖」，院與皖形近而誤。
+hw_char_patch	L69321	h	限	隈		hw3b:Voi 音與海岸彎曲處、洞穴義正合「隈」。
+hw_char_patch	L70005	h	華	蔚		hw3b:「蔚」讀 Vúi，正有草木繁盛、華美之義，與釋義吻合。
+hw_char_patch	L70473	h	鮫	魰		hw3b:「飛魚」正字為魰，音 Vun 與釋義吻合，鮫為形近誤認。
+hw_char_patch	L71146	h	天	夭		hw3b:「夭」音 Yau，義為幼嫩、災禍、夭折，與「天」極形近。
+hw_char_patch	L71292	h	芙	芺		hw3b:Yáu「A thistle」正合「芺」；芙、芺形近
+hw_char_patch	L71724	h	沈	沇		hw3b:釋義為河南濟水古名，即沇水；沇讀 ien3，與沈形近。
+hw_char_patch	L71842	h	戊	戉		hw3b:「戉」與「戊」形近，讀 Yét/ied8，且義云同下條，正合。
+hw_char_patch	L71848	h	蚰	蚎		hw3b:蚎為小蟹，讀 ied8，義作 small land-crab，與蚰形近誤認。
+hw_char_patch	L71895	h	汨	汩		hw3b:「汨」與「汩」僅一筆形近；汩有水流貌，音 Yet 亦合，釋義完全吻合。
+hw_char_patch	L72457	h	展	扆		hw3b:音 Yí/i3，釋義「帝王御座後絲屏」正是「扆」，且與「展」形近。
+hw_char_patch	L72709	h	肆	肄		hw3b:「習也、勞也、樹木嫩枝」正為「肄」義，且肄、肆形近。
+hw_char_patch	L72767	h	地	貤		hw3b:「地」與「貤」同從也得聲，形近；貤有次第、移、獎勸義，音義均合。
+hw_char_patch	L72853	h	暗	喑		hw3b:「暗」从日，「喑」从口，形近；Yim/im1 音及「啞、小兒啼聲」義正合喑。
+hw_char_patch	L73469	h	裹	裛		hw3b:Yip/ib7「satchel for books; perfume bag」正
+hw_char_patch	L73749	h	鷂	鷁		hw3b:Yit 對應「鷁」，古畫於船首之鳥。
+hw_char_patch	L74484	h	快	怏		hw3b:義「不滿；不樂」正為怏；怏與快同忄部，从央/夬形近，音 yòng 合。
+hw_char_patch	L75178	h	簣	篔		hw3b:釋義「大竹」、讀音 Yûn 正合竹名「篔」；「簣」與「篔」形近而音義皆不符。
+hw_char_patch	L75599	h	軻	軵		hw3b:Yúng 讀音、推車義並注「Also Fù」，與「軵」雙讀完全吻合。
+entry_patch	䦘|0|ex|0	h	閑䦘	門䦘		ocr3b:閑→門(mu 3, 門檻)
+entry_patch	一不書|0|sense|0	h	一不書	一墩書		ocr3b:不→墩(du 3, 一墩書)
+entry_patch	一入流出|0|sense|0	h	一入流出	流入流出		ocr3b:一→流(liu2, 流入流出)
+entry_patch	一副盤筋|0|sense|0	h	一副盤筋	一副碗箸		ocr3b:盤筋→碗箸(vo 2 chu5)
+entry_patch	一問屋|0|sense|0	h	一問屋	一間屋		ocr3b:問→間(ga 1, 一間房)
+entry_patch	一家|0|sense|0	h	一家	大家		ocr3b:一→大( ai5, 大家)
+entry_patch	一對樠|0|sense|0	h	一對樠	一對膥		ocr3b:樠→膥(chu 1, 蛋)
+entry_patch	一條樹|0|sense|0	h	一條樹	一頭樹		ocr3b:條→頭( eu2, 量詞)
+entry_patch	一砲|0|sense|0	h	一砲	銃砲		ocr3b:一→銃(chu g5, 銃砲)
+entry_patch	三合會|0|sense|0	g	and sam tiám f., also, 天地丨, thien thì f., the Triad Society. Dates from reign of Yung-ching (1723-1736).	and sam tiám f., also, 天地會, thien thì f., the Triad Society. Dates from reign of Yung-ching (1723-1736).		dsh:shard_1:L9500
+entry_patch	下艙|0|sense|0	h	下艙	下船		ocr3b:艙→船(sho 2,下船)
+entry_patch	不|2|ex|1	h	一不書	一墩書		ocr3b:不→墩(du 3, 一墩書)
+entry_patch	不柱|0|sense|0	h	不柱	柱墩		ocr3b:柱墩(chu1 du 3)柱基
+entry_patch	且夕|0|sense|0	h	且夕	旦夕		ocr3b:且→旦(da 5)，朝暮義
+entry_patch	丙中有|0|sense|0	h	丙中有	內中有		ocr3b:丙→內( ui5)，其中
+entry_patch	丫樸|0|sense|0	h	丫樸	丫撐		ocr3b:樸→撐(ca g5)，叉形撐
+entry_patch	乾|1|ex|3	h	涸乾	旱乾		ocr3b:涸→旱(ho 1)，旱乾義
+entry_patch	事服|0|sense|0	h	事服	服事		ocr3b:事服倒，服事(fug8 su5)
+entry_patch	二|0|ex|3	h	第二次	第二擺		ocr3b:次→擺(bai3)，次數義
+entry_patch	五|0|ex|0	g	fifteen; 丨 十, n. ship, fifty.	fifteen; 五十, n. ship, fifty.		dsh:shard_1:L35134
+entry_patch	人|0|ex|1	g	mankind. 丨 物	mankind. 人物 n. vùt, men and things. Also, a crowd.		dsh:shard_1:L38802
+entry_patch	人死如虎|0|sense|0	g	nyīn sì yǐ f. f. sì yǐ liung, a dead man is like a tiger, but a dead tiger is like a dragon (people avoid the former, are attracted by the latter).	虎死如龍, f. sì yǐ liung, a dead man is like a tiger, but a dead tiger is like a dragon (people avoid the former, are attracted by the latter).		dsh:shard_1:L8660
+entry_patch	人死如虎|0|sense|0	r	丨 死如龍	nyīn sì yǐ fú		dsh:shard_1:L8660
+entry_patch	人類|1|sense|0	g	mankind. 丨 物	mankind. 人物 n. vùt, men and things. Also, a crowd.		dsh:shard_1:L38802
+entry_patch	仰|0|ex|4	g	to	to trust to ; to rely on.		dsh:shard_1:L39262
+entry_patch	仰賴|0|sense|0	g	to	to trust to ; to rely on.		dsh:shard_1:L39262
+entry_patch	任|1|ex|0	h	任出做官	出仕做官		ocr3b:任→出、出→仕，音義吻合
+entry_patch	任出做官|0|sense|0	h	任出做官	出仕做官		ocr3b:任→出、出→仕，音義吻合
+entry_patch	任托|0|sense|0	g	to entrust to, 丨 我做,	to entrust to, 任我做, n. ngài tsò, allow me to do it.		dsh:shard_1:L38754
+entry_patch	伙食房|1|sense|0	g	provision store-room: 監 丨, kam f., prison.	provision store-room: 監房, kam f., prison.		dsh:shard_1:L7952
+entry_patch	伶|0|sense|0	g	丨 俐, l. li, clean.	伶俐, l. li, clean.		dsh:shard_1:L27957
+entry_patch	但贏過我|0|sense|0	h	但贏過我	佢贏過我		ocr3b:但→佢(gi5, he)
+entry_patch	住絕入|0|sense|0	h	住絕入	住絕人		ocr3b:入→人( gi 3, i habi a s)
+entry_patch	信書|0|sense|0	h	信書	書信		ocr3b:信書倒置，書信對音義
+entry_patch	信緘|0|sense|0	g	and shu k., an envelope.	書緘, and shu k., an envelope.		dsh:shard_1:L19978
+entry_patch	信緘|0|sense|0	r	sin khiâm 書 丨	sin khiâm		dsh:shard_1:L19978
+entry_patch	候|0|sense|0	g	To wait, await (the arrival of.	To wait, await (the arrival of).		dsh:shard_1:L12089
+entry_patch	借賴|0|sense|0	g	and thok l., 託 丨, do.	託賴, thok l., rely on.		dsh:shard_1:L27586
+entry_patch	倡|0|ex|2	g	to lead and follow, as husband and wife. 夫丨婦隨, fu c. fù sûi, do.	to lead and follow, as husband and wife. 夫倡婦隨, fu c. fù sûi, to lead and follow, as husband and wife.		dsh:shard_1:L3718
+entry_patch	倡隨|0|sense|0	g	to lead and follow, as husband and wife. 夫丨婦隨, fu c. fù sûi, do.	to lead and follow, as husband and wife. 夫倡婦隨, fu c. fù sûi, to lead and follow, as husband and wife.		dsh:shard_1:L3718
+entry_patch	做夥訂|0|sense|0	h	做夥訂	做夥計		ocr3b:訂→計(gi5, 合夥)
+entry_patch	傍|1|ex|1	h	傍勢爚人	傍勢熻人		ocr3b:爚→熻(hib7, 逼人)
+entry_patch	傍勢爚人|0|sense|0	h	傍勢爚人	傍勢熻人		ocr3b:爚→熻(hib7, 逼人)
+entry_patch	傲|0|ex|0	h	傲倖	僥倖		ocr3b:傲→僥(hiau1, 僥倖)
+entry_patch	傲亞奶|0|sense|0	h	傲亞奶	做亞奶		ocr3b:傲→做(zo5, 做阿奶)
+entry_patch	傲倖|0|sense|0	h	傲倖	僥倖		ocr3b:傲→僥(hiau1, 僥倖)
+entry_patch	傲冬|0|sense|0	h	傲冬	做冬		ocr3b:傲→做(zo5, 做冬)
+entry_patch	傲牙祭|0|sense|0	h	傲牙祭	做牙祭		ocr3b:傲→做(zo5, 做牙祭)
+entry_patch	僕|1|ex|4	h	我唔係耐個奴僕	我唔係你個奴僕		ocr3b:耐→你( gi3, 你的)
+entry_patch	入公|0|sense|0	h	入公	人公		ocr3b:入→人( gi 2, 書中圖畫)
+entry_patch	入字|0|sense|0	h	入字	八字		ocr3b:入→八(bad7, 八字)
+entry_patch	入股|0|sense|0	h	入股	八股		ocr3b:入→八(bad7, 八股)
+entry_patch	冬|0|ex|4	h	冬合	冬令		ocr3b:合→令(li 5,wi e )音義合
+entry_patch	冬合|0|sense|0	h	冬合	冬令		ocr3b:合→令(li 5,wi e )音義合
+entry_patch	出痳|0|sense|0	h	出痳	出痲		ocr3b:痳→痲(ma3,measles)形音義合
+entry_patch	分尊|0|sense|0	h	分尊	令尊		ocr3b:分→令(li 5,you  fa he )
+entry_patch	切嫩|0|sense|0	h	切嫩	幼嫩		ocr3b:切→幼(iu1,you g a d f esh)
+entry_patch	判|1|ex|0	h	判足筋	挑足筋		ocr3b:挑( hiau1)足筋，判形訛
+entry_patch	判足筋|0|sense|0	h	判足筋	挑足筋		ocr3b:挑( hiau1)足筋，判形訛
+entry_patch	刨|1|ex|0	h	刨平	剉平		ocr3b:剉( shò)平，刨為剉訛
+entry_patch	刨|1|ex|1	h	刨斷	剉斷		ocr3b:剉( shò)斷，file  h ough
+entry_patch	刨|1|ex|2	h	破刨	破剉		ocr3b:破剉，磨損義
+entry_patch	刨平|0|sense|0	h	刨平	剉平		ocr3b:剉( shò)平，刨為剉訛
+entry_patch	刨斷|0|sense|0	h	刨斷	剉斷		ocr3b:剉( shò)斷，file  h ough
+entry_patch	刵|0|ex|0	h	刵子	劄子		ocr3b:劄子，上級文書
+entry_patch	刵|0|ex|1	h	刵文	劄文		ocr3b:劄文，上級文書
+entry_patch	刵子|0|sense|0	h	刵子	劄子		ocr3b:劄子，上級文書
+entry_patch	刵文|0|sense|0	h	刵文	劄文		ocr3b:劄文，上級文書
+entry_patch	制|0|ex|3	g	遏 丨, to control, drive (as a horse).	遏制, to control, drive (as a horse).		dsh:shard_1:L1661
+entry_patch	制中|0|sense|0	g	in mourning for a parent. This phrase or simply 丨, chì, is often put on a mourner's card.	in mourning for a parent. This phrase or simply 制, chì, is often put on a mourner's card.		dsh:shard_1:L1667
+entry_patch	刷獵狗|0|sense|0	h	刷獵狗	㓾獵狗		ocr3b:㓾獵狗，殺獵犬
+entry_patch	刷琢|0|sense|0	h	刷琢	彫琢		ocr3b:彫琢，雕琢木材
+entry_patch	刷雞|0|sense|0	h	刷雞	㓾雞		ocr3b:㓾雞，宰雞
+entry_patch	刺|0|ex|0	h	刺開	剌開		ocr3b:剌(la )開，割開
+entry_patch	刺削|0|sense|0	h	刺削	㓟削		ocr3b:㓟(phai)削，削平
+entry_patch	刺開|0|sense|0	h	刺開	剌開		ocr3b:剌(la )開，割開
+entry_patch	剃割|0|sense|0	h	剃割	㓟割		ocr3b:㓟(phai)割，削切
+entry_patch	削|0|ex|0	h	刺削	㓟削		ocr3b:㓟(phai)削，削平
+entry_patch	副|0|ex|2	h	一副盤筋	一副碗箸		ocr3b:盤筋→碗箸(vo 2 chu5)
+entry_patch	劊手子|0|sense|0	h	劊手子	劊子手		ocr3b:手子→子手(劊子手)
+entry_patch	勢|1|ex|0	g	權丨, khên s., power.	權勢, khên s., power.		dsh:shard_1:L46982
+entry_patch	勢力|1|sense|0	g	權丨, khên s., power.	權勢, khên s., power.		dsh:shard_1:L46982
+entry_patch	包尾|0|sense|0	g	收 |, shu m., 跟 |, ken m., and nam m., finally, at last.	收尾, shu m., 跟尾, ken m., and nam m., finally, at last.		dsh:shard_1:L33951
+entry_patch	北較|0|sense|0	h	北較	比較		ocr3b:北→比(bi3,比較)
+entry_patch	十五|0|sense|0	g	fifteen; 丨 十, n. ship, fifty.	fifteen; 五十, n. ship, fifty.		dsh:shard_1:L35134
+entry_patch	受制|0|sense|0	g	in mourning for a parent. This phrase or simply 丨, chì, is often put on a mourner's card.	in mourning for a parent. This phrase or simply 制, chì, is often put on a mourner's card.		dsh:shard_1:L1667
+entry_patch	叮|0|ex|2	h	叮囑致嚀	叮嚀致囑		ocr3b:囑嚀音位顛倒，作叮嚀致囑
+entry_patch	叮囑致嚀|0|sense|0	h	叮囑致嚀	叮嚀致囑		ocr3b:囑嚀音位顛倒，作叮嚀致囑
+entry_patch	史|0|ex|1	h	史國	國史		ocr3b:音序為國史，字序顛倒
+entry_patch	史國|0|sense|0	h	史國	國史		ocr3b:音序為國史，字序顛倒
+entry_patch	合|0|ex|2	g	useful : | 規矩, h. kwui ki, according to the custom.	useful : 合規矩, h. kwui ki, according to the custom.		dsh:shard_1:L11495
+entry_patch	合|0|ex|3	g	to clasp the hands: 和 |, fô h., in harmony.	to clasp the hands: 和合, fô h., in harmony.		dsh:shard_1:L11496
+entry_patch	合味|0|sense|0	g	to one's taste : | 色, h. set, harmonious colour.	to one's taste : 合色, h. set, harmonious colour.		dsh:shard_1:L11502
+entry_patch	合坦|0|sense|0	h	合坦	令坦		ocr3b:令坦稱婿，合→令形近
+entry_patch	合家|0|sense|0	g	the whole family : | 族, h. tshúk, the whole clan.	the whole family : 合族, h. tshúk, the whole clan.		dsh:shard_1:L11506
+entry_patch	合掌|1|sense|0	g	to clasp the hands: 和 |, fô h., in harmony.	to clasp the hands: 和合, fô h., in harmony.		dsh:shard_1:L11496
+entry_patch	合用|0|sense|0	g	useful : | 規矩, h. kwui ki, according to the custom.	useful : 合規矩, h. kwui ki, according to the custom.		dsh:shard_1:L11495
+entry_patch	吊契|0|sense|0	h	吊契	呈契		ocr3b:吊→呈(chi 5, p oduce deed)
+entry_patch	同房|0|sense|0	g	to cohabit: 行 丨, hâng f., have marital inter-course.	to cohabit: 行房, hâng f., have marital inter-course.		dsh:shard_1:L7930
+entry_patch	咤|0|ex|0	h	喫	咤		ocr3b:喫→咤(Tsà，合音義)
+entry_patch	哈|0|ex|0	h	哺哈	哺含		ocr3b:哈→含(hâm，哺含)
+entry_patch	哺哈|0|sense|0	h	哺哈	哺含		ocr3b:哈→含(hâm，哺含)
+entry_patch	唔噌講|0|sense|0	h	唔噌講	唔噲講		ocr3b:噌→噲(voi5，能講)
+entry_patch	唔會養|0|sense|0	h	唔會養	唔曾養		ocr3b:會→曾( shiê ，未曾)
+entry_patch	唔醜畏|0|sense|0	h	唔醜畏	唔畏醜		ocr3b:字序倒置，應畏醜
+entry_patch	喧|1|ex|0	g	| 嘩, s. fá, noise.	諠嘩, s. fá, noise.		dsh:shard_1:L49503
+entry_patch	器|0|ex|2	g	an engine: 瓦 丨, ngá h., earthenware.	an engine: 瓦器, ngá h., earthenware.		dsh:shard_1:L12554
+entry_patch	器|0|ex|3	h	藝器	瓷器		ocr3b:藝→瓷(po celai ，音合)
+entry_patch	器|0|ex|4	h	器絨	器械		ocr3b:絨→械(hài，weapo s)
+entry_patch	器絨|0|sense|0	h	器絨	器械		ocr3b:絨→械(hài，weapo s)
+entry_patch	四愛講正|0|sense|0	h	四愛講正	吂愛講正		ocr3b:四→吂(ma g5,尚未)
+entry_patch	地基|0|sense|0	g	and 丨址: k. chi, the foundation, basis.	and 基址: k. chi, the foundation, basis.		dsh:shard_1:L18324
+entry_patch	坦|0|ex|2	h	合坦	令坦		ocr3b:令坦稱婿，合→令形近
+entry_patch	基|0|ex|0	g	and 丨址: k. chi, the foundation, basis.	and 基址: k. chi, the foundation, basis.		dsh:shard_1:L18324
+entry_patch	堪|0|ex|5	h	堪興	堪輿		ocr3b:興→輿，堪輿即風水
+entry_patch	堪興|0|sense|0	h	堪興	堪輿		ocr3b:興→輿，堪輿即風水
+entry_patch	塞|0|ex|2	h	塞漏竈	塞漏窿		ocr3b:竈→窿，塞漏窿止漏
+entry_patch	塞漏竈|0|sense|0	h	塞漏竈	塞漏窿		ocr3b:竈→窿，塞漏窿止漏
+entry_patch	墙有空|0|sense|0	g	siông yu khung, p. yu nyé, walls have ears.	壁有耳, p. yu nyé, walls have ears.		dsh:shard_1:L42253
+entry_patch	墙有空|0|sense|0	r	丨有耳	siông yu khung		dsh:shard_1:L42253
+entry_patch	墨咁鳥|0|sense|0	h	墨咁鳥	墨咁烏		ocr3b:鳥→烏，墨咁烏極黑
+entry_patch	壓制|0|sense|0	g	遏 丨, to control, drive (as a horse).	遏制, to control, drive (as a horse).		dsh:shard_1:L1661
+entry_patch	夕|0|ex|1	h	且夕	旦夕		ocr3b:且→旦(da 5)，朝暮義
+entry_patch	多一俾|0|sense|0	h	多一俾	多一儕		ocr3b:俾→儕(sa3, 人)
+entry_patch	夥訂|0|sense|0	h	夥訂	夥計		ocr3b:訂→計(gi5, 夥計)
+entry_patch	大|0|ex|5	h	一家	大家		ocr3b:一→大( ai5, 大家)
+entry_patch	大事化小|0|sense|0	g	thài sù f. siáu, siáu sù f. mâu, make large things small, and cause small things to disappear (as one who can settle cases).	小事化無, siáu sù f. mâu, make large things small, and cause small things to disappear (as one who can settle cases).		dsh:shard_1:L6291
+entry_patch	大事化小|0|sense|0	r	小事 丨 無	thài sù fâ siáu		dsh:shard_1:L6291
+entry_patch	大兩一半|0|sense|0	h	大兩一半	大你一半		ocr3b:兩→你( gi2,  ha  you)
+entry_patch	大蕺|0|sense|0	h	大蕺	大戟		ocr3b:蕺→戟(gid7, 大戟)
+entry_patch	天鈞|0|sense|0	h	天鈞	太鈞		ocr3b:天→太，音義合
+entry_patch	夫朝|0|sense|0	h	夫朝	天朝		ocr3b:夫→天，天朝義音合
+entry_patch	奔波碌勞|0|sense|0	h	奔波碌勞	奔波勞碌		ocr3b:碌勞倒置，改勞碌
+entry_patch	女婢|0|sense|0	h	女婢	婢女		ocr3b:女婢倒置，改婢女
+entry_patch	女植|0|sense|0	h	女植	女貞		ocr3b:植→貞，女貞樹義合
+entry_patch	女植子|0|sense|0	h	女植子	女貞子		ocr3b:植→貞，女貞子義合
+entry_patch	好種無傳|0|sense|0	g	háu c. mâu chhôn, fài c. mâu thon, good cannot be propagated, evil cannot be eradicated.	歹種無斷, fài c. mâu thon, good cannot be propagated, evil cannot be eradicated.		dsh:shard_1:L5441
+entry_patch	好種無傳|0|sense|0	r	歹 丨 無斷	háu chúng mâu chhôn		dsh:shard_1:L5441
+entry_patch	妨|0|ex|1	g	to hinder: 何 丨, hó f. what hindrance is there?	to hinder: 何妨, hó f. what hindrance is there?		dsh:shard_1:L7906
+entry_patch	妨害|0|sense|0	g	to hinder: 何 丨, hó f. what hindrance is there?	to hinder: 何妨, hó f. what hindrance is there?		dsh:shard_1:L7906
+entry_patch	妲|0|sense|0	g	(Thàn). T. kí, | 己, the concubine of the last Emperor of the Shang Dynasty. Tat, yit t. thì fong, a piece of ground.	(Thàn). T. kí, 妲己, the concubine of the last Emperor of the Shang Dynasty. Tat, yit t. thì fong, a piece of ground.		dsh:shard_1:L53348
+entry_patch	婁會|0|sense|0	h	婁會	湊會		ocr3b:婁→湊(ceu5)，湊會結社
+entry_patch	婚姻不明|0|sense|0	g	fun yin put mìn, tshiáng mùn m. nyîn, if there are difficulties about the marriage, ask the go-between.	請問媒人, tshiáng mùn m. nyîn, if there are difficulties about the marriage, ask the go-between.		dsh:shard_1:L33650
+entry_patch	婚姻不明|0|sense|0	r	請問|人	fun yin put mìn		dsh:shard_1:L33650
+entry_patch	婢|0|ex|1	h	女婢	婢女		ocr3b:女婢倒置，改婢女
+entry_patch	媒|0|ex|4	g	fun yin put mìn, tshiáng mùn m. nyîn, if there are difficulties about the marriage, ask the go-between.	請問媒人, tshiáng mùn m. nyîn, if there are difficulties about the marriage, ask the go-between.		dsh:shard_1:L33650
+entry_patch	媒|0|ex|4	r	請問|人	fun yin put mìn		dsh:shard_1:L33650
+entry_patch	嫦|0|sense|0	g	The woman who stole the drug of immortality, and fleeing to the moon, was changed into a frog. (丨娥, s. ngô).	The woman who stole the drug of immortality, and fleeing to the moon, was changed into a frog. (嫦娥, s. ngô).		dsh:shard_1:L48163
+entry_patch	字|0|ex|1	h	入字	八字		ocr3b:入→八(bad7, 八字)
+entry_patch	孤歲|0|sense|0	h	孤歲	孤寂		ocr3b:歲→寂(cib7)，孤寂lo ely
+entry_patch	宣|0|ex|3	h	宣誌	宣講		ocr3b:誌→講(go g3)，宣講p omulga e
+entry_patch	宣誌|0|sense|0	h	宣誌	宣講		ocr3b:誌→講(go g3)，宣講p omulga e
+entry_patch	察|1|ex|4	h	察者	察看		ocr3b:者→看(ka 3)，察看i ves iga e
+entry_patch	察者|0|sense|0	h	察者	察看		ocr3b:者→看(ka 3)，察看i ves iga e
+entry_patch	寧|0|ex|3	h	寧可死不肯過	寧可死不背道		ocr3b:肯過→背道(boi5  o5,  eca )
+entry_patch	審羸|0|sense|0	h	審羸	審贏		ocr3b:羸→贏(ia g2, gai  case)
+entry_patch	寬赦|0|sense|0	g	丨 宥, s. yù, to forgive, pardon, to act leniently to.	to forgive, pardon, to act leniently to.		dsh:shard_1:L46196
+entry_patch	寺|0|ex|0	h	寺入食齋	入寺食齋		ocr3b:寺入→入寺( gib8 su5)
+entry_patch	寺入食齋|0|sense|0	h	寺入食齋	入寺食齋		ocr3b:寺入→入寺( gib8 su5)
+entry_patch	尌|0|sense|0	g	do.	Same as the last.		dsh:shard_1:L48492
+entry_patch	小|0|ex|2	g	younger brother. |.	younger brother.		dsh:shard_1:L49391
+entry_patch	小弟|0|sense|0	g	younger brother. |.	younger brother.		dsh:shard_1:L49391
+entry_patch	小微末箇|0|sense|0	h	小微末箇	小微末節		ocr3b:箇→節(zied7, 末節)
+entry_patch	尠|0|ex|0	h	尠少	尠好		ocr3b:少→好(hau3, ve y good)
+entry_patch	尠少|0|sense|0	h	尠少	尠好		ocr3b:少→好(hau3, ve y good)
+entry_patch	尾|1|ex|4	g	收 |, shu m., 跟 |, ken m., and nam m., finally, at last.	收尾, shu m., 跟尾, ken m., and nam m., finally, at last.		dsh:shard_1:L33951
+entry_patch	局肚|0|sense|0	h	局肚	屙肚		ocr3b:局→屙(o1, 屙肚)
+entry_patch	屁|0|ex|0	g	打丨, tá p., and fòng p., do.	打屁, tá p., and fòng p., to break wind.		dsh:shard_1:L42189
+entry_patch	屋|0|ex|1	h	一問屋	一間屋		ocr3b:問→間(ga 1, 一間房)
+entry_patch	屏|1|ex|0	g	a	a door-screen.		dsh:shard_1:L43314
+entry_patch	屏門|0|sense|0	g	a	a door-screen.		dsh:shard_1:L43314
+entry_patch	屐釘噤大|0|sense|0	h	屐釘噤大	屐釘咁大		ocr3b:噤→咁(ga 1, 咁大)
+entry_patch	屙屁|0|sense|0	g	打丨, tá p., and fòng p., do.	打屁, tá p., and fòng p., to break wind.		dsh:shard_1:L42189
+entry_patch	屙砂痲|0|sense|0	h	屙砂痲	屙砂淋		ocr3b:痲→淋(lim3, 砂淋)
+entry_patch	山寵|0|sense|0	h	山寵	山窿		ocr3b:寵→窿，山窿即山洞
+entry_patch	峽|0|ex|1	h	氷峽	水峽		ocr3b:氷→水，音shui合
+entry_patch	嵩|0|sense|0	g	The highest of the Five Mountains | 山. Also read Sung and Tshung. It is situated in Honan. Eminent. Lofty.	The highest of the Five Mountains 嵩山. Also read Sung and Tshung. It is situated in Honan. Eminent. Lofty.		dsh:shard_1:L50924
+entry_patch	巡|0|ex|0	g	to patrol, as a watchman; 丨撫, s. vú, the Governor of a Province.	to patrol, as a watchman; 巡撫, s. vú, the Governor of a Province.		dsh:shard_1:L51591
+entry_patch	巡更|1|sense|0	g	to patrol, as a watchman; 丨撫, s. vú, the Governor of a Province.	to patrol, as a watchman; 巡撫, s. vú, the Governor of a Province.		dsh:shard_1:L51591
+entry_patch	工貫|0|sense|0	h	工貫	工資		ocr3b:貫→資，工資即wages
+entry_patch	左啗右穆|0|sense|0	h	左啗右穆	左昭右穆		ocr3b:啗→昭，宗廟左昭右穆
+entry_patch	差|1|ex|0	h	錯差	差錯		ocr3b:錯差倒文，音義作差錯
+entry_patch	差|1|ex|1	h	誤差	差誤		ocr3b:誤差倒文，音序作差誤
+entry_patch	差|1|ex|3	h	矣差	差矣		ocr3b:矣差倒文，義即差矣
+entry_patch	席筵|0|sense|0	h	席筵	筵席		ocr3b:席筵倒文，音義作筵席
+entry_patch	干|0|ex|5	h	無和干	無相干		ocr3b:和→相，固定詞無相干
+entry_patch	幼|0|ex|3	h	幼子	幼孩		ocr3b:子→孩(hai2, li le child e )
+entry_patch	幼子|0|sense|0	h	幼子	幼孩		ocr3b:子→孩(hai2, li le child e )
+entry_patch	幼細|0|sense|0	g	丨微, s. mì, fine, delicate.	細微, s. mì, fine, delicate.		dsh:shard_1:L45825
+entry_patch	序|0|ex|0	h	序次	次序		ocr3b:序次→次序， shù sì對次序
+entry_patch	序|0|ex|3	h	序書	書序		ocr3b:序書→書序，shu sì對書序
+entry_patch	序書|0|sense|0	h	序書	書序		ocr3b:序書→書序，shu sì對書序
+entry_patch	序次|0|sense|0	h	序次	次序		ocr3b:序次→次序， shù sì對次序
+entry_patch	廚房|1|sense|0	g	a kitchen: 大廚 丨, thài chhû f., mandarin's cook.	a kitchen: 大廚房, thài chhû f., mandarin's cook.		dsh:shard_1:L7944
+entry_patch	彈|1|ex|2	h	銼彈子	鉎彈子		ocr3b:銼→鉎(sa g1, 鐵質)
+entry_patch	彎|0|ex|5	h	唔噌撑船嫌溪彎	唔噲撑船嫌溪彎		ocr3b:噌→噲(voi5, ca )
+entry_patch	得|0|ex|3	h	兩得福唔倒	你得福唔倒		ocr3b:兩→你( gi5, you)
+entry_patch	得恩|0|sense|0	g	領 丨, liang e., and 沾	領恩, liang e., and 沾恩, cham e., receive grace or favour.		dsh:shard_1:L5804
+entry_patch	微風雨細|0|sense|0	h	微風雨細	微風細雨		ocr3b:雨細→細雨(sè yi, fi e  ai )
+entry_patch	心願|0|sense|0	g	情 |, tshìn n., and kam n., to be willing.	情願, tshìn n., and kam n., to be willing.		dsh:shard_1:L38126
+entry_patch	必送|0|sense|0	h	必送	心送		ocr3b:必→心(sim1)，心送合英文
+entry_patch	志|0|ex|0	g	心 丨, will, purpose.	心志, will, purpose.		dsh:shard_1:L1605
+entry_patch	志意|0|sense|0	g	心 丨, will, purpose.	心志, will, purpose.		dsh:shard_1:L1605
+entry_patch	忘恩負義|0|sense|0	g	and 忘 丨	and 忘恩背義, mǒng e. phòi nyì, ungrateful and reprobate.		dsh:shard_1:L5800
+entry_patch	忽輕|0|sense|0	h	忽輕	輕忽		ocr3b:詞序倒，音義皆作輕忽
+entry_patch	怒|0|ex|5	h	惡怒	忿怒		ocr3b:惡→忿(fu 3)，忿怒合義
+entry_patch	恩|0|ex|1	g	丨澤, e. tshét, 丨慈, e. tshú, do.	恩澤, e. tshét, 恩慈, e. tshú, grace, kindness.		dsh:shard_1:L5794
+entry_patch	恩惠|0|sense|0	g	丨澤, e. tshét, 丨慈, e. tshú, do.	恩澤, e. tshét, 恩慈, e. tshú, grace, kindness.		dsh:shard_1:L5794
+entry_patch	恩鵡|0|sense|0	h	恩鵡	恩哥		ocr3b:鵡→哥(go1)，鸚哥即鸚鵡
+entry_patch	惡怒|0|sense|0	h	惡怒	忿怒		ocr3b:惡→忿(fu 3)，忿怒合義
+entry_patch	戇|0|ex|0	h	耐咁戇	你咁戇		ocr3b:耐→你( gi2, 你咁戇)
+entry_patch	我記唔得|0|sense|0	h	我記唔得	我唔記得		ocr3b:記唔→唔記(音 m gi5)
+entry_patch	我記唔得|1|sense|0	h	我記唔得	我唔記得		ocr3b:記唔→唔記(音 m gi5)
+entry_patch	戚|0|ex|3	h	攪果親戚	攪累親戚		ocr3b:果→累(lui5, 攪累)
+entry_patch	房|0|ex|0	g	a house: 樓 丨 屋舍, lêu f. vuk shà, houses.	a house: 樓房屋舍, lêu f. vuk shà, houses.		dsh:shard_1:L7924
+entry_patch	房|0|ex|3	g	to cohabit: 行 丨, hâng f., have marital inter-course.	to cohabit: 行房, hâng f., have marital inter-course.		dsh:shard_1:L7930
+entry_patch	房|0|ex|4	g	a study: 寫字 丨, siá sù f., a study.	a study: 寫字房, siá sù f., a study.		dsh:shard_1:L7932
+entry_patch	房屋|0|sense|0	g	a house: 樓 丨 屋舍, lêu f. vuk shà, houses.	a house: 樓房屋舍, lêu f. vuk shà, houses.		dsh:shard_1:L7924
+entry_patch	房族|0|sense|0	g	kindred: 大 丨, thài f., the family of the eldest son.	kindred: 大房, thài f., the family of the eldest son.		dsh:shard_1:L7966
+entry_patch	手瘍脚跛|0|sense|0	h	手瘍脚跛	手瘸脚跛		ocr3b:瘍→瘸(kio2, 手瘸腳跛)
+entry_patch	手胯|0|sense|0	h	手胯	手㬹		ocr3b:胯→㬹(za g1, 手腕)
+entry_patch	手舞足踏|0|sense|0	h	手舞足踏	手舞足蹈		ocr3b:踏→蹈( hau, 手舞足蹈)
+entry_patch	手頭髮|0|sense|0	h	手頭髮	手頭鬆		ocr3b:髮→鬆(su g1, 手頭寬裕)
+entry_patch	扎|0|ex|0	h	扎脈	口脈		ocr3b:扎→口(keu1, 中醫口脈)
+entry_patch	扎脈|0|sense|0	h	扎脈	口脈		ocr3b:扎→口(keu1, 中醫口脈)
+entry_patch	扯東籬|0|sense|0	g	chhá tung lî, pú si p., to rob Peter to pay Paul.	補西壁, pú si p., to rob Peter to pay Paul.		dsh:shard_1:L42255
+entry_patch	扯東籬|0|sense|0	r	補西丨	chhá tung lî		dsh:shard_1:L42255
+entry_patch	折|0|ex|5	g	and khèu c., 扣 |, discount.	扣折, discount.		dsh:shard_1:L1234
+entry_patch	折|0|ex|5	r	chet kheù	chet kheù and khèu chet		dsh:shard_1:L1234
+entry_patch	折扣|0|sense|0	g	and khèu c., 扣 |, discount.	扣折, discount.		dsh:shard_1:L1234
+entry_patch	折扣|0|sense|0	r	chet kheù	chet kheù and khèu chet		dsh:shard_1:L1234
+entry_patch	拈|0|ex|0	h	拈起來	拑住		ocr3b:拑音kiam2，握持義
+entry_patch	拈|0|ex|1	h	拈出來	拑人過河		ocr3b:拑音kiam2合原注
+entry_patch	拈|0|ex|2	h	拈指	老蟹拑		ocr3b:蟹拑音kiam2，拑爪義
+entry_patch	拈|0|ex|3	h	拈閣	拑菜食		ocr3b:拑菜音kiam2，夾取義
+entry_patch	拈|0|ex|4	h	拈香	拑曲人家		ocr3b:拑音kiam2，曲枉義
+entry_patch	拈|0|ex|5	h	拈得爾起放得爾落	拑出來		ocr3b:拑音kiam2，夾出義
+entry_patch	拈閣|0|sense|0	h	拈閣	拈鬮		ocr3b:拈鬮抽籤，鬮音keu
+entry_patch	拗手翟|0|sense|0	h	拗手翟	拗手霸		ocr3b:拗手霸音ba5，角力義
+entry_patch	拘斷|0|sense|0	h	拘斷	拗斷		ocr3b:拗音au3，拗斷義
+entry_patch	招|0|ex|1	g	also, | 兵買馬, c. pin mai ma, raise troops.	also, 招兵買馬, c. pin mai ma, raise troops.		dsh:shard_1:L901
+entry_patch	招兵|0|sense|0	g	also, | 兵買馬, c. pin mai ma, raise troops.	also, 招兵買馬, c. pin mai ma, raise troops.		dsh:shard_1:L901
+entry_patch	拜北關|0|sense|0	h	拜北關	拜北闕		ocr3b:北闕音ked7，宮闕義
+entry_patch	拾|0|ex|0	h	拾衫	晾衫		ocr3b:晾音la g2，晾衣義
+entry_patch	拾|0|ex|1	h	拾燥	晾燥		ocr3b:晾音la g2，掛乾義
+entry_patch	拾燥|0|sense|0	h	拾燥	晾燥		ocr3b:晾音la g2，掛乾義
+entry_patch	拾衫|0|sense|0	h	拾衫	晾衫		ocr3b:晾音la g2，晾衣義
+entry_patch	挑埵|0|sense|0	h	挑埵	挑壢		ocr3b:埵→壢(lag7,坑溝)
+entry_patch	挖|1|ex|0	h	挖竄	挖窟		ocr3b:竄→窟(fud7,洞窟)
+entry_patch	挖竄|0|sense|0	h	挖竄	挖窟		ocr3b:竄→窟(fud7,洞窟)
+entry_patch	捱|0|ex|0	h	捱起來	撬起來		ocr3b:捱→撬(kiau5,撬開)
+entry_patch	捱|0|ex|1	h	捱開	撬開		ocr3b:捱→撬(kiau5,撬開)
+entry_patch	捱|0|ex|2	h	捱石	撬石		ocr3b:撬石(kiau，槓桿撬石)
+entry_patch	捱|0|ex|3	h	捱脱佢	撬脱佢		ocr3b:撬脱(kiau，b eak off)
+entry_patch	捱石|0|sense|0	h	捱石	撬石		ocr3b:撬石(kiau，槓桿撬石)
+entry_patch	捱脱佢|0|sense|0	h	捱脱佢	撬脱佢		ocr3b:撬脱(kiau，b eak off)
+entry_patch	捱起來|0|sense|0	h	捱起來	撬起來		ocr3b:捱→撬(kiau5,撬開)
+entry_patch	捱開|0|sense|0	h	捱開	撬開		ocr3b:捱→撬(kiau5,撬開)
+entry_patch	接|0|ex|0	h	收接	接收		ocr3b:倒文，應接收( siap shiu)
+entry_patch	搽|1|ex|4	h	搽鳥面	搽烏面		ocr3b:鳥→烏(vu1)塗黑
+entry_patch	搽鳥面|0|sense|0	h	搽鳥面	搽烏面		ocr3b:鳥→烏(vu1)塗黑
+entry_patch	撏心肝|0|sense|0	h	撏心肝	扯心肝		ocr3b:撏→扯(cha1)撕裂
+entry_patch	撐|3|ex|3	h	極撐	椏撐		ocr3b:極→椏(a1)叉枝支撐
+entry_patch	播種|0|sense|0	g	撒 丨, sot c., 散 丨, sàn c.	撒種, sot c., 散種, sàn c. vè (vài) c., yè c., to sow seed.		dsh:shard_1:L5428
+entry_patch	擒|0|ex|0	g	| 捉, k. tsok (tsuk), to arrest, seize.	擒捉, k. tsok (tsuk), to arrest, seize.		dsh:shard_1:L20718
+entry_patch	擒拿|0|sense|0	g	| 捉, k. tsok (tsuk), to arrest, seize.	擒捉, k. tsok (tsuk), to arrest, seize.		dsh:shard_1:L20718
+entry_patch	攪果親戚|0|sense|0	h	攪果親戚	攪累親戚		ocr3b:果→累(lui5, 攪累)
+entry_patch	攫|3|ex|0	h	攫落水	捒落水		ocr3b:攫→捒(su g3)推
+entry_patch	攫|3|ex|1	h	攫走	捒走		ocr3b:攫→捒(su g3)推
+entry_patch	攫|3|ex|2	h	攫門	捒門		ocr3b:攫→捒(su g3)推
+entry_patch	攫|3|ex|3	h	攫唔動	捒唔動		ocr3b:攫→捒(su g3)推
+entry_patch	攫唔動|0|sense|0	h	攫唔動	捒唔動		ocr3b:攫→捒(su g3)推
+entry_patch	攫落水|0|sense|0	h	攫落水	捒落水		ocr3b:攫→捒(su g3)推
+entry_patch	攫走|0|sense|0	h	攫走	捒走		ocr3b:攫→捒(su g3)推
+entry_patch	攫門|0|sense|0	h	攫門	捒門		ocr3b:攫→捒(su g3)推
+entry_patch	攬|1|ex|0	h	攬破	擸破		ocr3b:攬→擸(liab8)撕破
+entry_patch	攬|1|ex|1	h	攬雜	擸雜		ocr3b:攬→擸(liab8)混雜
+entry_patch	攬破|0|sense|0	h	攬破	擸破		ocr3b:攬→擸(liab8)撕破
+entry_patch	攬腳|0|sense|0	h	攬腳	摟腳		ocr3b:攬→摟(leu1)，摟腳=絆倒
+entry_patch	攬雜|0|sense|0	h	攬雜	擸雜		ocr3b:攬→擸(liab8)混雜
+entry_patch	收接|0|sense|0	h	收接	接收		ocr3b:倒文，應接收( siap shiu)
+entry_patch	放虎同山|0|sense|0	h	放虎同山	放虎回山		ocr3b:同→回(fui5)， e u   o hills
+entry_patch	教|1|ex|3	h	教土	教士		ocr3b:土→士(su5)形近， eache 
+entry_patch	教土|0|sense|0	h	教土	教士		ocr3b:土→士(su5)形近， eache 
+entry_patch	敬重|0|sense|0	g	尊丨, tsun c., to respect.	尊重, tsun c., to respect.		dsh:shard_1:L5650
+entry_patch	斗|0|ex|4	h	渾斗	戽斗		ocr3b:渾→戽(fu5)，戽斗=汲水器
+entry_patch	斷|0|ex|0	h	斷斷	斲斷		ocr3b:斷→斲(dog7)，砍斷
+entry_patch	斷|0|ex|1	h	斷做兩節	斲做兩節		ocr3b:斷→斲(dog7)，砍作兩段
+entry_patch	斷|0|ex|2	h	斷菜	斲菜		ocr3b:斷→斲(dog7)，剁菜
+entry_patch	斷|0|ex|3	h	斷肉圓	斲肉圓		ocr3b:斷→斲(dog7)，剁肉圓
+entry_patch	斷|2|ex|0	h	拘斷	拗斷		ocr3b:拗音au3，拗斷義
+entry_patch	斷做兩節|0|sense|0	h	斷做兩節	斲做兩節		ocr3b:斷→斲(dog7)，砍作兩段
+entry_patch	斷斷|0|sense|0	h	斷斷	斲斷		ocr3b:斷→斲(dog7)，砍斷
+entry_patch	斷肉圓|0|sense|0	h	斷肉圓	斲肉圓		ocr3b:斷→斲(dog7)，剁肉圓
+entry_patch	斷菜|0|sense|0	h	斷菜	斲菜		ocr3b:斷→斲(dog7)，剁菜
+entry_patch	旬|0|ex|0	g	a month has three decades; 上丨, shòng (tshū) s., 中丨, chung s., 下丨, hà s., first, second, third decades.	a month has three decades; 上旬, shòng (tshū) s., 中旬, chung s., 下旬, hà s., first, second, third decades.		dsh:shard_1:L51587
+entry_patch	明燠|0|sense|0	h	明燠	明煥		ocr3b:燠→煥(fo 5,訓光彩)
+entry_patch	時|0|ex|4	h	曹時	暫時		ocr3b:曹→暫(ciam,暫時)
+entry_patch	書房|0|sense|0	g	a study: 寫字 丨, siá sù f., a study.	a study: 寫字房, siá sù f., a study.		dsh:shard_1:L7932
+entry_patch	曹時|0|sense|0	h	曹時	暫時		ocr3b:曹→暫(ciam,暫時)
+entry_patch	會|0|ex|4	g	and sam tiám f., also, 天地丨, thien thì f., the Triad Society. Dates from reign of Yung-ching (1723-1736).	and sam tiám f., also, 天地會, thien thì f., the Triad Society. Dates from reign of Yung-ching (1723-1736).		dsh:shard_1:L9500
+entry_patch	月|0|ex|3	h	月圓圓	月團圓		ocr3b:前圓→團( hô ,月團圓)
+entry_patch	月圓圓|0|sense|0	h	月圓圓	月團圓		ocr3b:前圓→團( hô ,月團圓)
+entry_patch	月有三旬|0|sense|0	g	a month has three decades; 上丨, shòng (tshū) s., 中丨, chung s., 下丨, hà s., first, second, third decades.	a month has three decades; 上旬, shòng (tshū) s., 中旬, chung s., 下旬, hà s., first, second, third decades.		dsh:shard_1:L51587
+entry_patch	有一有終|0|sense|0	h	有一有終	有始有終		ocr3b:一→始(chhí,有始有終)
+entry_patch	有雙步尺|0|sense|0	h	有雙步尺	有隻步尺		ocr3b:雙→隻(zhag7,有隻步尺)
+entry_patch	朝霞暮雨|0|sense|0	g	chau h. mù yí, mù h. tshiét yí, red clouds in the morning betoken rain in the evening; if in the evening, no rain.	暮霞絕雨, mù h. tshiét yí, red clouds in the morning betoken rain in the evening; if in the evening, no rain.		dsh:shard_1:L10756
+entry_patch	朝霞暮雨|0|sense|0	r	暮丨絕雨	chau hâ mù yí		dsh:shard_1:L10756
+entry_patch	木|0|ex|5	h	木生	生木		ocr3b:木生→生木(sa g muk)
+entry_patch	木生|0|sense|0	h	木生	生木		ocr3b:木生→生木(sa g muk)
+entry_patch	杉|1|ex|1	h	鋤峯種杉	鋤輋種杉		ocr3b:峯→輋(cia2, upla d field)
+entry_patch	松|0|ex|4	h	節松	松節		ocr3b:節松→松節(ciu g zied)
+entry_patch	柄|0|ex|1	h	門柄刀	鬥柄刀		ocr3b:門→鬥(deu5, fi  ha dle)
+entry_patch	柑|0|ex|3	g	雪 |, siet k., and hói fùng, are various kinds of tight-skin oranges.	雪柑, siet k., and hói fùng, are various kinds of tight-skin oranges.		dsh:shard_1:L15173
+entry_patch	查|1|ex|3	h	查逕	查巡		ocr3b:逕→巡(su , exami e)
+entry_patch	查究|0|sense|0	g	| 察, k. tshat, do.	究察, k. tshat, to investigate.		dsh:shard_1:L21717
+entry_patch	查逕|0|sense|0	h	查逕	查巡		ocr3b:逕→巡(su , exami e)
+entry_patch	柱|0|ex|4	h	不柱	柱墩		ocr3b:柱墩(chu1 du 3)柱基
+entry_patch	梁棃|0|sense|0	h	梁棃	沙棃		ocr3b:梁→沙(sa1, 沙梨)
+entry_patch	棃|0|ex|0	h	梁棃	沙棃		ocr3b:梁→沙(sa1, 沙梨)
+entry_patch	棺|1|ex|4	r	kwon kiáu (or 運丨, yùn) kwon	kwon kiáu (or yùn kwon)		dsh:shard_1:L26060
+entry_patch	植|0|ex|0	h	女植	女貞		ocr3b:植→貞，女貞樹義合
+entry_patch	植|0|ex|1	h	女植子	女貞子		ocr3b:植→貞，女貞子義合
+entry_patch	極撐|0|sense|0	h	極撐	椏撐		ocr3b:極→椏(a1)叉枝支撐
+entry_patch	榫|0|ex|3	h	講話閉榫頭唔倒	講話鬥榫頭唔倒		ocr3b:閉→鬥(deu5, 鬥榫契合)
+entry_patch	樂|1|ex|1	h	愛爾樂條件	愛爾樂那件		ocr3b:條→那( ai5，哪件)
+entry_patch	樆|0|ex|0	h	樆膏	黐膏		ocr3b:樆→黐(chi3，鳥膠)
+entry_patch	樆|0|ex|1	h	樆鵰	黐鳥		ocr3b:樆→黐，鵰→鳥( giau1)
+entry_patch	樆膏|0|sense|0	h	樆膏	黐膏		ocr3b:樆→黐(chi3，鳥膠)
+entry_patch	樆鵰|0|sense|0	h	樆鵰	黐鳥		ocr3b:樆→黐，鵰→鳥( giau1)
+entry_patch	樹|0|ex|1	h	一條樹	一頭樹		ocr3b:條→頭( eu2, 量詞)
+entry_patch	橋|1|ex|3	h	橋不	橋墩		ocr3b:不→墩(du 3，橋墩)
+entry_patch	橋不|0|sense|0	h	橋不	橋墩		ocr3b:不→墩(du 3，橋墩)
+entry_patch	機器|0|sense|0	g	an engine: 瓦 丨, ngá h., earthenware.	an engine: 瓦器, ngá h., earthenware.		dsh:shard_1:L12560
+entry_patch	橢檸|0|sense|0	h	橢檸	檸檬		ocr3b:改爲檸檬( e 2 mu g5，檸檬)
+entry_patch	檄|0|ex|0	h	檄丈	檄文		ocr3b:丈→文(vu 5，檄文)
+entry_patch	檄丈|0|sense|0	h	檄丈	檄文		ocr3b:丈→文(vu 5，檄文)
+entry_patch	檸|0|ex|0	h	檸菓	檬菓		ocr3b:檸→檬(mu g5，芒果)
+entry_patch	檸|0|ex|1	h	橢檸	檸檬		ocr3b:改爲檸檬( e 2 mu g5，檸檬)
+entry_patch	檸菓|0|sense|0	h	檸菓	檬菓		ocr3b:檸→檬(mu g5，芒果)
+entry_patch	欏|0|ex|5	h	田欏唔知君裡皺	田欏唔知督裡皺		ocr3b:君→督(dug7，底/臀)
+entry_patch	歡燭燈火|0|sense|0	h	歡燭燈火	噴烏燈火		ocr3b:歡→噴，燭→烏，吹滅燈火
+entry_patch	正房|1|sense|0	g	the middle part of a Chinese house, facing the south. Also, the one legal wife. 徧 丨, phien f., a concubine.	the middle part of a Chinese house, facing the south. Also, the one legal wife. 徧房, phien f., a concubine.		dsh:shard_1:L7956
+entry_patch	殘花|0|sense|0	h	殘花	花殘		ocr3b:殘花倒置，應爲花殘(fa1 ca 2)
+entry_patch	氣稟|0|sense|0	g	natu-	natural endowment; disposition.		dsh:shard_1:L43114
+entry_patch	氷峽|0|sense|0	h	氷峽	水峽		ocr3b:氷→水，音shui合
+entry_patch	汗盜|0|sense|0	h	汗盜	盜汗		ocr3b:音序倒置，夜汗即盜汗
+entry_patch	汜|0|ex|0	h	汜濫	氾濫		ocr3b:汜→氾，形近音fam5義合
+entry_patch	汜|0|ex|1	h	汜濫於天下	氾濫於天下		ocr3b:汜→氾，形近音fam5義合
+entry_patch	汜|0|ex|2	h	汜汜濫濫	氾氾濫濫		ocr3b:二汜→氾，形近音fam5
+entry_patch	汜汜濫濫|0|sense|0	h	汜汜濫濫	氾氾濫濫		ocr3b:二汜→氾，形近音fam5
+entry_patch	汜濫|0|sense|0	h	汜濫	氾濫		ocr3b:汜→氾，形近音fam5義合
+entry_patch	泔|0|ex|0	g	米 | 水, mí k. shúi, do.	米泔水, mí k. shúi, Water in which rice has been boiled.		dsh:shard_1:L15180
+entry_patch	泔汁|0|sense|0	g	米 | 水, mí k. shúi, do.	米泔水, mí k. shúi, Water in which rice has been boiled.		dsh:shard_1:L15180
+entry_patch	波|0|ex|2	h	奔波碌勞	奔波勞碌		ocr3b:碌勞倒置，改勞碌
+entry_patch	洗身房|0|sense|0	g	bathroom: 馬 丨, ma f., a stable.	bathroom: 馬房, ma f., a stable.		dsh:shard_1:L7950
+entry_patch	洲|0|ex|3	g	yit c. khiâu, lióng c. khiâu, one, two sections of a wooden bridge. In some places Thu is used. For stone bridges Tsien or Tsiet is used.	兩洲橋, lióng c. khiâu, one, two sections of a wooden bridge. In some places Thu is used. For stone bridges Tsien or Tsiet is used.		dsh:shard_1:L2949
+entry_patch	洲|0|ex|3	h	—洲橋	一洲橋		dsh:shard_1:L2949
+entry_patch	洲|0|ex|3	r	兩 | 橋	yit chiu khiâu		dsh:shard_1:L2949
+entry_patch	洵浡|0|sense|0	h	洵浡	洶浡		ocr3b:洵→洶，形近音hiu g1
+entry_patch	流|0|ex|0	h	一入流出	流入流出		ocr3b:一→流(liu2, 流入流出)
+entry_patch	浡|0|ex|0	h	洵浡	洶浡		ocr3b:洵→洶，形近音hiu g1
+entry_patch	涸|0|ex|0	h	涸在倒箇	涸倒在箇		ocr3b:在倒音位互換，倒dau3在cai5
+entry_patch	涸乾|0|sense|0	h	涸乾	旱乾		ocr3b:涸→旱(ho 1)，旱乾義
+entry_patch	涸在倒箇|0|sense|0	h	涸在倒箇	涸倒在箇		ocr3b:在倒音位互換，倒dau3在cai5
+entry_patch	渾斗|0|sense|0	h	渾斗	戽斗		ocr3b:渾→戽(fu5)，戽斗=汲水器
+entry_patch	湯|0|ex|1	h	熟湯	熱湯		ocr3b:熟→熱( gied8, ho  soup)
+entry_patch	滷|0|ex|3	h	藍滷	鹽滷		ocr3b:鹽滷(iam,lu)製豆腐滷
+entry_patch	滿早|0|sense|0	h	滿早	清早		ocr3b:清早( shi )即很早
+entry_patch	漢紀|0|sense|0	h	漢紀	蜀漢		ocr3b:蜀漢(chuk ho )即季漢
+entry_patch	潤|0|ex|2	h	濕潤	潤濕		ocr3b:潤濕(iu 5 shib7)即使濕
+entry_patch	濕潤|0|sense|0	h	濕潤	潤濕		ocr3b:潤濕(iu 5 shib7)即使濕
+entry_patch	火|0|ex|1	g	燒丨, shau f., 熾丨, chhók f., do.	燒火, shau f., 熾火, chhók f., to light a fire.		dsh:shard_1:L7360
+entry_patch	炭|0|ex|5	h	熟火炭	熱火炭		ocr3b:熱( gied8)火炭即燃炭
+entry_patch	烏哥|0|sense|0	g	vu k. liû k., loafers, hangers-on.	流哥, liû k., loafers, hangers-on.		dsh:shard_1:L22672
+entry_patch	烏哥|0|sense|0	r	流 |	vu ko		dsh:shard_1:L22672
+entry_patch	烝一飯飯|0|sense|0	h	烝一飯飯	烝一甑飯		ocr3b:甑(ze 5)為蒸飯器
+entry_patch	烝人飯|0|sense|0	h	烝人飯	烝人甑		ocr3b:甑(ze 5)即蒸人器
+entry_patch	烝湯|0|sense|0	h	烝湯	煲湯		ocr3b:煲湯(pau  ho g)即做湯
+entry_patch	無和干|0|sense|0	h	無和干	無相干		ocr3b:和→相，固定詞無相干
+entry_patch	無鑽好鑽|0|sense|0	h	無鑽好鑽	無罅好鑽		ocr3b:鑽→罅(la5,隙；無隙可鑽)
+entry_patch	煮熟|1|sense|0	g	煲丨, pau s., and sáp s., various ways of cooking.	煲熟, pau s., and sáp s., various ways of cooking.		dsh:shard_1:L48650
+entry_patch	熟|0|ex|3	g	煲丨, pau s., and sáp s., various ways of cooking.	煲熟, pau s., and sáp s., various ways of cooking.		dsh:shard_1:L48650
+entry_patch	熟湯|0|sense|0	h	熟湯	熱湯		ocr3b:熟→熱( gied8, ho  soup)
+entry_patch	熟火炭|0|sense|0	h	熟火炭	熱火炭		ocr3b:熱( gied8)火炭即燃炭
+entry_patch	燈|0|ex|2	h	燈盞不	燈盞墩		ocr3b:不→墩(du 3,燈座)
+entry_patch	燈盞不|0|sense|0	h	燈盞不	燈盞墩		ocr3b:不→墩(du 3,燈座)
+entry_patch	燒熟退哩|0|sense|0	h	燒熟退哩	燒熱退哩		ocr3b:熟→熱( gied8, 退燒)
+entry_patch	燠|0|ex|0	h	燠彩	煥彩		ocr3b:燠→煥(fo 5, 光彩)
+entry_patch	燠|0|ex|1	h	明燠	明煥		ocr3b:燠→煥(fo 5,訓光彩)
+entry_patch	燠|0|ex|2	h	燠然一新	煥然一新		ocr3b:燠→煥(fo 5, 煥然一新)
+entry_patch	燠彩|0|sense|0	h	燠彩	煥彩		ocr3b:燠→煥(fo 5, 光彩)
+entry_patch	燠然一新|0|sense|0	h	燠然一新	煥然一新		ocr3b:燠→煥(fo 5, 煥然一新)
+entry_patch	燧|0|ex|0	h	燧人民	燧人氏		ocr3b:民→氏(shi5, 燧人氏)
+entry_patch	燧人民|0|sense|0	h	燧人民	燧人氏		ocr3b:民→氏(shi5, 燧人氏)
+entry_patch	牙|0|ex|0	g	teeth : 丨 門, n. mùn, front teeth.	teeth : 牙門, n. mùn, front teeth.		dsh:shard_1:L35213
+entry_patch	牙齒|1|sense|0	g	teeth : 丨 門, n. mùn, front teeth.	teeth : 牙門, n. mùn, front teeth.		dsh:shard_1:L35213
+entry_patch	狗獾|0|sense|0	g	the common badger, 海 丨, hói f., the beaver.	the common badger, 海獾, hói f., the beaver.		dsh:shard_1:L7680
+entry_patch	猪霓|0|sense|0	h	猪霓	猪兜		ocr3b:霓→兜( eu1)，猪兜即猪槽，兒旁形近
+entry_patch	獨陰不長|0|sense|0	h	獨陰不長	獨陽不長		ocr3b:陰→陽(yô g2)，成語孤陰獨陽，阝旁形近
+entry_patch	獵|0|ex|5	h	刷獵狗	㓾獵狗		ocr3b:㓾獵狗，殺獵犬
+entry_patch	獾|0|ex|0	g	the common badger, 海 丨, hói f., the beaver.	the common badger, 海獾, hói f., the beaver.		dsh:shard_1:L7680
+entry_patch	玩索|1|sense|0	g	to examine critically (as book.	to examine critically (as book).		dsh:shard_1:L51114
+entry_patch	琢|1|ex|0	h	刷琢	彫琢		ocr3b:彫琢，雕琢木材
+entry_patch	瓜仁|0|sense|0	g	| 子, k. tsú, and k. fút, melon seeds.	瓜子, k. tsú, and k. fút, melon seeds.		dsh:shard_1:L24806
+entry_patch	生出痘|0|sense|0	h	生出痘	牛出痘		ocr3b:生→牛( yu2)，牛出痘；形近
+entry_patch	由得但|0|sense|0	h	由得但	由得佢		ocr3b:但→佢(gi5,第三人稱)
+entry_patch	當|0|ex|1	h	當隸	當事		ocr3b:隸→事(su5,管理)
+entry_patch	當隸|0|sense|0	h	當隸	當事		ocr3b:隸→事(su5,管理)
+entry_patch	疋|0|ex|4	h	網疋	綢疋		ocr3b:網→綢(chhû,絲綢一疋)
+entry_patch	瘂|0|ex|1	g	丨老, and á láu, a dumb person.	瘂老, and á láu, a dumb person.		dsh:shard_1:L197
+entry_patch	瘂人|0|sense|0	g	丨老, and á láu, a dumb person.	瘂老, and á láu, a dumb person.		dsh:shard_1:L197
+entry_patch	瘋癆臟膈|0|sense|0	h	瘋癆臟膈	瘋癆臌膈		ocr3b:臟→臌(gu3,水腫)
+entry_patch	瘴|0|ex|0	h	發瘴猪	發猪瘴		ocr3b:瘴猪→猪瘴，音序吻合豬瘟
+entry_patch	癆|0|ex|3	h	瘋癆臟膈	瘋癆臌膈		ocr3b:臟→臌(gu3,水腫)
+entry_patch	發瘴猪|0|sense|0	h	發瘴猪	發猪瘴		ocr3b:瘴猪→猪瘴，音序吻合豬瘟
+entry_patch	白鶴|0|sense|0	g	the white egret. Also called 仙丨 Sien h.	the white egret. Also called 仙鶴 Sien h.		dsh:shard_2:L14026
+entry_patch	皮|0|ex|0	h	皮屬	皮膚		ocr3b:屬→膚(fu1,皮膚)
+entry_patch	皮屬|0|sense|0	h	皮屬	皮膚		ocr3b:屬→膚(fu1,皮膚)
+entry_patch	目珠腮腮|0|sense|0	h	目珠腮腮	目珠膇膇		ocr3b:腮→膇(zhui5,腫)
+entry_patch	相患病|0|sense|0	h	相患病	相思病		ocr3b:患→思(su1,相思病)
+entry_patch	眉子罌|0|sense|0	g	the temples; 肚||哩, tú a. a. li, a full stomach.	the temples; 肚罌罌哩, tú a. a. li, a full stomach.		dsh:shard_2:L381
+entry_patch	眞像伙|0|sense|0	h	眞像伙	眞家伙		ocr3b:像→家(ga1,家伙)
+entry_patch	眶|0|ex|1	h	目珠仁跌落眶	眼珠仁跌落眶		ocr3b:目→眼( ga 3,眼珠)
+entry_patch	睇係贏輸|0|sense|0	h	睇係贏輸	那儕贏輸		ocr3b:那儕=誰，贏輸義合
+entry_patch	睘|1|ex|5	h	蛙毛癬	蛀毛癬		ocr3b:蛙→蛀，形近音zhu5
+entry_patch	睡房|0|sense|0	g	a bedroom: 客 丨, khak f., guest chamber.	a bedroom: 客房, khak f., guest chamber.		dsh:shard_2:L7938
+entry_patch	瞎|0|ex|0	g	blind: | 目佬, h. muk láu, a blind man.	blind: 瞎目佬, h. muk láu, a blind man.		dsh:shard_2:L11554
+entry_patch	瞎目|0|sense|0	g	blind: | 目佬, h. muk láu, a blind man.	blind: 瞎目佬, h. muk láu, a blind man.		dsh:shard_2:L11554
+entry_patch	瞻|0|ex|2	h	瞻體	瞻禮		ocr3b:體→禮，瞻禮宗教節日
+entry_patch	瞻體|0|sense|0	h	瞻體	瞻禮		ocr3b:體→禮，瞻禮宗教節日
+entry_patch	矣差|0|sense|0	h	矣差	差矣		ocr3b:矣差倒文，義即差矣
+entry_patch	砂|0|ex|3	h	砂痲	砂淋		ocr3b:痲→淋，砂淋即尿石
+entry_patch	砂|0|ex|4	h	屙砂痲	屙砂淋		ocr3b:痲→淋(lim3, 砂淋)
+entry_patch	砂痲|0|sense|0	h	砂痲	砂淋		ocr3b:痲→淋，砂淋即尿石
+entry_patch	砍樹|1|sense|0	h	砍樹	斫樹		ocr3b:砍→斫，音zhog7義合
+entry_patch	砧|1|ex|0	g	an anvil. Also 丨不, t. tún, do.	an anvil. Also 砧不, t. tún, do.		dsh:shard_2:L59969
+entry_patch	破刨|0|sense|0	h	破刨	破剉		ocr3b:破剉，磨損義
+entry_patch	硇|0|sense|0	g	Impure sal-ammoniac. Known as 丨 砂 n. sa.	Impure sal-ammoniac. Known as 硇砂 n. sa.		dsh:shard_2:L34791
+entry_patch	神農皇帝|0|sense|0	g	the founder of agriculture (B. C.	the founder of agriculture (B. C. 2737-2697).		dsh:shard_2:L37153
+entry_patch	祥|0|ex|0	h	祥吉	吉祥		ocr3b:調序，吉祥音gid7 sio g2
+entry_patch	祥吉|0|sense|0	h	祥吉	吉祥		ocr3b:調序，吉祥音gid7 sio g2
+entry_patch	禾|0|ex|2	h	蓐禾	蒔禾		ocr3b:蓐→蒔，音shi5義插秧
+entry_patch	種|0|ex|2	g	撒 丨, sot c., 散 丨, sàn c.	撒種, sot c., 散種, sàn c. vè (vài) c., yè c., to sow seed.		dsh:shard_2:L5428
+entry_patch	穆|0|ex|3	h	左啗右穆	左昭右穆		ocr3b:啗→昭，宗廟左昭右穆
+entry_patch	究|0|ex|0	g	審 |, shím k., 追 |, chui k., to investigate.	審究, shím k., 追究, chui k., to investigate.		dsh:shard_2:L21717
+entry_patch	究|0|ex|1	g	| 察, k. tshat, do.	究察, k. tshat, to investigate.		dsh:shard_2:L21717
+entry_patch	空|0|ex|1	h	籠寵空空	籠籠空空		ocr3b:寵→籠(lu g3)
+entry_patch	穿|0|ex|5	g	d.	dig a hole through a wall (as thieves do).		dsh:shard_2:L3407
+entry_patch	穿牆挖壁|0|sense|0	g	d.	dig a hole through a wall (as thieves do).		dsh:shard_2:L3407
+entry_patch	窿|0|ex|4	g	lók l. ya si, chhut l. ya si, in or out of the hole it is death.	出窿亦死, chhut l. ya si, in or out of the hole it is death.		dsh:shard_2:L31528
+entry_patch	窿|0|ex|4	r	出 | 亦死	lók lung ya si		dsh:shard_2:L31528
+entry_patch	竟學竟噌|0|sense|0	h	竟學竟噌	竟學竟噲		ocr3b:噌→噲(voi5,會)
+entry_patch	竹簿|0|sense|0	h	竹簿	竹簰		ocr3b:簿→簰(pai5,竹筏)
+entry_patch	竺|0|sense|0	g	天 | 國; Thien c. kwet, India.	天竺國; Thien c. kwet, India.		dsh:shard_2:L5037
+entry_patch	第|0|ex|3	g	which number in order? (used of brothers.	which number in order? (used of brothers.)		dsh:shard_2:L54973
+entry_patch	第二次|0|sense|0	h	第二次	第二擺		ocr3b:次→擺(bai3)，次數義
+entry_patch	第幾|0|sense|0	g	which number in order? (used of brothers.	which number in order? (used of brothers.)		dsh:shard_2:L54973
+entry_patch	筆|0|ex|1	h	筆枝筆	一枝筆		ocr3b:筆→一(id7,一枝筆)
+entry_patch	筆枝筆|0|sense|0	h	筆枝筆	一枝筆		ocr3b:筆→一(id7,一枝筆)
+entry_patch	筵|0|ex|0	h	席筵	筵席		ocr3b:席筵倒文，音義作筵席
+entry_patch	箏|0|ex|0	g	an Aeolian harp (fixed to kites ; a kite.	an Aeolian harp (fixed to kites); a kite.		dsh:shard_2:L60044
+entry_patch	箱|0|ex|0	h	戲箱	筲箕		ocr3b:箱→筲(sau1,筲箕)
+entry_patch	箱|0|ex|1	h	火食箱	飯筲		ocr3b:箱→筲(sau1,飯筲)
+entry_patch	箸唔齊|0|sense|0	h	箸唔齊	等唔齊		ocr3b:箸→等(de 3, wai )
+entry_patch	節松|0|sense|0	h	節松	松節		ocr3b:節松→松節(ciu g zied)
+entry_patch	篋哩經過|0|sense|0	h	篋哩經過	該哩經過		ocr3b:篋→該(gai5,  ha )
+entry_patch	篙|0|ex|0	h	籮篙	籮䈪		ocr3b:篙→䈪(gag7, baske )
+entry_patch	篙|0|ex|2	h	籮篙耳	籮䈪耳		ocr3b:篙→䈪(gag7, baske )
+entry_patch	篷|0|ex|0	h	篷塊篷	一塊篷		ocr3b:篷→一(id7, o e piece)
+entry_patch	篷塊篷|0|sense|0	h	篷塊篷	一塊篷		ocr3b:篷→一(id7, o e piece)
+entry_patch	簆|0|sense|0	g	The healds of a loom, called 機丨, ki k.	The healds of a loom, called 機簆, ki k.		dsh:shard_2:L18272
+entry_patch	簾|0|ex|2	g	丨 外, l. ngòi, inside and outside the screen—private and public.	簾外, l. ngòi, inside and outside the screen—private and public.		dsh:shard_2:L29294
+entry_patch	簾內|0|sense|0	g	丨 外, l. ngòi, inside and outside the screen—private and public.	簾外, l. ngòi, inside and outside the screen—private and public.		dsh:shard_2:L29294
+entry_patch	簿|0|ex|0	h	竹簿	竹簰		ocr3b:簿→簰(pai5,竹筏)
+entry_patch	籠寵空空|0|sense|0	h	籠寵空空	籠籠空空		ocr3b:寵→籠(lu g3)
+entry_patch	籮篙|0|sense|0	h	籮篙	籮䈪		ocr3b:篙→䈪(gag7, baske )
+entry_patch	籮篙耳|0|sense|0	h	籮篙耳	籮䈪耳		ocr3b:篙→䈪(gag7, baske )
+entry_patch	粗傢屣伙|0|sense|0	h	粗傢屣伙	粗傢硬伙		ocr3b:屣→硬( ga g5, s u dy)
+entry_patch	粗黃鱔|0|sense|0	h	粗黃鱔	裝黃鱔		ocr3b:粗→裝(zo g1, ca ch eels)
+entry_patch	粘|0|ex|0	g	thài c.; 細|, sè c.; 黃殼|, vông khoh c.; 花羅|, fa lô c.; 糞湖|, pùn fû c. and yû c., 油|, different kinds of glutinous rice.	glutinous rice; 大粘, thài c.; 細粘, sè c.; 黃殼粘, vông khoh c.; 花羅粘, fa lô c.; 糞湖粘, pùn fû c. and yû c., 油粘, different kinds of glutinous rice.		dsh:shard_2:L733
+entry_patch	粘|0|ex|0	r	cham mí. do.; 大|	cham mí		dsh:shard_2:L733
+entry_patch	粘米|0|sense|0	g	thài c.; 細|, sè c.; 黃殼|, vông khoh c.; 花羅|, fa lô c.; 糞湖|, pùn fû c. and yû c., 油|, different kinds of glutinous rice.	glutinous rice; 大粘, thài c.; 細粘, sè c.; 黃殼粘, vông khoh c.; 花羅粘, fa lô c.; 糞湖粘, pùn fû c. and yû c., 油粘, different kinds of glutinous rice.		dsh:shard_2:L733
+entry_patch	粘米|0|sense|0	r	cham mí. do.; 大|	cham mí		dsh:shard_2:L733
+entry_patch	粧窖|0|sense|0	h	粧窖	粧陷		ocr3b:窖→陷(ham5,  ap)
+entry_patch	糖噉甜|0|sense|0	h	糖噉甜	糖咁甜		ocr3b:噉→咁(ga 2, so)
+entry_patch	紙鷂閭|0|sense|0	h	紙鷂閭	紙鷂框		ocr3b:閭→框(kio g1, f ame)
+entry_patch	細|0|ex|0	g	丨微, s. mì, fine, delicate.	細微, s. mì, fine, delicate.		dsh:shard_2:L45825
+entry_patch	給|0|ex|2	g	used for Khip in the expression 品丨, phín k., grades of official rank.	used for Khip in the expression 品級, phín k., grades of official rank.		dsh:shard_2:L21459
+entry_patch	絮住|0|sense|0	h	絮住	紮住		ocr3b:絮→紮(zab7, 駐紮)
+entry_patch	網疋|0|sense|0	h	網疋	綢疋		ocr3b:網→綢(chhû,絲綢一疋)
+entry_patch	緘|0|ex|0	g	and shu k., an envelope.	書緘, and shu k., an envelope.		dsh:shard_2:L19978
+entry_patch	緘|0|ex|0	r	sin khiâm 書 丨	sin khiâm		dsh:shard_2:L19978
+entry_patch	總督|0|sense|0	g	a viceroy or Governor-	a viceroy or Governor-General.		dsh:shard_2:L66301
+entry_patch	總轄|0|sense|0	g	direct generally : 統 |, thúng h., do.	direct generally : 統轄, thúng h., do.		dsh:shard_2:L11566
+entry_patch	繳棺|0|sense|0	r	kwon kiáu (or 運丨, yùn) kwon	kwon kiáu (or yùn) kwon		dsh:shard_2:L26060
+entry_patch	續蕉|0|sense|0	h	續蕉	績蕉		ocr3b:續→績(ziak7, 績蕉)
+entry_patch	罌|0|ex|3	g	the temples; 肚||哩, tú a. a. li, a full stomach.	the temples; 肚罌罌哩, tú a. a. li, a full stomach.		dsh:shard_2:L381
+entry_patch	習|0|ex|0	h	習學	學習		ocr3b:習學→學習，音義合
+entry_patch	習|0|ex|1	h	習練	練習		ocr3b:習練→練習，音義合
+entry_patch	習學|0|sense|0	h	習學	學習		ocr3b:習學→學習，音義合
+entry_patch	習練|0|sense|0	h	習練	練習		ocr3b:習練→練習，音義合
+entry_patch	考究|1|sense|0	g	審 |, shím k., 追 |, chui k., to investigate.	審究, shím k., 追究, chui k., to investigate.		dsh:shard_2:L21717
+entry_patch	耐咁戇|0|sense|0	h	耐咁戇	你咁戇		ocr3b:耐→你( gi2, 你咁戇)
+entry_patch	耗|0|ex|0	g	to waste, squander : 損 |, sún h. (also h. sún), to destroy.	to waste, squander : 損耗, sún h. (also h. sún), to destroy.		dsh:shard_2:L11576
+entry_patch	耗|0|ex|1	g	waste; 加 |, ka h., make allowance for shrinkage.	waste; 加耗, ka h., make allowance for shrinkage.		dsh:shard_2:L11577
+entry_patch	耗爽|0|sense|0	g	to waste, squander : 損 |, sún h. (also h. sún), to destroy.	to waste, squander : 損耗, sún h. (also h. sún), to destroy.		dsh:shard_2:L11576
+entry_patch	耗費|1|sense|0	g	waste; 加 |, ka h., make allowance for shrinkage.	waste; 加耗, ka h., make allowance for shrinkage.		dsh:shard_2:L11577
+entry_patch	耳|0|ex|0	h	耳呆	耳朶		ocr3b:呆→朶(do3, 耳朶)
+entry_patch	耳呆|0|sense|0	h	耳呆	耳朶		ocr3b:呆→朶(do3, 耳朶)
+entry_patch	聘|0|ex|0	g	be-	betrothal presents.		dsh:shard_2:L43457
+entry_patch	聘金|0|sense|0	g	be-	betrothal presents.		dsh:shard_2:L43457
+entry_patch	肌|0|ex|0	g	flesh and bones—the body. ngong 丨 (nong, long) k., the roof of the mouth; the palate.	flesh and bones—the body. ngong 肌 (nong, long) k., the roof of the mouth; the palate.		dsh:shard_2:L18302
+entry_patch	肌骨|0|sense|0	g	flesh and bones—the body. ngong 丨 (nong, long) k., the roof of the mouth; the palate.	flesh and bones—the body. ngong 肌 (nong, long) k., the roof of the mouth; the palate.		dsh:shard_2:L18302
+entry_patch	肖|0|ex|2	g	former, deceased. Also read | 後, s. hèu, before and after.	Before (of time, or place), former, deceased. Also read 先後, s. hèu, before and after.		dsh:shard_2:L49452
+entry_patch	肖|0|ex|2	r	Sien (Sen.) Before (of time, or place)	Sien (Sen.)		dsh:shard_2:L49452
+entry_patch	肚|0|ex|3	h	局肚	屙肚		ocr3b:局→屙(o1, 屙肚)
+entry_patch	股|0|ex|4	h	入股	八股		ocr3b:入→八(bad7, 八股)
+entry_patch	胃名|0|sense|0	h	胃名	冒名		ocr3b:冒名音mau5， o pe so a e
+entry_patch	背蕉|0|sense|0	h	背蕉	弓蕉		ocr3b:弓蕉即香蕉，音kiu g1
+entry_patch	胡|0|ex|0	g	linseed; 丨 瓜, f. kwa, the cucumber.	linseed; 胡瓜, f. kwa, the cucumber.		dsh:shard_2:L8514
+entry_patch	胡|0|ex|1	g	a walnut; 丨 椒, f. tsiau, pepper.	a walnut; 胡椒, f. tsiau, pepper.		dsh:shard_2:L8516
+entry_patch	胡桃|0|sense|0	g	a walnut; 丨 椒, f. tsiau, pepper.	a walnut; 胡椒, f. tsiau, pepper.		dsh:shard_2:L8516
+entry_patch	胡蔴子|0|sense|0	g	linseed; 丨 瓜, f. kwa, the cucumber.	linseed; 胡瓜, f. kwa, the cucumber.		dsh:shard_2:L8514
+entry_patch	腦|0|ex|3	h	腦願	腦囟		ocr3b:腦囟即囟門，音sim
+entry_patch	腦閟|0|sense|0	h	腦閟	腦悶		ocr3b:腦悶頭痛，悶音mu 3
+entry_patch	腦願|0|sense|0	h	腦願	腦囟		ocr3b:腦囟即囟門，音sim
+entry_patch	腮|0|ex|0	h	目珠腮腮	目珠膇膇		ocr3b:腮→膇(zhui5,腫)
+entry_patch	與起|0|sense|0	h	與起	興起		ocr3b:興起音hi 1，與為興誤
+entry_patch	花蚨|0|sense|0	g	coins; 青 丨, tshiang f., copper cash.	coins; 青蚨, tshiang f., copper cash.		dsh:shard_2:L8502
+entry_patch	芸|0|ex|1	h	芸臆	芸窗		ocr3b:臆→窗(cu g1,芸窗=書齋)
+entry_patch	芸臆|0|sense|0	h	芸臆	芸窗		ocr3b:臆→窗(cu g1,芸窗=書齋)
+entry_patch	芽菰|0|sense|0	g	薯丨, shû k., 松丨, tshiûng k., 鷄肉丨, kai nyuk k.,	薯菰, shû k., 松菰, tshiûng k., 鷄肉菰, kai nyuk k., 生菰, sang k., to get mouldy.		dsh:shard_2:L24252
+entry_patch	菊|1|ex|0	h	菊葉	蔞葉		ocr3b:菊→蔞( eu,蔞葉=檳榔葉)
+entry_patch	菊葉|0|sense|0	h	菊葉	蔞葉		ocr3b:菊→蔞( eu,蔞葉=檳榔葉)
+entry_patch	菰|0|ex|0	g	薯丨, shû k., 松丨, tshiûng k., 鷄肉丨, kai nyuk k.,	薯菰, shû k., 松菰, tshiûng k., 鷄肉菰, kai nyuk k., 生菰, sang k., to get mouldy.		dsh:shard_2:L24252
+entry_patch	落窿亦死|0|sense|0	g	lók l. ya si, chhut l. ya si, in or out of the hole it is death.	出窿亦死, chhut l. ya si, in or out of the hole it is death.		dsh:shard_2:L31528
+entry_patch	落窿亦死|0|sense|0	r	出 | 亦死	lók lung ya si		dsh:shard_2:L31528
+entry_patch	著|0|ex|0	h	著迹	著述		ocr3b:迹→述(shud8，著述)
+entry_patch	著迹|0|sense|0	h	著迹	著述		ocr3b:迹→述(shud8，著述)
+entry_patch	蓋霜|0|sense|0	h	蓋霜	塩霜		ocr3b:蓋→塩(yam2，鹽霜)
+entry_patch	蓐禾|0|sense|0	h	蓐禾	蒔禾		ocr3b:蓐→蒔，音shi5義插秧
+entry_patch	蔗秧|0|sense|0	g	| 種, c. chúng, and c. kau, the cuttings or slips from which cane is grown.	蔗種, c. chúng, and c. kau, the cuttings or slips from which cane is grown.		dsh:shard_2:L568
+entry_patch	蕉|0|ex|1	h	背蕉	弓蕉		ocr3b:弓蕉即香蕉，音kiu g1
+entry_patch	蕺|0|ex|0	h	大蕺	大戟		ocr3b:蕺→戟(gid7, 大戟)
+entry_patch	藍滷|0|sense|0	h	藍滷	鹽滷		ocr3b:鹽滷(iam,lu)製豆腐滷
+entry_patch	藝器|0|sense|0	h	藝器	瓷器		ocr3b:藝→瓷(po celai ，音合)
+entry_patch	藤瞰瘦|0|sense|0	h	藤瞰瘦	藤咁瘦		ocr3b:瞰→咁(ga 5, 像藤般瘦)
+entry_patch	藻|0|ex|0	h	藻子	薸子		ocr3b:藻→薸(phiau2, 浮萍水草)
+entry_patch	藻|0|ex|1	h	紅藻好養猪	紅薸好養猪		ocr3b:藻→薸(phiau2, 紅浮萍)
+entry_patch	藻子|0|sense|0	h	藻子	薸子		ocr3b:藻→薸(phiau2, 浮萍水草)
+entry_patch	蘑|0|sense|0	g	The mushroom, known as |菇 m. ku.	The mushroom, known as 蘑菇 m. ku.		dsh:shard_2:L33607
+entry_patch	蘹|0|sense|0	g	丨 香, f. hiong, a plant (dill or fennel).	蘹香, f. hiong, a plant (dill or fennel).		dsh:shard_2:L6367
+entry_patch	虱|1|ex|3	h	虱糠	虱膥		ocr3b:糠→膥(chu 1, 虱卵)
+entry_patch	虱糠|0|sense|0	h	虱糠	虱膥		ocr3b:糠→膥(chu 1, 虱卵)
+entry_patch	蚨|0|ex|0	g	coins; 青 丨, tshiang f., copper cash.	coins; 青蚨, tshiang f., copper cash.		dsh:shard_2:L8502
+entry_patch	蛇有蛇路|0|sense|0	g	shá yu shá l., pet yu pet l., the way of the serpent is different from that of the tortoise—each man takes his own way.	鱉有鱉路, pet yu pet l., the way of the serpent is different from that of the tortoise—each man takes his own way.		dsh:shard_2:L31222
+entry_patch	蛇有蛇路|0|sense|0	r	鱉有鱉丨	shá yu shá lù		dsh:shard_2:L31222
+entry_patch	蛙毛癬|0|sense|0	h	蛙毛癬	蛀毛癬		ocr3b:蛙→蛀，形近音zhu5
+entry_patch	蜀|0|ex|1	h	漢紀	蜀漢		ocr3b:蜀漢(chuk ho )即季漢
+entry_patch	蜜桶柑|0|sense|0	g	雪 |, siet k., and hói fùng, are various kinds of tight-skin oranges.	雪柑, siet k., and hói fùng, are various kinds of tight-skin oranges.		dsh:shard_2:L15173
+entry_patch	蠪|0|sense|0	g	An insect found on the olive. Called | 蜂, l. fung.	An insect found on the olive. Called 蠪蜂, l. fung.		dsh:shard_2:L31567
+entry_patch	衆|0|ex|0	h	衆八	衆人		ocr3b:八→人( gi 1, all me )
+entry_patch	衆八|0|sense|0	h	衆八	衆人		ocr3b:八→人( gi 1, all me )
+entry_patch	表時|0|sense|0	h	表時	時表		ocr3b:注音與wa ch義均作時表
+entry_patch	衰|0|ex|4	g	魚 |, n̂g s., gills of fishes.	魚鰓, n̂g s., gills of fishes.		dsh:shard_2:L51051
+entry_patch	裏|0|ex|1	h	布裏	裹脚		ocr3b:裏→裹，guo3，bi d fee 
+entry_patch	裏|0|ex|2	h	內肚裏	裝裹		ocr3b:裏→裹，guo3，w ap co pse
+entry_patch	西江|0|sense|0	g	the West River (Can-	the West River (Canton); Tung k., the East River, do.		dsh:shard_2:L23796
+entry_patch	親誼|0|sense|0	g	a	a wife's relatives.		dsh:shard_2:L38545
+entry_patch	訂|0|ex|0	h	夥訂	夥計		ocr3b:訂→計(gi5, 夥計)
+entry_patch	訂|0|ex|1	h	做夥訂	做夥計		ocr3b:訂→計(gi5, 合夥)
+entry_patch	訓孤|0|sense|0	h	訓孤	訓狐		ocr3b:孤→狐，fu2，ho ed owl
+entry_patch	記|0|ex|1	h	我記唔得	我唔記得		ocr3b:記唔→唔記(音 m gi5)
+entry_patch	記|0|ex|2	h	我記唔得	我唔記得		ocr3b:記唔→唔記(音 m gi5)
+entry_patch	誇|0|ex|0	h	誇矜	矜誇		ocr3b:音序倒置，當作矜誇
+entry_patch	誇矜|0|sense|0	h	誇矜	矜誇		ocr3b:音序倒置，當作矜誇
+entry_patch	誣告|0|sense|0	h	誣告	無告		ocr3b:英文為helpless，音vu2合「無」
+entry_patch	誤差|0|sense|0	h	誤差	差誤		ocr3b:誤差倒文，音序作差誤
+entry_patch	誼|1|ex|1	g	a	a wife's relatives.		dsh:shard_2:L38545
+entry_patch	謗讞|0|sense|0	h	謗讞	謗讟		ocr3b:讟音 ug8，謗讟即sla de 
+entry_patch	讒|1|ex|1	h	讒詔	讒諂		ocr3b:諂音cam3，讒諂即fla e 
+entry_patch	讒詔|0|sense|0	h	讒詔	讒諂		ocr3b:諂音cam3，讒諂即fla e 
+entry_patch	讞|1|ex|0	h	謗讞	謗讟		ocr3b:讟音 ug8，謗讟即sla de 
+entry_patch	豪|0|ex|1	g	martial, brave : | 傑, h. khét, a hero.	martial, brave : 豪傑, h. khét, a hero.		dsh:shard_2:L11592
+entry_patch	豪|0|ex|3	g	overbearing: 土 |, thú h., a local bully.	overbearing: 土豪, thú h., a local bully.		dsh:shard_2:L11594
+entry_patch	豪|0|ex|5	g	a noble steed: | 光, h. kwong, a bright flash.	a noble steed: 豪光, h. kwong, a bright flash.		dsh:shard_2:L11596
+entry_patch	豪横|0|sense|0	g	overbearing: 土 |, thú h., a local bully.	overbearing: 土豪, thú h., a local bully.		dsh:shard_2:L11594
+entry_patch	豪雄|0|sense|0	g	martial, brave : | 傑, h. khét, a hero.	martial, brave : 豪傑, h. khét, a hero.		dsh:shard_2:L11592
+entry_patch	豪馬|0|sense|0	g	a noble steed: | 光, h. kwong, a bright flash.	a noble steed: 豪光, h. kwong, a bright flash.		dsh:shard_2:L11596
+entry_patch	賒|0|ex|5	h	賒千賒唔當八百現	一千賒唔當八百現		ocr3b:首字音yi ，當為「一」
+entry_patch	賣了|0|sense|0	g	丨完, m. yên, and m. tshiu, all sold.	賣完, m. yên, and m. tshiu, all sold.		dsh:shard_2:L31862
+entry_patch	賴|0|ex|1	g	and thok l., 託 丨, do.	and thok l., 託賴, rely on.		dsh:shard_2:L27585
+entry_patch	赦|0|ex|2	g	丨 宥, s. yù, to forgive, pardon.	赦宥, s. yù, to forgive, pardon.		dsh:shard_2:L46196
+entry_patch	赦|0|ex|3	g	丨 宥, s. yù, to forgive, pardon, to act leniently to.	to forgive, pardon, to act leniently to.		dsh:shard_2:L46196
+entry_patch	赦免|0|sense|0	g	丨 宥, s. yù, to forgive, pardon.	赦宥, s. yù, to forgive, pardon.		dsh:shard_2:L46196
+entry_patch	起|0|ex|5	h	與起	興起		ocr3b:興起音hi 1，與為興誤
+entry_patch	起火|0|sense|0	g	燒丨, shau f., 熾丨, chhók f., do.	燒火, shau f., 熾火, chhók f., to light a fire.		dsh:shard_2:L7360
+entry_patch	踏|0|ex|4	h	踏粧	踏粄		ocr3b:粧→粄(ba 3,米粄)
+entry_patch	踏|3|ex|2	h	手舞足踏	手舞足蹈		ocr3b:踏→蹈( hau, 手舞足蹈)
+entry_patch	踏確|0|sense|0	h	踏確	踏碓		ocr3b:確→碓(doi1,踏碓)
+entry_patch	踏粧|0|sense|0	h	踏粧	踏粄		ocr3b:粧→粄(ba 3,米粄)
+entry_patch	踏練|0|sense|0	h	踏練	踏索		ocr3b:練→索(sog7,繩索)
+entry_patch	踏軟練|0|sense|0	h	踏軟練	踏軟索		ocr3b:練→索(sog7,軟索)
+entry_patch	躁|0|ex|1	h	躁心	心躁		ocr3b:詞序倒，心躁(sim cau)合義
+entry_patch	躁心|0|sense|0	h	躁心	心躁		ocr3b:詞序倒，心躁(sim cau)合義
+entry_patch	較|0|ex|1	h	北較	比較		ocr3b:北→比(bi3,比較)
+entry_patch	輕|0|ex|5	h	忽輕	輕忽		ocr3b:詞序倒，音義皆作輕忽
+entry_patch	輸|0|ex|2	h	睇係贏輸	那儕贏輸		ocr3b:那儕=誰，贏輸義合
+entry_patch	轄|0|ex|4	g	direct generally : 統 |, thúng h., do.	direct generally : 統轄, thúng h., do.		dsh:shard_2:L11566
+entry_patch	轎科|0|sense|0	h	轎科	轎斗		ocr3b:科→斗(deu3, 轎中箱斗)
+entry_patch	辜負|0|sense|0	g	and also 虧 丨, khwui f., to treat one unjustly.	and also 虧負, khwui f., to treat one unjustly.		dsh:shard_2:L8862
+entry_patch	農|0|ex|4	g	the founder of agriculture (B. C.	the founder of agriculture (B. C. 2737-2697).		dsh:shard_2:L37153
+entry_patch	迎景|0|sense|0	g	出 |, chhut k., do.	出景, chhut k., to display curios.		dsh:shard_2:L20882
+entry_patch	送|0|ex|0	g	to see a guest off; 丨別, s. phiét, to convoy (a friend) starting on a journey.	to see a guest off; 送別, s. phiét, to convoy (a friend) starting on a journey.		dsh:shard_2:L51719
+entry_patch	送客|1|sense|0	g	to see a guest off; 丨別, s. phiét, to convoy (a friend) starting on a journey.	to see a guest off; 送別, s. phiét, to convoy (a friend) starting on a journey.		dsh:shard_2:L51719
+entry_patch	通賣|0|sense|0	h	通賣	通寶		ocr3b:賣→寶(bau3, 通寶為錢幣)
+entry_patch	逢|0|ex|2	h	逢逢	逢遇		ocr3b:逢→遇( gi, 逢遇即遇合)
+entry_patch	逢逢|0|sense|0	h	逢逢	逢遇		ocr3b:逢→遇( gi, 逢遇即遇合)
+entry_patch	週|0|ex|0	h	週一	一週		ocr3b:詞序倒，一週(yi  chiu)合義
+entry_patch	週一|0|sense|0	h	週一	一週		ocr3b:詞序倒，一週(yi  chiu)合義
+entry_patch	進陞三級|0|sense|0	h	進陞三級	連陞三級		ocr3b:進→連(lie , 連續陞級)
+entry_patch	道致|0|sense|0	h	道致	道敎		ocr3b:道教，敎( gau5)合音義
+entry_patch	醜|0|ex|5	h	唔醜畏	唔畏醜		ocr3b:字序倒置，應畏醜
+entry_patch	醫|0|ex|3	h	醫行	行醫		ocr3b:行醫 ha g3 i1，字序倒置
+entry_patch	醫|0|ex|4	h	醫名	名醫		ocr3b:名醫 mia g5 i1，字序倒置
+entry_patch	醫名|0|sense|0	h	醫名	名醫		ocr3b:名醫 mia g5 i1，字序倒置
+entry_patch	醫行|0|sense|0	h	醫行	行醫		ocr3b:行醫 ha g3 i1，字序倒置
+entry_patch	重|2|ex|1	g	尊丨, tsun c., to respect.	尊重, tsun c., to respect.		dsh:shard_2:L5650
+entry_patch	金爪鎚|0|sense|0	h	金爪鎚	金瓜鎚		ocr3b:瓜( gua1)形近誤作爪，金瓜鎚
+entry_patch	鈞|0|ex|0	h	天鈞	太鈞		ocr3b:天→太，音義合
+entry_patch	銃|0|ex|0	h	一砲	銃砲		ocr3b:一→銃(chu g5, 銃砲)
+entry_patch	銃|0|ex|4	g	yók kok, a 送背丨, sùng pòi c., just a little too late.	a 送背銃, sùng pòi c., just a little too late.		dsh:shard_2:L5671
+entry_patch	銃|0|ex|4	r	chhùng	chhùng yók kok		dsh:shard_2:L5671
+entry_patch	銃藥角|0|sense|0	g	yók kok, a 送背丨, sùng pòi c., just a little too late.	a 送背銃, sùng pòi c., just a little too late.		dsh:shard_2:L5671
+entry_patch	銃藥角|0|sense|0	r	chhùng	chhùng yók kok		dsh:shard_2:L5671
+entry_patch	銅|0|ex|3	h	青銅	銅青		ocr3b:銅青=coppe as，音序對應
+entry_patch	銼彈子|0|sense|0	h	銼彈子	鉎彈子		ocr3b:銼→鉎(sa g1, 鐵質)
+entry_patch	鋤峯種杉|0|sense|0	h	鋤峯種杉	鋤輋種杉		ocr3b:峯→輋(cia2, upla d field)
+entry_patch	錯差|0|sense|0	h	錯差	差錯		ocr3b:錯差倒文，音義作差錯
+entry_patch	鎚|0|ex|3	g	丨 綿, c. miên, to beat into fragments—to a pulp.	鎚綿, c. miên, to beat into fragments—to a pulp.		dsh:shard_2:L4846
+entry_patch	鎚|0|ex|4	g	丨 綿, c. miên, to beat into fragments—to a pulp.	to beat into fragments—to a pulp.		dsh:shard_2:L4846
+entry_patch	鎚爛|0|sense|0	g	丨 綿, c. miên, to beat into fragments—to a pulp.	鎚綿, c. miên, to beat into fragments—to a pulp.		dsh:shard_2:L4846
+entry_patch	鎚鎔|0|sense|0	g	丨 綿, c. miên, to beat into fragments—to a pulp.	to beat into fragments—to a pulp.		dsh:shard_2:L4846
+entry_patch	鐵砧|1|sense|0	g	an anvil. Also 丨不, t. tún, do.	an anvil. Also 砧不, t. tún, do.		dsh:shard_2:L59969
+entry_patch	鑽|0|ex|5	h	無鑽好鑽	無罅好鑽		ocr3b:鑽→罅(la5,隙；無隙可鑽)
+entry_patch	門|0|ex|2	h	門閂	門框		ocr3b:框khio g1，doo -f ame
+entry_patch	門上司爺|0|sense|0	g	or simply 門丨, mùn s., The Mandarin's private secretary.	or simply 門上, mùn s., The Mandarin's private secretary.		dsh:shard_2:L48279
+entry_patch	門柄刀|0|sense|0	h	門柄刀	鬥柄刀		ocr3b:門→鬥(deu5, fi  ha dle)
+entry_patch	門門|0|sense|0	h	門門	閂門		ocr3b:門→閂(co 1)，閂門義合
+entry_patch	門閂|0|sense|0	h	門閂	門框		ocr3b:框khio g1，doo -f ame
+entry_patch	開譜|0|sense|0	h	開譜	開講		ocr3b:譜→講(go g3)，開講義合
+entry_patch	閑䦘|0|sense|0	h	閑䦘	門䦘		ocr3b:閑→門(mu 3, 門檻)
+entry_patch	閭|0|ex|2	h	紙鷂閭	紙鷂框		ocr3b:閭→框(kio g1, f ame)
+entry_patch	闍雞|0|sense|0	h	闍雞	閹雞		ocr3b:闍→閹(iam1)，閹雞=capo 
+entry_patch	闔|0|ex|0	g	the whole family: | 家, h. ka, do.	the whole family: 闔家, h. ka, do.		dsh:shard_2:L11520
+entry_patch	闔門|0|sense|0	g	the whole family: | 家, h. ka, do.	the whole family: 闔家, h. ka, do.		dsh:shard_2:L11520
+entry_patch	陞|0|ex|4	h	進陞三級	連陞三級		ocr3b:進→連(lie , 連續陞級)
+entry_patch	陰|0|ex|3	h	獨陰不長	獨陽不長		ocr3b:陰→陽(yô g2)，成語孤陰獨陽，阝旁形近
+entry_patch	陰城|0|sense|0	g	a cemetery. Also called 佳 丨, ka s., the beautiful city.	a cemetery. Also called 佳城, ka s., the beautiful city.		dsh:shard_2:L46359
+entry_patch	隔脩牆|0|sense|0	h	隔脩牆	隔條牆		ocr3b:脩→條( iau2)，隔條牆義合
+entry_patch	隹偶|0|sense|0	h	隹偶	佳偶		ocr3b:隹→佳(ga1)，佳偶義合
+entry_patch	雉|0|sense|0	g	The ringed pheasant. Chhi 丨 雞, c. kai (ke), the long-tailed (Reeves') pheasant.	The ringed pheasant. Chhi 雉雞, c. kai (ke), the long-tailed (Reeves') pheasant.		dsh:shard_2:L1843
+entry_patch	雞|0|ex|5	h	闍雞	閹雞		ocr3b:闍→閹(iam1)，閹雞=capo 
+entry_patch	雞糲殼|0|sense|0	h	雞糲殼	雞膥殼		ocr3b:膥=蛋，音chu 1，義合
+entry_patch	震|0|ex|1	g	great anger. | 動, to move, arouse.	great anger. 震動, to move, arouse.		dsh:shard_2:L2449
+entry_patch	震怒|0|sense|0	g	great anger. | 動, to move, arouse.	great anger. 震動, to move, arouse.		dsh:shard_2:L2449
+entry_patch	霓|0|ex|0	h	猪霓	猪兜		ocr3b:霓→兜( eu1)，猪兜即猪槽，兒旁形近
+entry_patch	霞|0|ex|3	g	chau h. mù yí, mù h. tshiét yí, red clouds in the morning betoken rain in the evening; if in the evening, no rain.	暮霞絕雨, mù h. tshiét yí, red clouds in the morning betoken rain in the evening; if in the evening, no rain.		dsh:shard_2:L10756
+entry_patch	霞|0|ex|3	r	暮丨絕雨	chau hâ mù yí		dsh:shard_2:L10756
+entry_patch	靈氣|0|sense|0	g	force, intelligence (as of a boy ; auspicious influence.	force, intelligence (as of a boy); auspicious influence.		dsh:shard_2:L30139
+entry_patch	青銅|0|sense|0	h	青銅	銅青		ocr3b:銅青=coppe as，音序對應
+entry_patch	非|0|ex|0	g	丨凡, f. fâm, uncommon, not of the ordinary kind.	非凡, f. fâm, uncommon, not of the ordinary kind.		dsh:shard_2:L9146
+entry_patch	非常|0|sense|0	g	丨凡, f. fâm, uncommon, not of the ordinary kind.	非凡, f. fâm, uncommon, not of the ordinary kind.		dsh:shard_2:L9146
+entry_patch	韃|0|sense|0	g	T. tsú, | 子, Tartars. A term of contempt applied to Mongols.	T. tsú, 韃子, Tartars. A term of contempt applied to Mongols.		dsh:shard_2:L53351
+entry_patch	願|0|ex|0	g	情 |, tshìn n., and kam n., to be willing.	情願, tshìn n., and kam n., to be willing.		dsh:shard_2:L38126
+entry_patch	風箏|0|sense|0	g	an Aeolian harp (fixed to kites ; a kite.	an Aeolian harp (fixed to kites); a kite.		dsh:shard_2:L60044
+entry_patch	食飯唔會|0|sense|0	h	食飯唔會	食飯唔曾		ocr3b:會→曾，音cie 2義合
+entry_patch	食飯唔會|1|sense|0	h	食飯唔會	食飯唔曾		ocr3b:會→曾，音cie 2義合
+entry_patch	飯|1|ex|0	h	飯飯	飯甑		ocr3b:飯→甑，音ze 5義飯桶
+entry_patch	飯|1|ex|1	h	烝一飯飯	烝一甑飯		ocr3b:甑(ze 5)為蒸飯器
+entry_patch	飯|1|ex|2	h	烝人飯	烝人甑		ocr3b:甑(ze 5)即蒸人器
+entry_patch	飯飯|0|sense|0	h	飯飯	飯甑		ocr3b:飯→甑，音ze 5義飯桶
+entry_patch	養|0|ex|0	g	are gener-	are generally used instead.		dsh:shard_2:L74021
+entry_patch	首會|0|sense|0	g	頭丨, f. thêu, 督丨, f. tuk, the manager of a club.	頭會, f. thêu, 督會, f. tuk, the manager of a club.		dsh:shard_2:L9520
+entry_patch	首會|0|sense|0	h	首會	會首		ocr3b:倒文，會首音義合
+entry_patch	香|0|ex|5	h	香罐	香爐		ocr3b:罐→爐，音lu5義香爐
+entry_patch	香罐|0|sense|0	h	香罐	香爐		ocr3b:罐→爐，音lu5義香爐
+entry_patch	馬槽|0|sense|0	g	| 欄, m. lân, pad-dock.	馬欄, m. lân, pad-dock.		dsh:shard_2:L31687
+entry_patch	馳|0|ex|1	h	馳情慾慾	馳情縱慾		ocr3b:慾→縱(ziu g3,縱慾)
+entry_patch	馳情慾慾|0|sense|0	h	馳情慾慾	馳情縱慾		ocr3b:慾→縱(ziu g3,縱慾)
+entry_patch	馴|0|ex|0	h	馴良	良馴		ocr3b:二字倒置，音義合良馴
+entry_patch	馴良|0|sense|0	h	馴良	良馴		ocr3b:二字倒置，音義合良馴
+entry_patch	鬃猪|0|sense|0	h	鬃猪	猪鬃		ocr3b:倒置，猪鬃=b is les
+entry_patch	鱔|0|ex|2	h	粗黃鱔	裝黃鱔		ocr3b:粗→裝(zo g1, ca ch eels)
+entry_patch	鳥心肝|0|sense|0	h	鳥心肝	烏心肝		ocr3b:鳥→烏(vu1,黑心)
+entry_patch	鳥鴉|0|sense|0	h	鳥鴉	烏鴉		ocr3b:鳥→烏(vu1,烏鴉)
+entry_patch	鴉|1|ex|3	h	鳥鴉	烏鴉		ocr3b:鳥→烏(vu1,烏鴉)
+entry_patch	鶴|0|ex|0	g	the white egret. Also called 仙丨 Sien h.	the white egret. Also called 仙鶴 Sien h.		dsh:shard_2:L14026
+entry_patch	鼠|0|ex|2	h	鼠田	田鼠		ocr3b:鼠田倒置，田鼠音義合
+entry_patch	鼠田|0|sense|0	h	鼠田	田鼠		ocr3b:鼠田倒置，田鼠音義合
+entry_patch	齋到死|0|sense|0	g	very poor vege-	very poor vegetarian.		dsh:shard_2:L58060
