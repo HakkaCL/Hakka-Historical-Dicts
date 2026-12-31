@@ -1,6 +1,6 @@
 {
   "source": "maciver1926",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "headwordsTotal": 13427,
   "headwordsValidHanzi": 12155,
   "subentriesTotal": 34390,
@@ -11,35 +11,42 @@
     "ruleSegmentalAccuracy": 0.744,
     "ruleFullToneAccuracy": 0.62,
     "hybridFullToneAccuracy": 0.783,
-    "hakkaLibValidSyllables": 119577,
-    "hakkaLibTotalSyllables": 119577
+    "hakkaLibValidSyllables": 119667,
+    "hakkaLibTotalSyllables": 119667
   },
   "exported": {
-    "titlesTotal": 33279,
-    "singleChars": 9871,
-    "compounds": 23408,
-    "rawBytes": 6935354,
-    "gzip9Bytes": 2157654,
+    "titlesTotal": 33289,
+    "singleChars": 9879,
+    "compounds": 23410,
+    "rawBytes": 6938543,
+    "gzip9Bytes": 2156604,
     "ocrIssuesGzip9Bytes": 34411
   },
   "proofreading": {
     "correctionsFile": "data/maciver1926/corrections.tsv",
     "charSylOcrRules": 35,
     "hwCharPatchRows": 290,
-    "entryPatchRows": 1484,
+    "entryPatchRows": 1493,
+    "entryPatchTargets": 1240,
+    "entryDropRows": 3,
     "layer3aContextRescueAccepted": 214,
     "layer3bLowFreqOcrAccepted": 278,
     "layer3bHeadwordAccepted": 283,
     "pdf600dpiHeadwordAccepted": 52,
     "officialErrataHeadwords": 7,
     "lengthMismatchAcceptedGroups": 417,
-    "lengthMismatchPatchRows": 803
+    "lengthMismatchPatchRows": 803,
+    "verifiedOriginalPrintExceptions": {
+      "remainingMismatchGroups": 42,
+      "remainingMismatchKeys": 68,
+      "note": "Verified 1926 original-print omissions, c. shorthand expansions, contractions (e.g. kàn=咁), single-glyph OCR splits printed as two chars (e.g. 詹頁, 早鳥, 明鳥, 象鳥, 黑灰, 黑太, 麥它, 暴皮, 珓筶, 高譟), or unrecoverable fragments left intentionally unfabricated."
+    }
   },
   "zhTranslation": {
-    "entriesTranslated": 33279,
-    "sensesTranslated": 39149,
-    "exTranslated": 16274,
-    "damagedSenses": 20,
+    "entriesTranslated": 33289,
+    "sensesTranslated": 39167,
+    "exTranslated": 16275,
+    "damagedSenses": 19,
     "damagedExamples": 3,
     "model": "deepseek-v4.1-flash"
   }

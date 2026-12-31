@@ -1,6 +1,6 @@
 {
   "source": "rey1926",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "headwordsTotal": 8987,
   "headwordsTrusted": 7072,
   "subentriesTotal": 50916,
@@ -18,33 +18,40 @@
     "ruleSegmentalAccuracy": 0.941,
     "ruleFullToneAccuracy": 0.791,
     "hybridFullToneAccuracy": 0.942,
-    "hakkaLibValidSyllables": 168533,
-    "hakkaLibTotalSyllables": 168533
+    "hakkaLibValidSyllables": 168780,
+    "hakkaLibTotalSyllables": 168780
   },
   "exported": {
-    "titlesTotal": 33311,
+    "titlesTotal": 33298,
     "singleChars": 6111,
-    "compounds": 27200,
-    "rawBytes": 8918811,
-    "gzip9Bytes": 3078926,
+    "compounds": 27187,
+    "rawBytes": 8917688,
+    "gzip9Bytes": 3077900,
     "ocrIssuesGzip9Bytes": 183719
   },
   "proofreading": {
     "correctionsFile": "data/rey1926/corrections.tsv",
     "charSylOcrRules": 23,
-    "entryPatchRows": 3616,
+    "entryPatchRows": 3777,
+    "entryPatchTargets": 2778,
+    "entryDropRows": 16,
     "layer3aContextRescueAccepted": 281,
     "layer3bLowFreqOcrAccepted": 995,
     "lengthMismatchAcceptedGroups": 822,
-    "lengthMismatchPatchRows": 1836
+    "lengthMismatchPatchRows": 1836,
+    "verifiedOriginalPrintExceptions": {
+      "remainingMismatchGroups": 45,
+      "remainingMismatchKeys": 51,
+      "note": "Verified 1926 original-print omissions, contractions (e.g. moé=唔愛), fused-syllable readings, or unrecoverable OCR fragments left intentionally unfabricated."
+    }
   },
   "zhTranslation": {
-    "entriesTranslated": 33311,
-    "sensesTranslated": 37477,
-    "exTranslated": 17279,
+    "entriesTranslated": 33298,
+    "sensesTranslated": 37466,
+    "exTranslated": 17273,
     "litExTranslated": 3318,
-    "damagedSenses": 104,
-    "damagedExamples": 39,
+    "damagedSenses": 101,
+    "damagedExamples": 35,
     "damagedLitEx": 1,
     "model": "deepseek-v4.1-flash"
   }

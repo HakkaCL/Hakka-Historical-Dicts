@@ -47,7 +47,7 @@ CORE_CHARS = Path("/Users/trenton/Projects/OpenHakka-web/public/data/core_chars.
 HAN_RE = pr.HAN_RE
 PAREN_RE = re.compile(r"[（(][^）)]*[）)]")
 WORD_RE = re.compile(r"[a-zà-ÿœæ]{4,}", re.I)
-ROM_TOK_RE = re.compile(r"[a-zà-ÿṳṲńǹṅňm̂n̂'’]+", re.I)
+ROM_TOK_RE = re.compile(r"[a-zà-ÿ\u0100-\u024f\u1e00-\u1eff\u0300-\u036f'’]+", re.I)
 HPP_DIGIT_RE = re.compile(r"\b[a-z]+[1235678]\b", re.I)
 PROTECTED_1926 = set("𠊎噲裡帛麼咁別佢唔係吂兜仔着倒")
 
@@ -126,7 +126,7 @@ def process_source(
     header = "kind\tkey\tfield\tfrom_val\tto_val\tpattern\tnote"
     preserved_non_patch: list[str] = []
     existing_patches: OrderedDict[tuple[str, str], list[str]] = OrderedDict()
-    renamed_to_orig_key: dict[str, str] = {}
+    renamed_to_orig_key: dict[tuple[str, int], str] = {}
     for ln in raw_corr_lines:
         if not ln.strip() or ln.startswith("#") or ln.startswith("kind\t"):
             continue
@@ -137,7 +137,8 @@ def process_source(
             k, fld, fv, tv = parts[1], parts[2], parts[3], parts[4]
             existing_patches[(k, fld)] = parts[:7]
             if k.endswith("|sense|0") and fld == "h" and tv.strip():
-                renamed_to_orig_key[tv.strip()] = k
+                orig_si = int(k.split("|")[1])
+                renamed_to_orig_key[(tv.strip(), orig_si)] = k
         else:
             preserved_non_patch.append(ln)
 
@@ -387,10 +388,14 @@ def process_source(
                     continue
                 target_k = tk
                 if tk.endswith("|sense|0"):
-                    title_part = tk.split("|", 1)[0]
-                    if title_part in renamed_to_orig_key:
-                        target_k = renamed_to_orig_key[title_part]
-                        stats["remapped_renamed_keys"] += 1
+                    t_parts = tk.split("|")
+                    t_key = (t_parts[0], int(t_parts[1]))
+                    if t_key in renamed_to_orig_key:
+                        cand_orig = renamed_to_orig_key[t_key]
+                        # Guard: only remap if existing patch on cand_orig was NOT a different-gloss entry
+                        if cand_orig != tk:
+                            target_k = cand_orig
+                            stats["remapped_renamed_keys"] += 1
 
                 if new_h != tk_orig["h"]:
                     new_patches[(target_k, "h")] = (tk_orig["h"], new_h, note)

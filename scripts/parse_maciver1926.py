@@ -399,6 +399,7 @@ _VALID_HKK_RIMES = {
     "iau", "ieu", "uai", "uoi",
     "am", "an", "ang", "em", "en", "eng", "im", "in", "ing", "om", "on", "ong", "un", "ung",
     "iam", "ian", "iang", "iem", "ien", "ieng", "iom", "ion", "iong", "ium", "iun", "iung",
+    "eang", "eong", "iai", "ioi", "iui",
     "uam", "uan", "uang", "uen", "uon", "uong",
     "ab", "ad", "ag", "eb", "ed", "eg", "ib", "id", "ig", "ob", "od", "og", "ub", "ud", "ug",
     "iab", "iad", "iag", "ieb", "ied", "ieg", "iob", "iod", "iog", "iub", "iud", "iug",
@@ -584,10 +585,16 @@ def mac_phrase_to_hpp(
                 alts.append(snapped)
         return " / ".join(alts)
 
-    # Phrase / compound / sentence (strip parentheticals BEFORE splitting on `or`, except `or (alt)`)
+    # Phrase / compound / sentence
+    # Handle: (1) inline `[alt]` bracketed alternates (`sam fù [khù]`, `vut [thòng] sam`),
+    #         (2) optional parenthetical syllable (`aù (kiok) hà`),
+    #         (3) parallel `and` double readings (`chu ko and chu ka`),
+    #         (4) `or` alternates (`sók liám or sók tsau`, `foi chhâng or (phiâng)`).
     chars = HAN_RE.findall(han)
-    rom_pre = REGION_TAG_RE.sub("", rom_raw)
-    rom_pre = re.sub(r"\bor\s+\(([^()]+)\)", r"or \1", rom_pre, flags=re.I)
+    n_han = len(chars)
+    rom_no_reg = REGION_TAG_RE.sub("", rom_raw)
+    rom_no_brack = re.sub(r"\[[^\]]*\]", " ", rom_no_reg)
+    rom_pre = re.sub(r"\bor\s+\(([^()]+)\)", r"or \1", rom_no_brack, flags=re.I)
     rom_pre = re.sub(r"\([^)]*\)", " ", rom_pre)
     or_parts = [p.strip() for p in re.split(r"\bor\b", rom_pre, flags=re.I) if p.strip()]
 
@@ -604,19 +611,54 @@ def mac_phrase_to_hpp(
                 return nosplit
         return _clean_rom_tokens(part, hw_rom_primary, split_hyphens=True)
 
-    alt_tok_lists: list[list[str]]
+    alt_tok_lists: list[list[str]] = []
     if len(or_parts) == 2:
-        left_toks = _pick_toks(or_parts[0], len(chars))
-        right_toks = _pick_toks(or_parts[1], len(chars))
-        if left_toks and right_toks and len(left_toks) + len(right_toks) == len(chars) + 1:
+        left_toks = _pick_toks(or_parts[0], n_han)
+        right_toks = _pick_toks(or_parts[1], n_han)
+        if left_toks and right_toks and len(left_toks) + len(right_toks) == n_han + 1:
             alt_tok_lists = [left_toks, left_toks[: -len(right_toks)] + right_toks]
         else:
             alt_tok_lists = [toks for toks in (left_toks, right_toks) if toks]
     elif len(or_parts) > 2:
-        alt_tok_lists = [toks for p in or_parts if (toks := _pick_toks(p, len(chars)))]
+        alt_tok_lists = [toks for p in or_parts if (toks := _pick_toks(p, n_han))]
     else:
-        single_toks = _pick_toks(rom_pre, len(chars))
-        alt_tok_lists = [single_toks] if single_toks else []
+        # Parallel `and` double readings (`chu ko and chu ka`, `nyên pen and khén pen`)
+        and_parts = [p.strip() for p in re.split(r"\band\b", rom_pre, flags=re.I) if p.strip()]
+        if len(and_parts) == 2 and n_han >= 2:
+            l_and = _pick_toks(and_parts[0], n_han)
+            r_and = _pick_toks(and_parts[1], n_han)
+            if len(l_and) == n_han and len(r_and) == n_han:
+                alt_tok_lists = [l_and, r_and]
+        if not alt_tok_lists:
+            single_toks = _pick_toks(rom_pre, n_han)
+            alt_tok_lists = [single_toks] if single_toks else []
+
+    # Optional single parenthetical syllable (`aù (kiok) hà`, `(chhún) chot`, `vûn chung tì (kiun)`)
+    if len(or_parts) <= 1 and n_han > 0:
+        pms = list(re.finditer(r"\(([^()]+)\)", rom_no_brack))
+        if len(pms) == 1:
+            inner = pms[0].group(1).strip()
+            if inner and not re.search(r"[,/]|\b(?:also|or|and|lit|fig)\b", inner, re.I):
+                base_len = len(alt_tok_lists[0]) if alt_tok_lists else 0
+                if base_len != n_han:
+                    unwrapped = rom_no_brack[: pms[0].start()] + " " + inner + " " + rom_no_brack[pms[0].end() :]
+                    u_toks = _pick_toks(unwrapped, n_han)
+                    if len(u_toks) == n_han:
+                        alt_tok_lists = [u_toks]
+
+    # Single square-bracket inline alternate (`sam fù [khù]` -> `sam fù` / `sam khù`, `vut [thòng] sam` -> `vut sam` / `thòng sam`)
+    bms = list(re.finditer(r"\[([^\[\]]+)\]", rom_no_reg))
+    if len(bms) == 1 and n_han > 0 and alt_tok_lists and len(alt_tok_lists[0]) == n_han:
+        bm = bms[0]
+        b_inner = re.sub(r"\([^)]*\)", " ", bm.group(1)).strip()
+        b_toks = _pick_toks(b_inner, 0)
+        if b_toks and not re.search(r"[,;]|\b(?:also|or|and)\b", b_inner, re.I):
+            before_s = re.sub(r"\([^)]*\)", " ", rom_no_reg[: bm.start()])
+            after_s = re.sub(r"\([^)]*\)", " ", rom_no_reg[bm.end() :])
+            bef_toks = _pick_toks(before_s, 0)
+            aft_toks = _pick_toks(after_s, 0)
+            if len(bef_toks) >= len(b_toks) and len(bef_toks) + len(aft_toks) == n_han:
+                alt_tok_lists.append(bef_toks[: -len(b_toks)] + b_toks + aft_toks)
 
     seen_alts: list[str] = []
     for toks in alt_tok_lists:
@@ -1335,6 +1377,7 @@ def main() -> None:
                 oh_words.add(str(rec[0]))
 
     char_rules, entry_patches = pr.load_corrections(args.corrections)
+    entry_drops = pr.load_entry_drops(args.corrections)
     hw_char_patches: dict[tuple[int, str], str] = {}
     if args.corrections and args.corrections.exists():
         for raw_ln in args.corrections.read_text(encoding="utf-8").splitlines():
@@ -1345,10 +1388,11 @@ def main() -> None:
                 m_ln = re.match(r"^L(\d+)$", parts[1].strip())
                 if m_ln and parts[3].strip() and parts[4].strip():
                     hw_char_patches[(int(m_ln.group(1)), parts[3].strip())] = parts[4].strip()
-    if char_rules or entry_patches or hw_char_patches:
+    if char_rules or entry_patches or hw_char_patches or entry_drops:
         print(
             f"Loaded corrections: {len(char_rules)} char_syl_ocr, "
-            f"{len(hw_char_patches)} hw_char_patch, {len(entry_patches)} entry_patch keys"
+            f"{len(hw_char_patches)} hw_char_patch, {len(entry_patches)} entry_patch keys, "
+            f"{len(entry_drops)} entry_drop keys"
         )
 
     all_lines = args.md.read_text(encoding="utf-8").splitlines()
@@ -1844,6 +1888,41 @@ def main() -> None:
                 if len(dest) < 6:
                     dest.append(s_obj)
         print(f"Applied {applied_patches} entry_patch corrections (renamed {renamed_compounds} compound senses)")
+
+    # Apply targeted entry_drop removals (verified OCR ghost/duplicate rows)
+    if entry_drops:
+        dropped_n = 0
+        sense_drops: dict[str, set[int]] = defaultdict(set)
+        sub_drops: dict[tuple[str, int, str], set[int]] = defaultdict(set)
+        for p_title, p_si, p_kind, p_idx in entry_drops:
+            if p_kind == "sense":
+                sense_drops[p_title].add(p_si)
+            elif p_kind in {"ex", "litEx"}:
+                sub_drops[(p_title, p_si, p_kind)].add(p_idx)
+        for (p_title, p_si, p_kind), idxs in sub_drops.items():
+            slist = entries_out.get(p_title)
+            if not slist or p_si >= len(slist):
+                continue
+            sub_l = slist[p_si].get(p_kind)
+            if not isinstance(sub_l, list):
+                continue
+            kept_sub = [x for i_x, x in enumerate(sub_l) if i_x not in idxs]
+            dropped_n += len(sub_l) - len(kept_sub)
+            if kept_sub:
+                slist[p_si][p_kind] = kept_sub
+            else:
+                slist[p_si].pop(p_kind, None)
+        for p_title, idxs in sense_drops.items():
+            slist = entries_out.get(p_title)
+            if not slist:
+                continue
+            kept_s = [s for i_s, s in enumerate(slist) if i_s not in idxs]
+            dropped_n += len(slist) - len(kept_s)
+            if kept_s:
+                entries_out[p_title] = kept_s
+            else:
+                del entries_out[p_title]
+        print(f"Applied {dropped_n} entry_drop removals (from {len(entry_drops)} rules)")
 
     # Write intermediate JSONL + bundle + issues
     with (args.out_dir / "headwords.jsonl").open("w", encoding="utf-8") as fh:

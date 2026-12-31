@@ -1808,3 +1808,15 @@ entry_patch	黃瓜|0|sense|0	r	vông kwa and net kwa	vông kwa or net kwa		lenfi
 entry_patch	點|0|ex|5	r	tiám tən	tiám ten		lenfix:flash_mac_04:L55135:修正羅馬字 OCR 錯字：tən -> ten
 entry_patch	點燈|0|sense|0	r	tiám tən	tiám ten		lenfix:flash_mac_04:L55135:修正羅馬字 OCR 錯字：tən -> ten
 entry_patch	𠊎去來|0|sense|0	r	nyái hì lói	ngái hì lói		lenfix:flash_mac_01:L12544:OCR誤字：nyái→ngái（𠊎）
+entry_patch	句多|0|sense|0	h	句多	夠		pdf:p287 ⿰句多=夠(keu5)
+entry_patch	山魚胡鰍|0|sense|0	h	山魚胡鰍	山鰗鰍		md:L63941 ⿰魚胡=鰗
+entry_patch	日報|0|sense|0	r	jit pàu	nyit pàu		md:L41622 jit→nyit(日)
+entry_patch	譏謗|0|sense|0	r	khuúi póng	khúi póng		md:L44293 khuúi→khúi
+entry_patch	謗|0|ex|1	r	khuúi póng	khúi póng		md:L44293 khuúi→khúi
+entry_patch	炆肉|0|sense|0	r	vûu nyuk	vûn nyuk		md:L39583 vûu→vûn
+entry_patch	䙎|0|ex|0	h	鸂鶒	鸂		pdf:p171 單字鸂Hai
+entry_patch	鸂鶒|0|sense|0	h	鸂鶒	鸂		pdf:p171 單字鸂Hai
+entry_drop	主切|0|sense|0					garble:L62352 more ing hu 損毀殘行
+entry_drop	生我|0|sense|0					dup:金錢豹 OCR錯亂複行
+entry_patch	鰍|0|ex|1	h	山魚胡鰍	山鰗鰍		md:L63941 ⿰魚胡=鰗
+entry_drop	豹|0|ex|2					dup:金錢豹 OCR錯亂複行

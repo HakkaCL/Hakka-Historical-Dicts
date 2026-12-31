@@ -567,6 +567,9 @@ def rey_phrase_to_hpp(
             elif not is_ou_paren and len(before_toks) + len(after_toks) != len(han_chars):
                 if len(before_toks) + len(inner_toks) + len(after_toks) == len(han_chars):
                     alt_lists = [before_toks + inner_toks + after_toks]
+                elif len(inner_toks) == 2 and len(before_toks) >= 1 and len(before_toks) - 1 + len(inner_toks) + len(after_toks) == len(han_chars):
+                    # Fused colloquial syllable + 2-syllable etymology note, e.g. `moé (mǧ oí) kaò`
+                    alt_lists.append(before_toks[:-1] + inner_toks + after_toks)
 
     seen_out: list[str] = []
     for seq in alt_lists:
@@ -1390,6 +1393,25 @@ def load_corrections(path: Path | None) -> tuple[list[tuple[str, re.Pattern[str]
     return char_rules, entry_patches
 
 
+def load_entry_drops(path: Path | None) -> set[tuple[str, int, str, int]]:
+    """Load optional `kind=entry_drop` rows (key=`title|sense_idx|sub_kind|sub_idx`)."""
+    drops: set[tuple[str, int, str, int]] = set()
+    if not path or not path.exists():
+        return drops
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        if not raw.strip() or raw.startswith("#"):
+            continue
+        parts = raw.split("\t")
+        if len(parts) < 2 or parts[0].strip() != "entry_drop":
+            continue
+        kparts = parts[1].strip().split("|")
+        if len(kparts) == 4:
+            title, si_s, skind, idx_s = kparts
+            if skind in {"sense", "ex", "litEx"}:
+                drops.add((title, int(si_s), skind, int(idx_s)))
+    return drops
+
+
 def apply_char_syl_corrections(
     hak: str,
     hpp: str,
@@ -1432,8 +1454,9 @@ def main() -> None:
     ap.add_argument("--export-shards-dir", type=Path, default=None, help="Optional dir to also write 256 FNV-1a shards (x000..x255.json)")
     args = ap.parse_args()
     char_rules, entry_patches = load_corrections(args.corrections)
-    if char_rules or entry_patches:
-        print(f"Loaded corrections: {len(char_rules)} char_syl_ocr rules, {len(entry_patches)} entry_patch targets")
+    entry_drops = load_entry_drops(args.corrections)
+    if char_rules or entry_patches or entry_drops:
+        print(f"Loaded corrections: {len(char_rules)} char_syl_ocr rules, {len(entry_patches)} entry_patch targets, {len(entry_drops)} entry_drop targets")
 
     MD_PATH = args.md
     UNIHAN_IRG = args.unihan
@@ -1898,6 +1921,41 @@ def main() -> None:
                 if len(dest) < 6:
                     dest.append(s_obj)
         print(f"Applied {applied_patches} entry_patch corrections (renamed {len(pending_moves)} compound senses)")
+
+    # Apply targeted entry_drop removals (verified OCR ghost/duplicate rows)
+    if entry_drops:
+        dropped_n = 0
+        sense_drops: dict[str, set[int]] = defaultdict(set)
+        sub_drops: dict[tuple[str, int, str], set[int]] = defaultdict(set)
+        for p_title, p_si, p_kind, p_idx in entry_drops:
+            if p_kind == "sense":
+                sense_drops[p_title].add(p_si)
+            elif p_kind in {"ex", "litEx"}:
+                sub_drops[(p_title, p_si, p_kind)].add(p_idx)
+        for (p_title, p_si, p_kind), idxs in sub_drops.items():
+            slist = entries_out.get(p_title)
+            if not slist or p_si >= len(slist):
+                continue
+            sub_l = slist[p_si].get(p_kind)
+            if not isinstance(sub_l, list):
+                continue
+            kept_sub = [x for i_x, x in enumerate(sub_l) if i_x not in idxs]
+            dropped_n += len(sub_l) - len(kept_sub)
+            if kept_sub:
+                slist[p_si][p_kind] = kept_sub
+            else:
+                slist[p_si].pop(p_kind, None)
+        for p_title, idxs in sense_drops.items():
+            slist = entries_out.get(p_title)
+            if not slist:
+                continue
+            kept_s = [s for i_s, s in enumerate(slist) if i_s not in idxs]
+            dropped_n += len(slist) - len(kept_s)
+            if kept_s:
+                entries_out[p_title] = kept_s
+            else:
+                del entries_out[p_title]
+        print(f"Applied {dropped_n} entry_drop removals (from {len(entry_drops)} rules)")
 
     buckets: list[dict[str, object]] = [{} for _ in range(NUM_BUCKETS)]
     for title, trimmed in entries_out.items():

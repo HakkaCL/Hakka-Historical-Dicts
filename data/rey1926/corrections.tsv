@@ -1009,7 +1009,8 @@ entry_patch	生|2|ex|0	h	生意	生理		ocr3b:意→理(li1, 生理=commerce)
 entry_patch	生|2|ex|4	h	生好	好生		ocr3b:音序作好生(hau3 sien1)
 entry_patch	生乎|0|sense|0	h	生乎	生手		ocr3b:乎→手(shu3, 生手=novice)
 entry_patch	生好|0|sense|0	h	生好	好生		ocr3b:音序作好生(hau3 sien1)
-entry_patch	生意|0|sense|0	h	生意	習生理		lenfix:flash_rey_04:L53522:據讀音 sǐp 與字頭「習」補回脫漏之「習」字
+entry_patch	生意|0|sense|0	h	生意	生理		ocr3b:意→理(li1, 生理=commerce)
+entry_patch	生理|2|sense|0	h	生理	習生理		lenfix:flash_rey_04:L53522:據讀音 sǐp 與字頭「習」補回脫漏之「習」字
 entry_patch	生流苦|0|sense|0	h	生流苦	生流苔		ocr3b:苦→苔(toi2, 長苔)
 entry_patch	生理|1|sense|0	g	commerce (V.	commerce (V. 生 sēn).		dsh:shard_1:L52349
 entry_patch	生理|1|sense|0	r	sēn lī)	sēn lī		dsh:shard_1:L52349
@@ -3638,3 +3639,179 @@ entry_patch	齒|0|ex|4	g	ɤm belle voix.	belle voix.		lenfix:flash_rey_05:L57529
 entry_patch	齒|0|ex|4	r	haò tchè	haò tchè ŷm		lenfix:flash_rey_05:L57529:移回溢入釋義的讀音並修正 OCR 錯字 ɤm→ŷm
 entry_patch	龇手軛|0|sense|0	h	龇手軛	手鈪		lenfix:rey_01:L1236:刪衍字龇，|還原鈪
 entry_patch	𦑜|0|ex|0	h	羽翼𦑜	翼𦑜		lenfix:flash_rey_02:L14083:刪去無讀音之贅字「羽」（對照同條翼甲）
+entry_patch	麥麩楊|0|sense|0	h	麥麩楊	麩楊		pdf:p159 麥為麩偏旁滲入
+entry_patch	麩|0|ex|0	h	麥麩楊	麩楊		pdf:p159 麥為麩偏旁滲入
+entry_patch	愚|0|litEx|1	h	丙屏處靜愚	屏處靜隅		pdf:p194 丙為隅構件滲入
+entry_patch	孝|0|ex|0	h	子孝敬父母	孝敬父母		pdf:p227 子為孝下半滲入
+entry_patch	雜舖貨舖|0|sense|0	h	雜舖貨舖	雜貨舖		pdf:p828 雜|貨|誤多展開一舖
+entry_patch	產土產|0|sense|0	h	產土產	土產		pdf:p842 |土|誤多展開一產
+entry_patch	朝|0|ex|0	h	朝朝夜	朝夜		pdf:p983 朝|夜重複字頭
+entry_patch	朝朝夜|0|sense|0	h	朝朝夜	朝夜		pdf:p983 朝|夜重複字頭
+entry_patch	腿|0|ex|0	h	骰後腿	後腿		pdf:p1164 骰為腿異體字頭
+entry_patch	骰後腿|0|sense|0	h	骰後腿	後腿		pdf:p1164 骰為腿異體字頭
+entry_patch	鳥風鴛|0|sense|0	h	鳥風鴛	風鳶		pdf:p1391 鳥為鳶下半滲入
+entry_patch	鳥風鴛|0|sense|0	r	foāng yān	foūng yān		pdf:p1391 修foāng→foūng
+entry_patch	鴛|0|ex|1	h	鳥風鴛	風鳶		pdf:p1391 鳥為鳶下半滲入
+entry_patch	鴛|0|ex|1	r	foāng yān	foūng yān		pdf:p1391 修foāng→foūng
+entry_patch	須牛頦腮|0|sense|0	h	須牛頦腮	牛頦腮		pdf:p277 須為頁部偏旁滲入
+entry_patch	頦|0|ex|0	h	須牛頦腮	牛頦腮		pdf:p277 須為頁部偏旁滲入
+entry_patch	嫌|2|ex|0	h	姑渾身都嫌	渾身都嫌		pdf:p277 姑為字頭殘部滲入
+entry_patch	與|0|ex|0	h	與相與	相與		pdf:p1366 |相|誤多展開一與
+entry_patch	與相與|0|sense|0	h	與相與	相與		pdf:p1366 |相|誤多展開一與
+entry_patch	唶|0|ex|1	h	姐唶郎	姐郎		pdf:p1242 姐|郎誤多展開
+entry_patch	姐唶郎|0|sense|0	h	姐唶郎	姐郎		pdf:p1242 姐|郎誤多展開
+entry_patch	大刀踺|0|sense|0	h	大刀踺	刀尖		pdf:p1245 尖字頭刀|尖
+entry_patch	踺|1|ex|3	h	大刀踺	刀尖		pdf:p1245 尖字頭刀|尖
+entry_patch	席草績|0|sense|0	h	席草績	草席		pdf:p1244 席草|誤多展開
+entry_patch	績|0|ex|3	h	席草績	草席		pdf:p1244 席草|誤多展開
+entry_patch	廈矩濩|0|sense|0	h	廈矩濩	矩濩		pdf:p1349 廈為字頭偏旁滲入
+entry_patch	濩|0|ex|0	h	廈矩濩	矩濩		pdf:p1349 廈為字頭偏旁滲入
+entry_patch	埏八焉|0|sense|0	h	埏八焉	八埏		md:L77550 埏八| pât yân
+entry_patch	焉|1|ex|1	h	埏八焉	八埏		md:L77550 埏八| pât yân
+entry_patch	老兄弟|0|sense|0	h	老兄弟	老兄		pdf:p1089 老兄| laò hioung
+entry_patch	牛軛牛軛|0|sense|0	h	牛軛牛軛	牛軛		pdf:p43 刪重複牛軛
+entry_patch	牛軛牛軛|0|sense|0	r	(軛) nioá âc	nioû âc		pdf:p43 修(軛)nioá→nioû
+entry_patch	軛|0|ex|0	h	牛軛牛軛	牛軛		pdf:p43 刪重複牛軛
+entry_patch	軛|0|ex|0	r	(軛) nioá âc	nioû âc		pdf:p43 修(軛)nioá→nioû
+entry_patch	捱|0|ex|3	r	aɪ	aī ȳm		pdf:p44 音 aī ȳm
+entry_patch	捱|0|ex|3	g	ɯm prononciation défectueuse; différence de proronciation.	prononciation défectueuse; différence de prononciation.		pdf:p44 移回讀音並修拼寫
+entry_patch	捱音|0|sense|0	r	aɪ	aī ȳm		pdf:p44 音 aī ȳm
+entry_patch	捱音|0|sense|0	g	ɯm prononciation défectueuse; différence de proronciation.	prononciation défectueuse; différence de prononciation.		pdf:p44 移回讀音並修拼寫
+entry_patch	笭|0|ex|2	r	t’ȏt lîn lîn chĭt	t’ôt lîn chĭt		pdf:p559 刪原稿重印lîn
+entry_patch	脫零食|0|sense|0	r	t’ȏt lîn lîn chĭt	t’ôt lîn chĭt		pdf:p559 刪原稿重印lîn
+entry_patch	男十汗睡|0|sense|0	h	男十汗睡	鼾睡		pdf:p280 鼾209,3 hón choé·
+entry_patch	半児捥歌|0|sense|0	h	半児捥歌	輓歌		pdf:p1335 輓159,7 vàn kō
+entry_patch	捥|0|ex|0	h	半児捥歌	輓歌		pdf:p1335 輓159,7 vàn kō
+entry_patch	新薪曰|0|sense|0	h	新薪曰	薪舅		pdf:p418 舅134,7 sīm k'ioū
+entry_patch	新薪曰|0|sense|0	r	sūm k'ioū	sīm k'ioū		pdf:p418 修sūm→sīm
+entry_patch	薪|0|ex|0	h	新薪曰	薪舅		pdf:p418 舅134,7 sīm k'ioū
+entry_patch	薪|0|ex|0	r	sūm k'ioū	sīm k'ioū		pdf:p418 修sūm→sīm
+entry_patch	歌|0|ex|0	h	當歌窰	闇窰		pdf:p46 闇169,9 ám yaô
+entry_patch	歌|0|ex|0	r	hím yaô	ám yaô		pdf:p46 闇169,9 ám yaô
+entry_patch	當歌窰|0|sense|0	h	當歌窰	闇窰		pdf:p46 闇169,9 ám yaô
+entry_patch	當歌窰|0|sense|0	r	hím yaô	ám yaô		pdf:p46 闇169,9 ám yaô
+entry_patch	右溯畫|0|sense|0	h	右溯畫	淜湱		md:L74436/L45651 淜湱 p'ên vǎc
+entry_patch	黛|0|ex|0	h	黛黛	靑黛		pdf:p1135 靑| ts'iāng t'oí
+entry_patch	黛|0|ex|0	r	t'oi	ts'iāng t'oí		pdf:p1135 靑| ts'iāng t'oí
+entry_patch	黛黛|0|sense|0	h	黛黛	靑黛		pdf:p1135 靑| ts'iāng t'oí
+entry_patch	黛黛|0|sense|0	r	t'oi	ts'iāng t'oí		pdf:p1135 靑| ts'iāng t'oí
+entry_patch	閔|0|ex|1	h	魚閔魚油	鰵魚油		md:L38471 每文=鰵(men1)
+entry_patch	魚閔魚油|0|sense|0	h	魚閔魚油	鰵魚油		md:L38471 每文=鰵(men1)
+entry_patch	蹲|0|ex|2	h	蹲貽	蹲胎		md:L73824 胎(t'oī)
+entry_patch	蹲|0|ex|2	r	ts'oún	ts'oún t'oī		md:L73824 t'oz→t'oī
+entry_patch	蹲貽|0|sense|0	h	蹲貽	蹲胎		md:L73824 胎(t'oī)
+entry_patch	蹲貽|0|sense|0	r	ts'oún	ts'oún t'oī		md:L73824 t'oz→t'oī
+entry_patch	一條街|1|sense|0	r	ýt t'iaô	ýt t'iaô kiai		finalfix:補回詞義中夾帶的讀音並修正OCR kiaz→kiai
+entry_patch	一條街|1|sense|0	g	kiaz. une rue.	une rue.		finalfix:補回詞義中夾帶的讀音並修正OCR kiaz→kiai
+entry_patch	不知階級|0|sense|0	r	poût	poût tī kiaī k'îp		finalfix:合併讀音並修正OCR tr→tī；iai韻母已有效
+entry_patch	不知階級|0|sense|0	g	tr kiaī k'îp ne pas connaître les grades.	ne pas connaître les grades.		finalfix:合併讀音並修正OCR tr→tī；iai韻母已有效
+entry_patch	階|0|ex|0	r	poût	poût tī kiaī k'îp		finalfix:合併讀音並修正OCR tr→tī；iai韻母已有效
+entry_patch	階|0|ex|0	g	tr kiaī k'îp ne pas connaître les grades.	ne pas connaître les grades.		finalfix:合併讀音並修正OCR tr→tī；iai韻母已有效
+entry_patch	事屬兩難|0|sense|0	r	sé	sé choǔc leòng nân		finalfix:合併讀音並修正OCR choćc→choǔc；eong韻母已有效
+entry_patch	事屬兩難|0|sense|0	g	choćc leòng nân dilemme.	dilemme.		finalfix:合併讀音並修正OCR choćc→choǔc；eong韻母已有效
+entry_patch	偶|0|litEx|1	r	leóng gneou yóun oí	leóng gneou yóun oí ng̃ tchà		finalfix:還原合字OCR ngchà→ng̃ tchà（吾者）
+entry_patch	偶|0|litEx|1	g	ngchà l'époux a dit: si quelqu'un m'aime... (I. J.)	l'époux a dit: si quelqu'un m'aime... (I. J.)		finalfix:還原合字OCR ngchà→ng̃ tchà（吾者）
+entry_patch	先|0|ex|0	h	日	我先到兩日		finalfix:據原文L52316補全被截斷的「我先到兩」並合併讀音
+entry_patch	先|0|ex|0	r	ngaí siēn	ngaí siēn taó leòng gnǐt		finalfix:據原文L52316補全被截斷的「我先到兩」並合併讀音
+entry_patch	先|0|ex|0	g	taó leòng gnǐt je suis arrivé deux jours avant.	je suis arrivé deux jours avant.		finalfix:據原文L52316補全被截斷的「我先到兩」並合併讀音
+entry_patch	八両|0|sense|0	h	八両	你兩儕都合倒裡一儕半斤一儕八両		finalfix:跨頁合併L14063+L14067並補「合」與完整讀音
+entry_patch	八両|0|sense|0	r	gnî leòng sâ	gnî leòng sâ tou kâc taò-lê, ỹt sâ pán kîn ỹt sâ pât leõng		finalfix:跨頁合併L14063+L14067並補「合」與完整讀音
+entry_patch	八両|0|sense|0	g	tou kâc taò-lê, , ỹt sâ pán kîn ỹt sâ pât leõng vous vous valez bien tous les deux, l'un pèse une demi-livre, l'autre 8 onces (qui est le même poids).	vous vous valez bien tous les deux, l'un pèse une demi-livre, l'autre 8 onces (qui est le même poids).		finalfix:跨頁合併L14063+L14067並補「合」與完整讀音
+entry_patch	叒|0|ex|2	r	gnî tch'oût	gnî tch'oût hī, t'õ yoì hí k'ón yoû k'ioǔc yoū sîn mô		finalfix:合併讀音並修正OCR hñ→hī、k'ioǐc→k'ioǔc；ioi韻母已有效
+entry_patch	叒|0|ex|2	g	hñ, t'õ yoì hí k'ón yoû k'ioǐc yoū sîn mô puisque vous allez au marché, voyez donc s'il y a des lettres à la poste.	puisque vous allez au marché, voyez donc s'il y a des lettres à la poste.		finalfix:合併讀音並修正OCR hñ→hī、k'ioǐc→k'ioǔc；ioi韻母已有效
+entry_patch	只|0|ex|2	r	leòng	leòng ké gnîn mó fâp, tchît têt t'oúng ts'ai hí		finalfix:斷開黏連 kégnín→ké gnîn 並合併讀音
+entry_patch	只|0|ex|2	g	kégnín mó fâp, tchît têt t'oúng ts'ai hí ils se virent tous les deux dans la nécessité de suivre les satellites.	ils se virent tous les deux dans la nécessité de suivre les satellites.		finalfix:斷開黏連 kégnín→ké gnîn 並合併讀音
+entry_patch	和|0|ex|2	r	leòng ké gnín fô haò	leòng ké gnín fô haò lé		finalfix:斷開黏連 léils→lé + ils
+entry_patch	和|0|ex|2	g	léils se sont réconciliés tous les deux.	ils se sont réconciliés tous les deux.		finalfix:斷開黏連 léils→lé + ils
+entry_patch	增|0|litEx|0	r	leāng sè heoú	leāng sè heoú, gnět ts'iět ý tsén		finalfix:斷開黏連 gněts'iět→gnět ts'iět；eang韻母已有效
+entry_patch	增|0|litEx|0	g	gněts'iět ý tsén après son baptême son zèle ne fut que plus ardent. (V. S.)	après son baptême son zèle ne fut que plus ardent. (V. S.)		finalfix:斷開黏連 gněts'iět→gnět ts'iět；eang韻母已有效
+entry_patch	壤|0|litEx|1	r	k'ò kián leòng	k'ò kián leòng kaó tjē loún ché kâc t'iēn yóng		finalfix:斷開句點黏連 kaó.tjē→kaó tjē 並合併讀音
+entry_patch	壤|0|litEx|1	g	kaó.tjē loún ché kâc t'iēn yóng on voit par là que les deux religions sont aussi éloignées l'une de l'autre que le ciel l'est de la terre. (C. P.)	on voit par là que les deux religions sont aussi éloignées l'une de l'autre que le ciel l'est de la terre. (C. P.)		finalfix:斷開句點黏連 kaó.tjē→kaó tjē 並合併讀音
+entry_patch	天街|0|sense|0	r	t'iēn	t'iēn kiai		finalfix:合併讀音並修正OCR kiar→kiai；iai韻母已有效
+entry_patch	天街|0|sense|0	g	kiar voie lactée.	voie lactée.		finalfix:合併讀音並修正OCR kiar→kiai；iai韻母已有效
+entry_patch	孻子|2|sense|0	h	孻子	賣別外教人做孻子		finalfix:據L72633與詞頭「做」補全詞條漢字與讀音
+entry_patch	孻子|2|sense|0	r	maí poun ngoé·	maí poun ngoé· kaó gnín tsó laí tzè		finalfix:據L72633與詞頭「做」補全詞條漢字與讀音
+entry_patch	孻子|2|sense|0	g	kaó gnín tsó laí tzè vendu aux païens comme fils.	vendu aux païens comme fils.		finalfix:據L72633與詞頭「做」補全詞條漢字與讀音
+entry_patch	尲|0|ex|3	r	chǐp	chǐp ké· gnin poūn kioù ké· ts'iên poût kām poût kiaí		finalfix:斷開黏連 ké·gnin 並修正OCR poān→poūn；iai韻母已有效
+entry_patch	尲|0|ex|3	g	ké·gnin poān kioù ké· ts'iên poût kām poût kiaí neuf sapèques à partager entre dix, c'est embarrassant.	neuf sapèques à partager entre dix, c'est embarrassant.		finalfix:斷開黏連 ké·gnin 並修正OCR poān→poūn；iai韻母已有效
+entry_patch	展|1|litEx|0	r	ts'aí chǐp sé	ts'aí chǐp sé ká tchàn k'oī leòng choù		finalfix:斷開黏連 kátchàn→ká tchàn 並合併讀音
+entry_patch	展|1|litEx|0	g	kátchàn k'oī leòng choù les bras étendus sur la Croix. (I. J.)	les bras étendus sur la Croix. (I. J.)		finalfix:斷開黏連 kátchàn→ká tchàn 並合併讀音
+entry_patch	帶斫聖寵|0|sense|0	r	tái tch'ǒc chín	tái tch'ǒc chín tch'oùng		finalfix:合併讀音並修正OCR tch'qùng→tch'oùng
+entry_patch	帶斫聖寵|0|sense|0	g	tch'qùng être en état de grâce.	être en état de grâce.		finalfix:合併讀音並修正OCR tch'qùng→tch'oùng
+entry_patch	惕|0|litEx|1	r	tchoúng	tchoúng kiai t'ît yân		finalfix:合併讀音並修正OCR kiaž→kiai
+entry_patch	惕|0|litEx|1	g	kiaž t'ît yân ils en furent tous-consternés. (Pr.)	ils en furent tous-consternés. (Pr.)		finalfix:合併讀音並修正OCR kiaž→kiai
+entry_patch	愁|0|ex|5	r	ngaî loî chît	ngaî loî chît ŷt pî tsiou kiaì ngaî seoû sîm		finalfix:合併讀音並修正OCR Ṣît→ŷt；iai韻母已有效
+entry_patch	愁|0|ex|5	g	Ṣît pî tsiou kiaì ngaî seoû sîm je vais boire un coup pour chasser ma mélancolie.	je vais boire un coup pour chasser ma mélancolie.		finalfix:合併讀音並修正OCR Ṣît→ŷt；iai韻母已有效
+entry_patch	捉|0|ex|3	r	miaó koūng haò tsōc laò	miaó koūng haò tsōc laò tch'où		finalfix:合併讀音並修正OCR tch'cù→tch'où
+entry_patch	捉|0|ex|3	g	tch'cù les chats sont faits pour prendre les rats.	les chats sont faits pour prendre les rats.		finalfix:合併讀音並修正OCR tch'cù→tch'où
+entry_patch	擊|0|ex|4	r	koūng kȋt châng	koūng kȋt châng tch'ê		finalfix:合併讀音並修正OCR tshè→tch'ê
+entry_patch	擊|0|ex|4	g	tshè attaquer une ville.	attaquer une ville.		finalfix:合併讀音並修正OCR tshè→tch'ê
+entry_patch	攻擊城池|0|sense|0	r	koūng kȋt châng	koūng kȋt châng tch'ê		finalfix:合併讀音並修正OCR tshè→tch'ê
+entry_patch	攻擊城池|0|sense|0	g	tshè attaquer une ville.	attaquer une ville.		finalfix:合併讀音並修正OCR tshè→tch'ê
+entry_patch	斷|2|ex|2	r	ngaî tsó Ṣt tchâc	ngaî tsó ŷt tchâc leáng poūn gnî t'ôn		finalfix:合併讀音並修正OCR Ṣt→ŷt；eang韻母已有效
+entry_patch	斷|2|ex|2	g	leáng poūn gnî t'ôn je vais te faire une charade à deviner.	je vais te faire une charade à deviner.		finalfix:合併讀音並修正OCR Ṣt→ŷt；eang韻母已有效
+entry_patch	柑汁|0|sense|0	r	kām	kām tchîp		finalfix:合併讀音並修正OCR tchîḫ→tchîp，保留互見釋義
+entry_patch	柑汁|0|sense|0	g	tchîḫ 米 | 水 mì kām chouì même sens.	米 | 水 mì kām chouì même sens.		finalfix:合併讀音並修正OCR tchîḫ→tchîp，保留互見釋義
+entry_patch	梁|0|ex|1	r	àn t’aí ke͘ kiān fông, oí fóng leóng ke͘ kōng	àn t’aí ke͘ kiān fông, oí fóng leóng ke͘ kōng leòng tcháng tchoù koú		finalfix:跨頁合併讀音；eong韻母已有效
+entry_patch	梁|0|ex|1	g	leòng tcháng tchoù koú pour une si grande chambre il faudra bien deux grosses poutres (pour supporter les poutrelles du plancher) pour que ce soit solide.	pour une si grande chambre il faudra bien deux grosses poutres (pour supporter les poutrelles du plancher) pour que ce soit solide.		finalfix:跨頁合併讀音；eong韻母已有效
+entry_patch	綽|0|ex|1	r	foú kǎ tǒ yoáng	foú kǎ tǒ yoúng leông chít chôc y		finalfix:修正OCR yoáng→yoúng（傭）並刪多餘 j
+entry_patch	綽|0|ex|1	g	leông chít chôc j y combien y a-t-il de serviteurs à gage dans la maison de mon père, qui ont du pain en abondance. (Luc, xv. 17)	combien y a-t-il de serviteurs à gage dans la maison de mon père, qui ont du pain en abondance. (Luc, xv. 17)		finalfix:修正OCR yoáng→yoúng（傭）並刪多餘 j
+entry_patch	聲音嘹霓|0|sense|0	r	chāng	chāng ỹm liaô leóng		finalfix:合併讀音並修正OCR Ÿm→ỹm；eong韻母已有效
+entry_patch	聲音嘹霓|0|sense|0	g	Ÿm liaô leóng sa voix est claire et distincte.	sa voix est claire et distincte.		finalfix:合併讀音並修正OCR Ÿm→ỹm；eong韻母已有效
+entry_patch	英|0|ex|5	r	yīn hióúng sò kián	yīn hioúng sò kián kiai t'oúng		finalfix:合併讀音並修正OCR kiaiz→kiai
+entry_patch	英|0|ex|5	g	kiaiz t'óúng les beaux esprits se rencontrent.	les beaux esprits se rencontrent.		finalfix:合併讀音並修正OCR kiaiz→kiai
+entry_patch	萬|0|litEx|1	r	ván ŷt maó	ván ŷt maó leāng liao kiān tchìn		finalfix:合併讀音並修正OCR lcāng→leāng；eang韻母已有效
+entry_patch	萬|0|litEx|1	g	lcāng liao kiān tchìn dans le cas où l'on aurait indignement reçu la Confirmation. (Cat.)	dans le cas où l'on aurait indignement reçu la Confirmation. (Cat.)		finalfix:合併讀音並修正OCR lcāng→leāng；eang韻母已有效
+entry_patch	蔬|0|litEx|0	h	獨小	何以譬天國似乎芥實其較諸蔬獨小		finalfix:據L50606補全被截斷漢字並刪「hó j y」多餘 j 及問號
+entry_patch	蔬|0|litEx|0	r	hó	hó y p'ít t'iēn kouēt sé foṵ kiaí chǐt, k'i kaò tchoṵ sé t'oṵc siaò		finalfix:據L50606補全被截斷漢字並刪「hó j y」多餘 j 及問號
+entry_patch	蔬|0|litEx|0	g	j y p'ít t'iēn kouēt sé foṵ? kiaí chǐt, k'i kaò tchoṵ sé t'oṵc siaò à quoi comparerai-je le royaume des cieux ? à la graine de senevé, elle paraît la plus petite de tous les légumes. (V. J.)	à quoi comparerai-je le royaume des cieux ? à la graine de senevé, elle paraît la plus petite de tous les légumes. (V. J.)		finalfix:據L50606補全被截斷漢字並刪「hó j y」多餘 j 及問號
+entry_patch	衝|0|ex|4	r	yoǔc sē kiai	yoǔc sē kiai kiệt kôc tchoung sim lì tch'oung t'oung		finalfix:跨頁合併讀音並修正OCR là→lì（理）
+entry_patch	衝|0|ex|4	g	kiệt kôc tchoung sim là tch'oung t'oung la volonté donne la direction de toutes les impulsions du cœur. (Rev.)	la volonté donne la direction de toutes les impulsions du cœur. (Rev.)		finalfix:跨頁合併讀音並修正OCR là→lì（理）
+entry_patch	許|1|litEx|1	r	y gní pī	y gní pī tjé tsóc chóng, kâc leòng tch'âc hì		finalfix:斷開黏連 tjétsóc→tjé tsóc 並合併讀音
+entry_patch	許|1|litEx|1	g	tjétsóc chóng, kâc leòng tch'âc hì mettez deux verres sur une table à trois pieds de distance l'un de l'autre. (Div.)	mettez deux verres sur une table à trois pieds de distance l'un de l'autre. (Div.)		finalfix:斷開黏連 tjétsóc→tjé tsóc 並合併讀音
+entry_patch	趵|1|ex|2	r	leòng	leòng ké· t'ién tch'ā touí touí ts'á loú siōng foúng		finalfix:斷開黏連 ké·t'ién→ké· t'ién 並合併讀音
+entry_patch	趵|1|ex|2	g	ké·t'ién tch'ā touí touí ts'á loú siōng foúng les deux tramways se rencontrent juste à l'embranchement.	les deux tramways se rencontrent juste à l'embranchement.		finalfix:斷開黏連 ké·t'ién→ké· t'ién 並合併讀音
+entry_patch	透|0|ex|2	h	透惊	透凉		finalfix:據下條L61898修正OCR 惊→凉、t'e què→t'eoù、ie→le
+entry_patch	透|0|ex|2	r	t'e	t'eoù leông		finalfix:據下條L61898修正OCR 惊→凉、t'e què→t'eoù、ie→le
+entry_patch	透|0|ex|2	g	què leông prendre ie frais.	prendre le frais.		finalfix:據下條L61898修正OCR 惊→凉、t'e què→t'eoù、ie→le
+entry_patch	透惊|0|sense|0	h	透惊	透凉		finalfix:據下條L61898修正OCR 惊→凉、t'e què→t'eoù、ie→le
+entry_patch	透惊|0|sense|0	r	t'e	t'eoù leông		finalfix:據下條L61898修正OCR 惊→凉、t'e què→t'eoù、ie→le
+entry_patch	透惊|0|sense|0	g	què leông prendre ie frais.	prendre le frais.		finalfix:據下條L61898修正OCR 惊→凉、t'e què→t'eoù、ie→le
+entry_patch	邅|0|ex|1	r	tsoun	tsoun choù chǐp kiaí		finalfix:合併讀音並修正OCR ckoù→choù（守）
+entry_patch	邅|0|ex|1	g	ckoù chǐp kiaí observer fidèlement les dix commandements.	observer fidèlement les dix commandements.		finalfix:合併讀音並修正OCR ckoù→choù（守）
+entry_patch	邅守十誠|0|sense|0	r	tsoun	tsoun choù chǐp kiaí		finalfix:合併讀音並修正OCR ckoù→choù（守）
+entry_patch	邅守十誠|0|sense|0	g	ckoù chǐp kiaí observer fidèlement les dix commandements.	observer fidèlement les dix commandements.		finalfix:合併讀音並修正OCR ckoù→choù（守）
+entry_patch	酣|0|litEx|1	r	leòng kioun t'iám tchán	leòng kioun t'iám tchán ŷt gnǐt		finalfix:合併讀音並修正OCR Ṣyt→ŷt（一）
+entry_patch	酣|0|litEx|1	g	Ṣyt gnǐt les deux armées se battirent avec acharnement pendant un jour. (V. S.)	les deux armées se battirent avec acharnement pendant un jour. (V. S.)		finalfix:合併讀音並修正OCR Ṣyt→ŷt（一）
+entry_patch	鈎松仁|0|sense|0	r	keoū ts'ioūng	keoū ts'ioūng yn		finalfix:合併讀音並修正OCR ʃn→yn（仁）
+entry_patch	鈎松仁|0|sense|0	g	ʃn faire tomber la résine de pin en la grattant avec un fer recourbé.	faire tomber la résine de pin en la grattant avec un fer recourbé.		finalfix:合併讀音並修正OCR ʃn→yn（仁）
+entry_patch	鑽營|0|sense|0	r	tsōn	tsōn yn		finalfix:合併讀音並修正OCR ʒn→yn（營）
+entry_patch	鑽營|0|sense|0	g	ʒn intriguer, machiner.	intriguer, machiner.		finalfix:合併讀音並修正OCR ʒn→yn（營）
+entry_patch	限|0|ex|1	r	ché gnín kián voún tjē	ché gnín kián voún tjē kiaí hán		finalfix:還原斷行截斷讀音 k→kiaí（界）並合併讀音
+entry_patch	限|0|ex|1	g	k hán la sphère des connaissances humaines.	la sphère des connaissances humaines.		finalfix:還原斷行截斷讀音 k→kiaí（界）並合併讀音
+entry_patch	限|0|ex|2	r	t'iēn tchoù voû hán voû	t'iēn tchoù voû hán voû leóng		finalfix:跨行合併讀音；eong韻母已有效
+entry_patch	限|0|ex|2	g	leóng Dieu est infini, immense.	Dieu est infini, immense.		finalfix:跨行合併讀音；eong韻母已有效
+entry_patch	領|2|ex|2	r	ngaî tsó y̑t ke͘ leâng	ngaî tsó y̑t ke͘ leâng poūn gnì t’ôn		finalfix:跨頁合併讀音；eang韻母已有效
+entry_patch	領|2|ex|2	g	poūn gnì t’ôn devine cette charade (je te fais une charade pour que tu devines).	devine cette charade (je te fais une charade pour que tu devines).		finalfix:跨頁合併讀音；eang韻母已有效
+entry_patch	顛|0|ex|4	r	tiēn taò ōn	tiēn taò ōn p'aî		finalfix:合併讀音並修正OCR b'aí→p'aî（排）
+entry_patch	顛|0|ex|4	g	b'aí il a fait tout le contraire.	il a fait tout le contraire.		finalfix:合併讀音並修正OCR b'aí→p'aî（排）
+entry_patch	顛倒安排|0|sense|0	r	tiēn taò ōn	tiēn taò ōn p'aî		finalfix:合併讀音並修正OCR b'aí→p'aî（排）
+entry_patch	顛倒安排|0|sense|0	g	b'aí il a fait tout le contraire.	il a fait tout le contraire.		finalfix:合併讀音並修正OCR b'aí→p'aî（排）
+entry_patch	鬨|0|litEx|1	r	ts'iēt taò foúng	ts'iēt taò foúng t'ông		finalfix:合併讀音並修正OCR ǐ'ông→t'ông（堂）
+entry_patch	鬨|0|litEx|1	g	ǐ'ông le ridicule mit la salle en délire. (V. S.)	le ridicule mit la salle en délire. (V. S.)		finalfix:合併讀音並修正OCR ǐ'ông→t'ông（堂）
+entry_drop	走一隻雞|0|sense|0					dup:狐狸背走一隻雞 切裂殘片
+entry_drop	個謠言|0|sense|0					dup:對|0|ex|2 切裂殘片
+entry_drop	東西|1|sense|0					dup:向人借東西 切裂殘片
+entry_drop	苦個地方|0|sense|0					dup:煉獄係暫苦個地方 切裂殘片
+entry_drop	篇|0|ex|3					dup:篇|0|ex|4 重複殘行
+entry_drop	思半|0|sense|0					dup:思卒 OCR複行
+entry_drop	哈識字|0|sense|0					dup:唔識字 OCR複行
+entry_drop	塞|0|ex|4					dup:塞|0|ex|5 OCR複行
+entry_drop	毒死人|0|sense|0					dup:毒死人|1 殘缺複行
+entry_drop	鐡|0|ex|1					dup:鐡|0|ex|0 雜訊複行
+entry_drop	佀性|0|sense|0					dup:任性 OCR複行
+entry_drop	到轉|1|sense|0					dup:到轉|0 OCR複行
+entry_drop	俠|0|ex|3					dup:俠|0|ex|2 錯亂複行
+entry_drop	瞻禮|0|sense|0					dup:瞻禮|1 OCR損毀複行
+entry_drop	對|0|ex|3					dup:對|0|ex|2 切裂殘片
+entry_drop	赴|0|ex|2					dup:瞻禮|1 OCR損毀複行
