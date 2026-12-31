@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Layer 3B: Direct async DeepSeek API proofreader for low-frequency Hanzi OCR mismatches
-and suspicious single-char headwords in MacIver (1926)《客英詞典》.
+and suspicious single-char headwords in MacIver (1926)《客英大辭典》.
 """
 
 from __future__ import annotations
@@ -24,7 +24,7 @@ import translate_rey1926 as tr  # noqa: E402
 
 SESSION_ID = str(uuid.uuid4())
 
-LOWFREQ_PROMPT = """你是一位精通 1926 年紀多納《客英詞典》（A Chinese-English Dictionary: Hakka-Dialect，嘉應州客家話）與早期鉛印繁體字 OCR 誤差的頂尖文獻校勘專家。
+LOWFREQ_PROMPT = """你是一位精通 1926 年紀多納《客英大辭典》（A Chinese-English Dictionary: Hakka-Dialect，嘉應州客家話）與早期鉛印繁體字 OCR 誤差的頂尖文獻校勘專家。
 你將收到一批經「音字互證」檢出的疑難詞條，每條含：
 - `key`：條目唯一鍵
 - `h`：目前 OCR 出的漢字詞串
@@ -60,7 +60,7 @@ LOWFREQ_PROMPT = """你是一位精通 1926 年紀多納《客英詞典》（A C
 ```
 務必返回與輸入等長且 `key` 完全一致的 `items`。"""
 
-HW_SUSPECT_PROMPT = """你是一位精通 1926 年紀多納《客英詞典》（嘉應州客家話）的單字字頭 OCR 校勘專家。
+HW_SUSPECT_PROMPT = """你是一位精通 1926 年紀多納《客英大辭典》（嘉應州客家話）的單字字頭 OCR 校勘專家。
 你將收到一批「單字字頭的讀音與目前漢字字音表完全不吻合」的疑難條目，每條含：
 - `key`：條目唯一鍵
 - `h`：目前 OCR 出的單字（可能已被形近誤認！）

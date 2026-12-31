@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic parser and release-bundle exporter for D. MacIver (1926, rev. M. C. MacKenzie),
-A Chinese-English Dictionary: Hakka-Dialect (客英詞典).
+A Chinese-English Dictionary: Hakka-Dialect (客英大辭典).
 
 Outputs (into --out-dir):
   - headwords.jsonl
@@ -1872,7 +1872,7 @@ def main() -> None:
     n_words = sum(1 for k in entries_out if len(k) >= 2)
 
     report = [
-        f"# MacIver (1926)《客英詞典》v{args.version} 解析報告",
+        f"# MacIver (1926)《客英大辭典》v{args.version} 解析報告",
         "",
         f"- 原始字頭行：`{len(headwords):,}`（有效漢字 `{sum(1 for h in headwords if h['char'] != '?'):,}` · 缺字/IDS `{len(ocr_issues):,}`）",
         f"- 原始子條目：`{len(subentries):,}`（漢字口語 `{sum(1 for x in subentries if x['kind']=='colloquial'):,}` · 純拼音口語 `{n_rom_only:,}` · 雙拼拆條 `{n_paired_splits:,}` · 折行拼接 `{n_wrapped_joined:,}`）",

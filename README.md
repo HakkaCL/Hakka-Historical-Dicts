@@ -12,7 +12,7 @@ examples, and proofreading indices — built for seamless integration with
 | 代碼 | 書目 | 年代 | 方言 | 條目數 | 檔案 | 狀態 |
 |---|---|---:|---|---:|---|---|
 | `rey1926` | 雷卻利（Ch. Rey）《客法大辭典》(*Dictionnaire Chinois-Français dialecte Hac-ka*) | 1926 | 嘉應州 | 33,328 | [`data/rey1926/rey1926.json.gz`](data/rey1926/rey1926.json.gz) | 已收錄（v0.3.0） |
-| `maciver1926` | 紀多納（D. MacIver）《客英大詞典》(*A Chinese-English Dictionary: Hakka-Dialect*, rev. M. C. MacKenzie) | 1926 | 嘉應州 | 33,281 | [`data/maciver1926/maciver1926.json.gz`](data/maciver1926/maciver1926.json.gz) | 已收錄（v0.2.0） |
+| `maciver1926` | 紀多納（D. MacIver）《客英大辭典》(*A Chinese-English Dictionary: Hakka-Dialect*, rev. M. C. MacKenzie) | 1926 | 嘉應州 | 33,281 | [`data/maciver1926/maciver1926.json.gz`](data/maciver1926/maciver1926.json.gz) | 已收錄（v0.2.0） |
 | `schaank1897` | S. H. Schaank《陸豐方言》(*Het Loeh-Foeng-Dialect*) | 1897 | 陸豐 | — | — | 規劃中 |
 
 ## 目錄結構

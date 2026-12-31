@@ -28,7 +28,7 @@ DEFAULT_INPUT = Path("/Users/trenton/Projects/Hakka-Historical-Dicts/_work/maciv
 DEFAULT_OUT = Path("/Users/trenton/Projects/Hakka-Historical-Dicts/_work/maciver1926_zh.jsonl")
 
 MACIVER_SYSTEM_PROMPT = """你是一位精通 19 世紀末至 20 世紀初英國漢學、客家方言學與辭書編纂的頂尖學者。
-你的任務是將紀多納（D. MacIver, 1926，M. C. MacKenzie 增訂）《客英詞典》（A Chinese-English Dictionary: Hakka-Dialect，嘉應州客家話）的英文原文釋義與例詞／例句，準確翻譯為簡練、雅正、去翻譯腔的**繁體中文辭書語體**。
+你的任務是將紀多納（D. MacIver, 1926，M. C. MacKenzie 增訂）《客英大辭典》（A Chinese-English Dictionary: Hakka-Dialect，嘉應州客家話）的英文原文釋義與例詞／例句，準確翻譯為簡練、雅正、去翻譯腔的**繁體中文辭書語體**。
 
 【核心原則——嚴禁腦補】
 1. 必須聯合參考每條的漢字詞頭（id / h）、擴展客拼（hpp）與原書英文（g）來精準消歧。
@@ -202,7 +202,7 @@ def run_mac_qa(entries: dict[str, list[dict[str, Any]]], results: dict[str, dict
                 samples.append(f"- **{title}** (`{ss.get('hpp','')}`): `{g_en[:90]}` → **{g_zh}**" + (f" ｜例：{ex_prev}" if ex_prev else ""))
 
     lines = [
-        "# MacIver (1926)《客英詞典》En → 繁體中文 QA 報告",
+        "# MacIver (1926)《客英大辭典》En → 繁體中文 QA 報告",
         "",
         f"- 統計：`{dict(stats)}`",
         "",
