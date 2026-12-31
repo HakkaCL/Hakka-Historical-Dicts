@@ -1,6 +1,6 @@
 {
   "source": "rey1926",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "headwordsTotal": 8987,
   "headwordsTrusted": 7072,
   "subentriesTotal": 50916,
@@ -18,31 +18,33 @@
     "ruleSegmentalAccuracy": 0.941,
     "ruleFullToneAccuracy": 0.791,
     "hybridFullToneAccuracy": 0.942,
-    "hakkaLibValidSyllables": 166412,
-    "hakkaLibTotalSyllables": 166412
+    "hakkaLibValidSyllables": 168533,
+    "hakkaLibTotalSyllables": 168533
   },
   "exported": {
-    "titlesTotal": 33328,
+    "titlesTotal": 33311,
     "singleChars": 6111,
-    "compounds": 27217,
-    "rawBytes": 8906059,
-    "gzip9Bytes": 3074450,
+    "compounds": 27200,
+    "rawBytes": 8918811,
+    "gzip9Bytes": 3078926,
     "ocrIssuesGzip9Bytes": 183719
   },
   "proofreading": {
     "correctionsFile": "data/rey1926/corrections.tsv",
     "charSylOcrRules": 23,
-    "entryPatchRows": 1787,
+    "entryPatchRows": 3616,
     "layer3aContextRescueAccepted": 281,
-    "layer3bLowFreqOcrAccepted": 995
+    "layer3bLowFreqOcrAccepted": 995,
+    "lengthMismatchAcceptedGroups": 822,
+    "lengthMismatchPatchRows": 1836
   },
   "zhTranslation": {
-    "entriesTranslated": 33328,
-    "sensesTranslated": 37482,
+    "entriesTranslated": 33311,
+    "sensesTranslated": 37477,
     "exTranslated": 17279,
     "litExTranslated": 3318,
-    "damagedSenses": 109,
-    "damagedExamples": 42,
+    "damagedSenses": 104,
+    "damagedExamples": 39,
     "damagedLitEx": 1,
     "model": "deepseek-v4.1-flash"
   }

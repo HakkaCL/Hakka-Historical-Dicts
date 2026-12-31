@@ -116,6 +116,7 @@ MAC_PLAIN_MAP = str.maketrans({
     "ñ": "n",
     "ṳ": "u",
     "Ṳ": "u",
+    "ɯ": "u",
 })
 
 # Valid H++ tones
@@ -512,19 +513,21 @@ def snap_maciver_hpp(
     return f"{rule_base}{rule_tone}"
 
 
-def _clean_rom_tokens(rom: str, hw_rom_primary: str) -> list[str]:
+def _clean_rom_tokens(rom: str, hw_rom_primary: str, split_hyphens: bool = True) -> list[str]:
     """Extract primary-reading syllable tokens from a MacIver romanization string."""
     s = REGION_TAG_RE.sub("", rom)
     # Remove parenthetical alternates for primary reading (`a mi (me)` -> `a mi`)
     s = re.sub(r"\([^)]*\)", " ", s)
-    s = s.replace("’", "'").replace("‘", "'")
+    s = s.replace("’", "'").replace("‘", "'").replace("—", " ").replace("–", " ")
+    if split_hyphens:
+        s = re.sub(r"(?<=[^\s\-/(),;])-(?=[^\s\-/(),;])", " ", s)
     s = re.sub(r"[/,;]+", " ", s)
     out: list[str] = []
     hw_low = hw_rom_primary.lower()
     hw_init = hw_low[0] if hw_low else ""
     for raw_t in s.split():
-        t = raw_t.strip(".,;:?!—–\"'[]()")
-        if not t:
+        t = raw_t.strip(".,;:?!—–\"'[]()-、。，；：·•")
+        if not t or not re.search(r"[A-Za-z\u00c0-\u024f\u1e00-\u1eff]", t):
             continue
         if hw_init and t.lower() == hw_init:
             out.append(hw_low)
@@ -581,26 +584,66 @@ def mac_phrase_to_hpp(
                 alts.append(snapped)
         return " / ".join(alts)
 
-    # Phrase / compound / sentence
-    toks = _clean_rom_tokens(rom_raw, hw_rom_primary)
+    # Phrase / compound / sentence (strip parentheticals BEFORE splitting on `or`, except `or (alt)`)
     chars = HAN_RE.findall(han)
-    res: list[str] = []
-    aligned = len(toks) == len(chars) and len(chars) > 0
-    for idx, tok in enumerate(toks):
-        b, t = maciver_syl_to_hpp_rule(tok)
-        if not b:
-            continue
-        ch = chars[idx] if aligned else ""
-        snapped = snap_maciver_hpp(ch, b, t, tsv_1926_hpp, mx_hpp, mac_hw_hpp, is_headword=False)
-        if not is_valid_hpp_syl(snapped):
-            # Try exact rule without tone drift or return empty to keep 100.000% valid
-            cand = f"{b}{t}"
-            if is_valid_hpp_syl(cand):
-                snapped = cand
-            else:
-                return ""
-        res.append(snapped)
-    return " ".join(res)
+    rom_pre = REGION_TAG_RE.sub("", rom_raw)
+    rom_pre = re.sub(r"\bor\s+\(([^()]+)\)", r"or \1", rom_pre, flags=re.I)
+    rom_pre = re.sub(r"\([^)]*\)", " ", rom_pre)
+    or_parts = [p.strip() for p in re.split(r"\bor\b", rom_pre, flags=re.I) if p.strip()]
+
+    def _pick_toks(part: str, expected_len: int) -> list[str]:
+        nosplit = _clean_rom_tokens(part, hw_rom_primary, split_hyphens=False)
+        if expected_len > 0 and len(nosplit) == expected_len and any("-" in t for t in nosplit):
+            all_ok = True
+            for tok in nosplit:
+                b_t, t_t = maciver_syl_to_hpp_rule(tok)
+                if not b_t or not is_valid_hpp_syl(f"{b_t}{t_t}"):
+                    all_ok = False
+                    break
+            if all_ok:
+                return nosplit
+        return _clean_rom_tokens(part, hw_rom_primary, split_hyphens=True)
+
+    alt_tok_lists: list[list[str]]
+    if len(or_parts) == 2:
+        left_toks = _pick_toks(or_parts[0], len(chars))
+        right_toks = _pick_toks(or_parts[1], len(chars))
+        if left_toks and right_toks and len(left_toks) + len(right_toks) == len(chars) + 1:
+            alt_tok_lists = [left_toks, left_toks[: -len(right_toks)] + right_toks]
+        else:
+            alt_tok_lists = [toks for toks in (left_toks, right_toks) if toks]
+    elif len(or_parts) > 2:
+        alt_tok_lists = [toks for p in or_parts if (toks := _pick_toks(p, len(chars)))]
+    else:
+        single_toks = _pick_toks(rom_pre, len(chars))
+        alt_tok_lists = [single_toks] if single_toks else []
+
+    seen_alts: list[str] = []
+    for toks in alt_tok_lists:
+        res: list[str] = []
+        valid_alt = True
+        aligned = len(toks) == len(chars) and len(chars) > 0
+        for idx, tok in enumerate(toks):
+            b, t = maciver_syl_to_hpp_rule(tok)
+            if not b:
+                valid_alt = False
+                break
+            ch = chars[idx] if aligned else ""
+            snapped = snap_maciver_hpp(ch, b, t, tsv_1926_hpp, mx_hpp, mac_hw_hpp, is_headword=False)
+            if not is_valid_hpp_syl(snapped):
+                # Try exact rule without tone drift or skip invalid alternate
+                cand = f"{b}{t}"
+                if is_valid_hpp_syl(cand):
+                    snapped = cand
+                else:
+                    valid_alt = False
+                    break
+            res.append(snapped)
+        if valid_alt and res:
+            joined = " ".join(res)
+            if joined not in seen_alts:
+                seen_alts.append(joined)
+    return " / ".join(seen_alts)
 
 
 def normalize_mac_hanzi_slot(han: str, hw_char: str) -> str:

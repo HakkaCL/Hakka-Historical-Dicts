@@ -393,7 +393,7 @@ entry_patch	刵|0|ex|0	h	刵子	劄子		ocr3b:劄子，上級文書
 entry_patch	刵|0|ex|1	h	刵文	劄文		ocr3b:劄文，上級文書
 entry_patch	刵子|0|sense|0	h	刵子	劄子		ocr3b:劄子，上級文書
 entry_patch	刵文|0|sense|0	h	刵文	劄文		ocr3b:劄文，上級文書
-entry_patch	制|0|ex|3	g	遏 丨, to control, drive (as a horse).	遏制, to control, drive (as a horse).		dsh:shard_1:L1661
+entry_patch	制|0|ex|3	g	遏制, to control, drive (as a horse).	and ot chì, 遏制, to control, drive (as a horse).		lenfix:flash_mac_01:L1661:讀音末混入並見詞讀法and ot chì，移入釋義
 entry_patch	制中|0|sense|0	g	in mourning for a parent. This phrase or simply 丨, chì, is often put on a mourner's card.	in mourning for a parent. This phrase or simply 制, chì, is often put on a mourner's card.		dsh:shard_1:L1667
 entry_patch	刷獵狗|0|sense|0	h	刷獵狗	㓾獵狗		ocr3b:㓾獵狗，殺獵犬
 entry_patch	刷琢|0|sense|0	h	刷琢	彫琢		ocr3b:彫琢，雕琢木材
@@ -445,7 +445,7 @@ entry_patch	塞漏竈|0|sense|0	h	塞漏竈	塞漏窿		ocr3b:竈→窿，塞漏�
 entry_patch	墙有空|0|sense|0	g	siông yu khung, p. yu nyé, walls have ears.	壁有耳, p. yu nyé, walls have ears.		dsh:shard_1:L42253
 entry_patch	墙有空|0|sense|0	r	丨有耳	siông yu khung		dsh:shard_1:L42253
 entry_patch	墨咁鳥|0|sense|0	h	墨咁鳥	墨咁烏		ocr3b:鳥→烏，墨咁烏極黑
-entry_patch	壓制|0|sense|0	g	遏 丨, to control, drive (as a horse).	遏制, to control, drive (as a horse).		dsh:shard_1:L1661
+entry_patch	壓制|0|sense|0	g	遏制, to control, drive (as a horse).	and ot chì, 遏制, to control, drive (as a horse).		lenfix:flash_mac_01:L1661:讀音末混入並見詞讀法and ot chì，移入釋義
 entry_patch	夕|0|ex|1	h	且夕	旦夕		ocr3b:且→旦(da 5)，朝暮義
 entry_patch	多一俾|0|sense|0	h	多一俾	多一儕		ocr3b:俾→儕(sa3, 人)
 entry_patch	夥訂|0|sense|0	h	夥訂	夥計		ocr3b:訂→計(gi5, 夥計)
@@ -525,8 +525,8 @@ entry_patch	得恩|0|sense|0	g	領 丨, liang e., and 沾	領恩, liang e., and 
 entry_patch	微風雨細|0|sense|0	h	微風雨細	微風細雨		ocr3b:雨細→細雨(sè yi, fi e  ai )
 entry_patch	心願|0|sense|0	g	情 |, tshìn n., and kam n., to be willing.	情願, tshìn n., and kam n., to be willing.		dsh:shard_2:L38126
 entry_patch	必送|0|sense|0	h	必送	心送		ocr3b:必→心(sim1)，心送合英文
-entry_patch	志|0|ex|0	g	心 丨, will, purpose.	心志, will, purpose.		dsh:shard_1:L1605
-entry_patch	志意|0|sense|0	g	心 丨, will, purpose.	心志, will, purpose.		dsh:shard_1:L1605
+entry_patch	志|0|ex|0	g	心志, will, purpose.	and sim chì, 心志, will, purpose.		lenfix:flash_mac_01:L1605:讀音末混入並見詞讀法and sim chì，移入釋義
+entry_patch	志意|0|sense|0	g	心志, will, purpose.	and sim chì, 心志, will, purpose.		lenfix:flash_mac_01:L1605:讀音末混入並見詞讀法and sim chì，移入釋義
 entry_patch	忘恩負義|0|sense|0	g	and 忘 丨	and 忘恩背義, mǒng e. phòi nyì, ungrateful and reprobate.		dsh:shard_1:L5800
 entry_patch	忽輕|0|sense|0	h	忽輕	輕忽		ocr3b:詞序倒，音義皆作輕忽
 entry_patch	怒|0|ex|5	h	惡怒	忿怒		ocr3b:惡→忿(fu 3)，忿怒合義
@@ -633,7 +633,7 @@ entry_patch	查逕|0|sense|0	h	查逕	查巡		ocr3b:逕→巡(su , exami e)
 entry_patch	柱|0|ex|4	h	不柱	柱墩		ocr3b:柱墩(chu1 du 3)柱基
 entry_patch	梁棃|0|sense|0	h	梁棃	沙棃		ocr3b:梁→沙(sa1, 沙梨)
 entry_patch	棃|0|ex|0	h	梁棃	沙棃		ocr3b:梁→沙(sa1, 沙梨)
-entry_patch	棺|1|ex|4	r	kwon kiáu (or 運丨, yùn) kwon	kwon kiáu (or yùn) kwon		dsh:shard_2:L26060
+entry_patch	棺|1|ex|4	r	kwon kiáu (or yùn) kwon	kiáu kwon (or yùn kwon)		lenfix:flash_mac_02:L26044:依勘誤表將「k. kiáu」正為「kiáu k.」並展開「k.」為 kwon
 entry_patch	植|0|ex|0	h	女植	女貞		ocr3b:植→貞，女貞樹義合
 entry_patch	植|0|ex|1	h	女植子	女貞子		ocr3b:植→貞，女貞子義合
 entry_patch	極撐|0|sense|0	h	極撐	椏撐		ocr3b:極→椏(a1)叉枝支撐
@@ -805,7 +805,7 @@ entry_patch	緘|0|ex|0	g	and shu k., an envelope.	書緘, and shu k., an envelop
 entry_patch	緘|0|ex|0	r	sin khiâm 書 丨	sin khiâm		dsh:shard_2:L19978
 entry_patch	總督|0|sense|0	g	a viceroy or Governor-	a viceroy or Governor-General.		dsh:shard_2:L66301
 entry_patch	總轄|0|sense|0	g	direct generally : 統 |, thúng h., do.	direct generally : 統轄, thúng h., do.		dsh:shard_2:L11566
-entry_patch	繳棺|0|sense|0	r	kwon kiáu (or 運丨, yùn) kwon	kwon kiáu (or yùn) kwon		dsh:shard_2:L26060
+entry_patch	繳棺|0|sense|0	r	kwon kiáu (or yùn) kwon	kiáu kwon (or yùn kwon)		lenfix:flash_mac_02:L26044:依勘誤表將「k. kiáu」正為「kiáu k.」並展開「k.」為 kwon
 entry_patch	續蕉|0|sense|0	h	續蕉	績蕉		ocr3b:續→績(ziak7, 績蕉)
 entry_patch	罌|0|ex|3	g	the temples; 肚||哩, tú a. a. li, a full stomach.	the temples; 肚罌罌哩, tú a. a. li, a full stomach.		dsh:shard_2:L381
 entry_patch	習|0|ex|0	h	習學	學習		ocr3b:習學→學習，音義合
@@ -1011,3 +1011,800 @@ entry_patch	鶴|0|ex|0	g	the white egret. Also called 仙丨 Sien h.	the white e
 entry_patch	鼠|0|ex|2	h	鼠田	田鼠		ocr3b:鼠田倒置，田鼠音義合
 entry_patch	鼠田|0|sense|0	h	鼠田	田鼠		ocr3b:鼠田倒置，田鼠音義合
 entry_patch	齋到死|0|sense|0	g	very poor vege-	very poor vegetarian.		dsh:shard_2:L58060
+entry_patch	䘺|0|ex|0	r	Thjèn	Thièn		lenfix:flash_mac_04:L56053:修正羅馬字 OCR 錯字：Thjèn -> Thièn
+entry_patch	一擔|0|sense|0	h	一擔	一擔羅		lenfix:mac_det:L30749:detB:後補字頭羅
+entry_patch	一條|0|sense|0	h	一條	一條馬		lenfix:mac_det:L31660:detB:後補字頭馬
+entry_patch	一條魚|0|sense|0	g	thiâu n., one fish.	one fish.		lenfix:mac_det:L35041:detA:自g移回2詞至r
+entry_patch	一條魚|0|sense|0	r	yit	yit thiâu ng		lenfix:mac_det:L35041:detA:自g移回2詞至r
+entry_patch	丈|0|ex|0	g	feet make one c.	ten feet make one c.		lenfix:mac_det:L3899:detC:移回外語詞ten至g
+entry_patch	丈|0|ex|0	r	ship chhak vûi yit chhòng ten	ship chhak vûi yit chhòng		lenfix:mac_det:L3899:detC:移回外語詞ten至g
+entry_patch	不知不覺|1|sense|0	r	put tip. kok	put ti put kok		lenfix:flash_mac_03:L45090:拆開黏連 tip. 並展開 p.->put
+entry_patch	不祥之物|0|sense|0	g	as a coffin.	(to meet) something unlucky, as a coffin.		lenfix:flash_mac_04:L50270:釋義開頭誤入羅馬字尾，將釋義移回 g
+entry_patch	不祥之物|0|sense|0	r	put siông tsu vút (to meet) something unlucky	put siông tsu vút		lenfix:flash_mac_04:L50270:釋義開頭誤入羅馬字尾，將釋義移回 g
+entry_patch	且|0|ex|4	g	hó khwóng thài sù? if in a small matter there is difficulty, how much more in a great affair?	if in a small matter there is difficulty, how much more in a great affair?		lenfix:mac_det:L60870:detA:自g移回4詞至r
+entry_patch	且|0|ex|4	r	siáu sù shòng tshiâ nán	siáu sù shòng tshiâ nán hó khwóng thài sù?		lenfix:mac_det:L60870:detA:自g移回4詞至r
+entry_patch	世系未詳|0|sense|0	r	shè hì rùi siông	shè hì vùi siông		lenfix:flash_mac_01:L12446:OCR誤字：rùi→vùi（未）
+entry_patch	丢棄菩薩|0|sense|0	r	tiu h. phû-sat	tiu hi phû-sat		lenfix:flash_mac_01:L12642:單字母縮寫h.展開為hi（棄）
+entry_patch	也|0|ex|3	g	y. m siá, he will not speak, nor will he write.	he will not speak, nor will he write.		lenfix:mac_det:L70763:detA:自g移回3詞至r
+entry_patch	也|0|ex|3	r	ya m kóng	ya m kóng ya m siá		lenfix:mac_det:L70763:detA:自g移回3詞至r
+entry_patch	也|0|ex|4	g	y. mâu chok, he has neither food nor clothing.	he has neither food nor clothing.		lenfix:mac_det:L70765:detA:自g移回3詞至r
+entry_patch	也|0|ex|4	r	ya mâu shít	ya mâu shít ya mâu chok		lenfix:mac_det:L70765:detA:自g移回3詞至r
+entry_patch	五彩|0|sense|0	r	hg tshái	ńg tshái		lenfix:flash_mac_04:L58310:修正羅馬字 OCR 錯字：hg -> ńg
+entry_patch	人多强房|0|sense|0	g	to khiông fông, when men are numerous, they make a strong clan:	when men are numerous, they make a strong clan:		lenfix:mac_det:L74220:detA:自g移回3詞至r
+entry_patch	人多强房|0|sense|0	r	nyīn	nyīn to khiông fông		lenfix:mac_det:L74220:detA:自g移回3詞至r
+entry_patch	以|0|ex|4	r	khó yi yùng t.	khó yi yùng tet		lenfix:flash_mac_04:L71908:展開縮寫：y. -> yi、t. -> tet
+entry_patch	任|0|ex|4	g	n., five years is the term of office.	five years is the term of office.		lenfix:mac_det:L38730:detA:自g移回1詞至r
+entry_patch	任|0|ex|4	r	úg nyên vúi yit	úg nyên vúi yit nyîm		lenfix:mac_det:L38730:detA:自g移回1詞至r
+entry_patch	低|0|ex|2	r	tai ch'd	tai chì		lenfix:flash_mac_04:L52274:修正羅馬字 OCR 錯字：ch'd -> chì
+entry_patch	低志|0|sense|0	r	tai ch'd	tai chì		lenfix:flash_mac_04:L52274:修正羅馬字 OCR 錯字：ch'd -> chì
+entry_patch	佢過噲|0|sense|0	r	kì kwò vdi	kì kwò vòi		lenfix:flash_mac_02:L25892:「vdi」為「vòi」之OCR誤識
+entry_patch	使暗力|0|sense|0	r	sú dm lít	sú àm lít		lenfix:flash_mac_02:L327:「dm」為「àm」之OCR誤識，依「暗 Àm」修正
+entry_patch	侃|1|ex|0	g	which is said to sing night and day.	A bird, which is said to sing night and day.		lenfix:flash_mac_02:L23688:英文釋義「A bird」誤入讀音欄，移回釋義欄
+entry_patch	侃|1|ex|0	r	Khón. A bird	Khón		lenfix:flash_mac_02:L23688:英文釋義「A bird」誤入讀音欄，移回釋義欄
+entry_patch	來|0|ex|1	r	lôi lôi rong vong	lôi lôi vong vong		lenfix:flash_mac_02:L30803:「rong」為「vong」之OCR誤識，依 L30803「l. vong」修正
+entry_patch	來來往往|0|sense|0	r	lôi lôi rong vong	lôi lôi vong vong		lenfix:flash_mac_02:L30803:「rong」為「vong」之OCR誤識，依 L30803「l. vong」修正
+entry_patch	俄|0|ex|1	r	ngô lô sᵤ kwet	ngô lô sṳ kwet		lenfix:flash_mac_03:L35996:OCR sᵤ 還原為 sṳ
+entry_patch	俄羅斯國|0|sense|0	r	ngô lô sᵤ kwet	ngô lô sṳ kwet		lenfix:flash_mac_03:L35996:OCR sᵤ 還原為 sṳ
+entry_patch	俗言|0|sense|0	g	a proverb.	colloquial speech, a proverb.		lenfix:flash_mac_03:L37960:移回滲入讀音的英文釋義 colloquial speech
+entry_patch	俗言|0|sense|0	r	siúk nyên colloquial speech	siúk nyên		lenfix:flash_mac_03:L37960:移回滲入讀音的英文釋義 colloquial speech
+entry_patch	俸祿|1|sense|0	r	fuìng luk	fùng luk		lenfix:flash_mac_02:L10406:「fuìng」為「fùng」之OCR誤識，依 L47553「fùng luk」修正
+entry_patch	傅|0|ex|0	r	sʉ fù	sṳ fù		lenfix:flash_mac_01:L9028:OCR誤字：sʉ→sṳ（師）
+entry_patch	傅|0|ex|1	r	muk siòng sʉ fù	muk siòng sṳ fù		lenfix:flash_mac_01:L9030:OCR誤字：sʉ→sṳ（師）
+entry_patch	傅|0|ex|2	r	nái shúi sʉ fù	nái shúi sṳ fù		lenfix:flash_mac_01:L9032:OCR誤字：sʉ→sṳ（師）
+entry_patch	傍|1|ex|3	g	p. kwon shè, said of a mandarin's underlings taking advantage of their position to "squeeze" people.	said of a mandarin's underlings taking advantage of their position to "squeeze" people.		lenfix:mac_det:L44357:detA:自g移回3詞至r
+entry_patch	傍|1|ex|3	r	kiok tháp ma shí	kiok tháp ma shí phóng kwon shè		lenfix:mac_det:L44357:detA:自g移回3詞至r
+entry_patch	傳染|0|sense|0	r	chhôu nyám	chhôn nyám		lenfix:flash_mac_03:L37514:OCR chhôu 修正為 chhôn
+entry_patch	傾|0|ex|3	g	to chhâng (shâng)? What proportion (of pure metal) remains after being purified ?	(shâng)? What proportion (of pure metal) remains after being purified ?		lenfix:mac_det:L20964:detA:自g移回2詞至r
+entry_patch	傾|0|ex|3	r	khin kí	khin kí to chhâng		lenfix:mac_det:L20964:detA:自g移回2詞至r
+entry_patch	傾家|0|sense|0	r	khin kx	khin ka		lenfix:flash_mac_02:L20968:「kx」為「ka」之OCR誤識
+entry_patch	傾幾多成|0|sense|0	g	to chhâng (shâng)? What proportion (of pure metal) remains after being purified ?	(shâng)? What proportion (of pure metal) remains after being purified ?		lenfix:mac_det:L20964:detA:自g移回2詞至r
+entry_patch	傾幾多成|0|sense|0	r	khin kí	khin kí to chhâng		lenfix:mac_det:L20964:detA:自g移回2詞至r
+entry_patch	像蚶一樣|0|sense|0	r	tskiòng k. yit yòng	tshiòng ham yit yòng		lenfix:flash_mac_01:L11200:OCR誤字tskiòng→tshiòng（像）及k.→h.展開為ham（蚶）
+entry_patch	僞哭|0|sense|0	r	nuûi khwuk	ngûi khwuk		lenfix:flash_mac_02:L27210:「nuûi」為「ngûi」之OCR誤識，依「僞 Ngúi/ngûi」修正
+entry_patch	儀|1|ex|2	h	門	儀門		lenfix:mac_det:L38338:detB:前補字頭儀
+entry_patch	允|0|ex|1	h	行	允行		lenfix:mac_det:L75212:detB:前補字頭允
+entry_patch	允准|0|sense|0	g	permit.	to grant, permit.		lenfix:flash_mac_01:L5155:英文釋義to grant混入讀音，移回釋義
+entry_patch	允准|0|sense|0	r	yún chún to grant	yún chún		lenfix:flash_mac_01:L5155:英文釋義to grant混入讀音，移回釋義
+entry_patch	充|0|ex|2	h	足有餘	充足有餘		lenfix:mac_det:L5522:detB:前補字頭充
+entry_patch	光棍|0|sense|0	r	kwong kuún	kwong kwùn		lenfix:flash_mac_02:L26356:「kuún」為「kwùn」之OCR誤識，依「棍 Kwùn」修正
+entry_patch	兩簽幾多|0|sense|0	g	to? how much do you subscribe?	how much do you subscribe?		lenfix:flash_mac_04:L61058:展開 t -> tshiam 並將漏入 g 的 to 移回 r
+entry_patch	兩簽幾多|0|sense|0	r	nyǐ t ki	nyǐ tshiam ki to		lenfix:flash_mac_04:L61058:展開 t -> tshiam 並將漏入 g 的 to 移回 r
+entry_patch	公司|0|sense|0	r	kung sᵤ	kung sṳ		lenfix:flash_mac_02:L24581:「sᵤ」為「sṳ」之OCR字形誤識
+entry_patch	共總幾多|0|sense|0	g	to? how many (much) in all?	how many (much) in all?		lenfix:mac_det:L66278:detA:自g移回1詞至r
+entry_patch	共總幾多|0|sense|0	r	khiùng tsúng kî	khiùng tsúng kî to?		lenfix:mac_det:L66278:detA:自g移回1詞至r
+entry_patch	准|0|ex|4	g	permit.	to grant, permit.		lenfix:flash_mac_01:L5155:英文釋義to grant混入讀音，移回釋義
+entry_patch	准|0|ex|4	r	yún chún to grant	yún chún		lenfix:flash_mac_01:L5155:英文釋義to grant混入讀音，移回釋義
+entry_patch	出息|1|sense|0	r	chhut·sit	chhut sit		lenfix:flash_mac_04:L50582:拆開中圓點黏連：chhut·sit -> chhut sit
+entry_patch	切|1|ex|0	h	開	切開		lenfix:mac_det:L62339:detB:前補字頭切
+entry_patch	切|1|ex|1	h	斷	切斷		lenfix:mac_det:L62340:detB:前補字頭切
+entry_patch	切|1|ex|2	h	菜	切菜		lenfix:mac_det:L62341:detB:前補字頭切
+entry_patch	切|1|ex|3	h	肉	切肉		lenfix:mac_det:L62342:detB:前補字頭切
+entry_patch	到死|0|sense|0	h	到死	賤到死		lenfix:flash_mac_04:L62234:補還句首漏掉的詞頭「賤」
+entry_patch	制|0|ex|3	r	ap chì and ot chì	ap chì		lenfix:flash_mac_01:L1661:讀音末混入並見詞讀法and ot chì，移入釋義
+entry_patch	功用|0|sense|0	r	yùng	kung yùng		lenfix:flash_mac_02:L24663:依字頭「功 Kung」補回脫漏的「kung」
+entry_patch	加除乘分|0|sense|0	r	ka chhû shin jun	ka chhû shin fun		lenfix:flash_mac_01:L4446:OCR誤字：jun→fun（分）
+entry_patch	包去包轉|0|sense|0	g	p. chòn, includes going and returning.	includes going and returning.		lenfix:flash_mac_03:L41532:讀音尾段滲入釋義並展開 p.->pau
+entry_patch	包去包轉|0|sense|0	r	pau hù	pau hù, pau chòn		lenfix:flash_mac_03:L41532:讀音尾段滲入釋義並展開 p.->pau
+entry_patch	包涵|0|sense|0	r	p. hâm	pau hâm		lenfix:flash_mac_01:L11273:單字母縮寫p.展開為pau（包）
+entry_patch	匠師傅|0|sense|0	h	匠師傅	木匠師傅		lenfix:mac_det:L34092:detB:前補字頭木
+entry_patch	匹鳥|0|sense|0	h	匹鳥	鴄		lenfix:flash_mac_03:L43769:OCR 拆字 匹鳥 合併為 鴄
+entry_patch	十二大碗|0|sense|0	r	12 thài vón	ship nyì thài vón		lenfix:flash_mac_04:L69488:將數字縮寫 12 展開為 ship nyì
+entry_patch	升|0|ex|1	g	sè s. chhut, to buy in with a large pint, and sell with a small one—fraudulent.	to buy in with a large pint, and sell with a small one—fraudulent.		lenfix:mac_det:L47171:detA:自g移回3詞至r
+entry_patch	升|0|ex|1	r	thài shin nyíp	thài shin nyíp sè shin chhut		lenfix:mac_det:L47171:detA:自g移回3詞至r
+entry_patch	半夜|0|sense|0	h	半夜	下半夜		lenfix:flash_mac_01:L10896:補回漏掉的起首代字號「下」
+entry_patch	卜|1|ex|1	h	未卜先	未卜先知		lenfix:flash_mac_03:L44872:補回漏掉的尾字 知
+entry_patch	即叫即應|0|sense|0	r	tsit kiùu tsit yìn	tsit kiàu tsit yìn		lenfix:flash_mac_04:L63455:修正羅馬字 OCR 錯字：kiùu -> kiàu
+entry_patch	厭棄|0|sense|0	r	yàm h.	yàm hi		lenfix:flash_mac_01:L12630:單字母縮寫h.展開為hi（棄，避原詞頭誤取In）
+entry_patch	去|0|ex|2	r	nyái hì lói	ngái hì lói		lenfix:flash_mac_01:L12544:OCR誤字：nyái→ngái（我）
+entry_patch	取幾多名|0|sense|0	g	to miàng? how many men were selected.	how many men were selected.		lenfix:mac_det:L60699:detA:自g移回2詞至r
+entry_patch	取幾多名|0|sense|0	r	tshî ki	tshî ki to miàng?		lenfix:mac_det:L60699:detA:自g移回2詞至r
+entry_patch	古文|0|sense|0	r	kú rún	kú vûn		lenfix:flash_mac_02:L24306:「rún」為「vûn」之OCR誤識，依「文 Vûn」修正
+entry_patch	句|0|ex|3	r	kóng kì kì (và)	kóng kì kì và		lenfix:flash_mac_02:L18802:去除「(và)」括號以與「講幾句話」四字對齊
+entry_patch	句多|0|sense|0	g	sufficient.	Enough, sufficient.		lenfix:flash_mac_02:L18106:「Kòu」為「Kèu」之OCR誤識（見 L18106 韻部 KEU），且英文釋義「Enough」
+entry_patch	句多|0|sense|0	r	Kòu. Enough	Kèu		lenfix:flash_mac_02:L18106:「Kòu」為「Kèu」之OCR誤識（見 L18106 韻部 KEU），且英文釋義「Enough」
+entry_patch	可以用得|0|sense|0	r	khó yi yùng t.	khó yi yùng tet		lenfix:flash_mac_04:L71908:展開縮寫：y. -> yi、t. -> tet
+entry_patch	各江|0|sense|0	g	kok k. fò vút, goods from every province.	goods from every province.		lenfix:flash_mac_02:L23764:因逗號錯位致「貨物」入讀音欄、「kok k. fò vút」入釋義欄，依原行重排並展開「k.」為
+entry_patch	各江|0|sense|0	h	各江	各江，貨物		lenfix:flash_mac_02:L23764:因逗號錯位致「貨物」入讀音欄、「kok k. fò vút」入釋義欄，依原行重排並展開「k.」為
+entry_patch	各江|0|sense|0	r	貨物	kok kong fò vút		lenfix:flash_mac_02:L23764:因逗號錯位致「貨物」入讀音欄、「kok k. fò vút」入釋義欄，依原行重排並展開「k.」為
+entry_patch	同門調|0|sense|0	h	同門調	調同門調		lenfix:flash_mac_04:L55788:據讀音 t. thùng nyì t. 補還詞頭漏字「調」
+entry_patch	呆進不出|0|sense|0	h	呆進不出	呆進不呆出		lenfix:flash_mac_03:L36154:補回漏掉的同字代號丨(呆)
+entry_patch	告訴|0|sense|0	r	kùu sù	kàu sù		lenfix:flash_mac_04:L52067:修正羅馬字 OCR 錯字：kùu -> kàu
+entry_patch	周|0|ex|5	g	considerate.	thoughtful, considerate.		lenfix:flash_mac_01:L2898:英文釋義thoughtful混入讀音，移回釋義
+entry_patch	周|0|ex|5	r	chiu chì thoughtful	chiu chì		lenfix:flash_mac_01:L2898:英文釋義thoughtful混入讀音，移回釋義
+entry_patch	周至|1|sense|0	g	considerate.	thoughtful, considerate.		lenfix:flash_mac_01:L2898:英文釋義thoughtful混入讀音，移回釋義
+entry_patch	周至|1|sense|0	r	chiu chì thoughtful	chiu chì		lenfix:flash_mac_01:L2898:英文釋義thoughtful混入讀音，移回釋義
+entry_patch	哀|0|ex|2	g	shang, a mournful voice.	a mournful voice.		lenfix:mac_det:L39925:detA:自g移回1詞至r
+entry_patch	哀|0|ex|2	r	o	o shang		lenfix:mac_det:L39925:detA:自g移回1詞至r
+entry_patch	哀聲|0|sense|0	g	shang, a mournful voice.	a mournful voice.		lenfix:mac_det:L39925:detA:自g移回1詞至r
+entry_patch	哀聲|0|sense|0	r	o	o shang		lenfix:mac_det:L39925:detA:自g移回1詞至r
+entry_patch	哭|0|ex|3	r	nuûi khwuk	ngûi khwuk		lenfix:flash_mac_02:L27210:「nuûi」為「ngûi」之OCR誤識，依「僞 Ngúi/ngûi」修正
+entry_patch	哽|0|ex|1	r	ng kout káng táu	ng kwut káng táu		lenfix:flash_mac_02:L15668:「kout」為「kwut」之OCR誤識，依「骨 Kwut」修正
+entry_patch	唔|0|ex|4	g	or right?	is it good, or right?		lenfix:flash_mac_02:L31649:讀音欄尾端混入的英文「? is it good」移回釋義欄開頭
+entry_patch	唔|0|ex|4	r	háu m? is it good	háu m		lenfix:flash_mac_02:L31649:讀音欄尾端混入的英文「? is it good」移回釋義欄開頭
+entry_patch	唔合道|0|sense|0	h	唔合道	唔合道理		lenfix:flash_mac_04:L53682:據讀音及 MD 補還漏字「理」
+entry_patch	唔噌睡|0|sense|0	h	唔噌睡	唔噲睡		lenfix:flash_mac_03:L47975:OCR 噌->噲、ròi->vòi
+entry_patch	唔噌睡|0|sense|0	r	m ròi shài	m vòi shài		lenfix:flash_mac_03:L47975:OCR 噌->噲、ròi->vòi
+entry_patch	唔好包調|0|sense|0	g	pau t., if not good will be changed.	if not good will be changed.		lenfix:flash_mac_04:L55786:將漏入 g 的讀音尾移回 r 並展開 t. -> thiàu
+entry_patch	唔好包調|0|sense|0	r	m háu	m háu pau thiàu		lenfix:flash_mac_04:L55786:將漏入 g 的讀音尾移回 r 並展開 t. -> thiàu
+entry_patch	唔着處|0|sense|0	g	chhù, a fault.	a fault.		lenfix:mac_det:L3271:detA:自g移回1詞至r
+entry_patch	唔着處|0|sense|0	r	m chhók	m chhók chhù		lenfix:mac_det:L3271:detA:自g移回1詞至r
+entry_patch	喜|0|ex|2	g	glad, pleased.	and hi fon; glad, pleased.		lenfix:flash_mac_01:L12354:讀音末混入並見詞序and hi fon，移入釋義
+entry_patch	喜|0|ex|2	r	fon hi and hi fon	fon hi		lenfix:flash_mac_01:L12354:讀音末混入並見詞序and hi fon，移入釋義
+entry_patch	喜怒不常|0|sense|0	g	put shông, sometimes pleased, sometimes angry—variable.	sometimes pleased, sometimes angry—variable.		lenfix:mac_det:L37020:detA:自g移回2詞至r
+entry_patch	喜怒不常|0|sense|0	r	hi nù	hi nù put shông		lenfix:mac_det:L37020:detA:自g移回2詞至r
+entry_patch	噭|0|ex|4	g	yù òi siàu, did not know whether to cry or laugh.	did not know whether to cry or laugh.		lenfix:mac_det:L20374:detA:自g移回3詞至r
+entry_patch	噭|0|ex|4	r	yù òi kiàu	yù òi kiàu yù òi siàu		lenfix:mac_det:L20374:detA:自g移回3詞至r
+entry_patch	囘廊|0|sense|0	g	lóng, the side halls, beside the main hall of a house.	the side halls, beside the main hall of a house.		lenfix:mac_det:L9336:detA:自g移回1詞至r
+entry_patch	囘廊|0|sense|0	r	fûi	fûi lóng		lenfix:mac_det:L9336:detA:自g移回1詞至r
+entry_patch	坐|1|ex|3	g	nyì t. thúk shu, I prefer farming, you prefer being a student.	I prefer farming, you prefer being a student.		lenfix:mac_det:L64633:detA:自g移回4詞至r
+entry_patch	坐|1|ex|3	r	ngái tshò kang thiên	ngái tshò kang thiên nyì tshò thúk shu		lenfix:mac_det:L64633:detA:自g移回4詞至r
+entry_patch	坐橫頭|0|sense|0	h	坐橫頭	坐上橫頭		lenfix:flash_mac_04:L64579:據讀音 t. shòng vâng thêu 補還漏字「上」
+entry_patch	坤|0|ex|0	g	k. vûi thi, Heaven is superior, earth is inferior.	Heaven is superior, earth is inferior.		lenfix:mac_det:L27292:detA:自g移回3詞至r
+entry_patch	坤|0|ex|0	r	thien vûi khên	thien vûi khên khwun vûi thi		lenfix:mac_det:L27292:detA:自g移回3詞至r
+entry_patch	坭水師傅|0|sense|0	r	nái shúi sʉ fù	nái shúi sṳ fù		lenfix:flash_mac_01:L9032:OCR誤字：sʉ→sṳ（師）
+entry_patch	城外|0|sense|0	r	shàng nyòi	shàng ngòi		lenfix:flash_mac_03:L46352:OCR nyòi 修正為 ngòi
+entry_patch	報|0|ex|0	g	ok yu ok p., good and evil have their recompense.	good and evil have their recompense.		lenfix:mac_det:L41614:detA:自g移回4詞至r
+entry_patch	報|0|ex|0	r	shèn yu shèn pàu	shèn yu shèn pàu ok yu ok pàu		lenfix:mac_det:L41614:detA:自g移回4詞至r
+entry_patch	報|0|ex|4	r	pàu shûu	pàu shû		lenfix:flash_mac_03:L41618:OCR shûu 修正為 shû
+entry_patch	報仇|0|sense|0	r	pàu shûu	pàu shû		lenfix:flash_mac_03:L41618:OCR shûu 修正為 shû
+entry_patch	塍|0|ex|2	g	lióng mièn kwong, those skilled in sorting this dyke clear both sides of weeds, etc.—those who settle cases, must satisfy both parties.	those skilled in sorting this dyke clear both sides of weeds, etc.—those who settle cases, must satisfy both parties.		lenfix:flash_mac_03:L47318:讀音尾段滲入釋義歸位
+entry_patch	塍|0|ex|2	r	vòi tsok thiên shîn	vòi tsok thiên shîn, lióng mièn kwong		lenfix:flash_mac_03:L47318:讀音尾段滲入釋義歸位
+entry_patch	塘魚|0|sense|0	g	ng pond-fish.	pond-fish.		lenfix:mac_det:L57542:detA:自g移回1詞至r
+entry_patch	塘魚|0|sense|0	r	thông	thông ng		lenfix:mac_det:L57542:detA:自g移回1詞至r
+entry_patch	塵|0|ex|5	r	sòu chhîn	sàu chhîn		lenfix:flash_mac_01:L2597:OCR誤字：sòu→sàu（掃）
+entry_patch	壓制|0|sense|0	r	ap chì and ot chì	ap chì		lenfix:flash_mac_01:L1661:讀音末混入並見詞讀法and ot chì，移入釋義
+entry_patch	大小朝官|0|sense|0	r	thài siáu chhâu kwoon	thài siáu chhâu kwon		lenfix:flash_mac_01:L1000:OCR誤字：kwoon→kwon（官）
+entry_patch	夫|0|ex|4	g	f. fù cùi sien, of the five relationships that of husband and wife is the most important.	of the five relationships that of husband and wife is the most important.		lenfix:flash_mac_01:L8152:後半讀音移回並展開f.→fu、修正cùi→vùi（爲）
+entry_patch	夫|0|ex|4	r	nyên lún yu ńg	nyên lún yu ńg, fu fù vùi sien		lenfix:flash_mac_01:L8152:後半讀音移回並展開f.→fu、修正cùi→vùi（爲）
+entry_patch	奔|0|ex|1	h	走	奔走		lenfix:mac_det:L44923:detB:前補字頭奔
+entry_patch	奴|0|ex|4	g	chàng ti n.	none but a slave knows a slave's misery.		lenfix:flash_mac_03:L36983:讀音尾段滲入釋義並展開縮寫 n.
+entry_patch	奴|0|ex|4	r	tsò nû	tsò nû, chàng ti nû sin khú		lenfix:flash_mac_03:L36983:讀音尾段滲入釋義並展開縮寫 n.
+entry_patch	好|1|ex|0	r	hàu shèn vù ch	hàu shèn vù ok		lenfix:flash_mac_01:L11703:OCR誤字：ch→ok（惡）
+entry_patch	好唔|1|sense|0	g	or right?	is it good, or right?		lenfix:flash_mac_02:L31649:讀音欄尾端混入的英文「? is it good」移回釋義欄開頭
+entry_patch	好唔|1|sense|0	r	háu m? is it good	háu m		lenfix:flash_mac_02:L31649:讀音欄尾端混入的英文「? is it good」移回釋義欄開頭
+entry_patch	好善惡惡|0|sense|0	r	hàu shèn vù ch	hàu shèn vù ok		lenfix:flash_mac_01:L11703:OCR誤字：ch→ok（惡）
+entry_patch	姊|0|ex|4	g	to t. mòi? how many boys and girls in your family?	how many boys and girls in your family?		lenfix:mac_det:L60524:detA:自g移回3詞至r
+entry_patch	姊|0|ex|4	r	ki	ki to tsí mòi?		lenfix:mac_det:L60524:detA:自g移回3詞至r
+entry_patch	委棄|0|sense|0	r	vui h.	vui hi		lenfix:flash_mac_01:L12624:單字母縮寫h.展開為hi（棄，避原詞頭誤取In）
+entry_patch	嫂|0|ex|3	g	to tsú-s? how many sisters-in-law in your family?	how many sisters-in-law in your family?		lenfix:flash_mac_03:L45778:讀音尾段滲入釋義歸位並展開 s->sáu
+entry_patch	嫂|0|ex|3	r	kí	kí to tsú sáu		lenfix:flash_mac_03:L45778:讀音尾段滲入釋義歸位並展開 s->sáu
+entry_patch	嫌棄|0|sense|0	r	hiám h.	hiám hi		lenfix:flash_mac_01:L12628:單字母縮寫h.展開為hi（棄，避原詞頭誤取In）
+entry_patch	嫖|0|ex|2	g	tú, yím, chhui, si thài chìn, harlotry, gambling, strong drink, and opium-smoking are the four great diseases.	harlotry, gambling, strong drink, and opium-smoking are the four great diseases.		lenfix:mac_det:L42548:detA:自g移回6詞至r
+entry_patch	嫖|0|ex|2	r	phiâu	phiâu tú, yím, chhui, si thài chìn		lenfix:mac_det:L42548:detA:自g移回6詞至r
+entry_patch	嬌|1|ex|4	g	tsò put tet háu hòn, too fond of his beautiful wife to be able for heroic deeds.	too fond of his beautiful wife to be able for heroic deeds.		lenfix:mac_det:L20311:detA:自g移回5詞至r
+entry_patch	嬌|1|ex|4	r	shá put tet kiau tshi	shá put tet kiau tshi tsò put tet háu hòn		lenfix:mac_det:L20311:detA:自g移回5詞至r
+entry_patch	字號|1|sense|0	g	hàu, a mark, chop.	a mark, chop.		lenfix:mac_det:L52050:detA:自g移回1詞至r
+entry_patch	字號|1|sense|0	r	sù	sù hàu		lenfix:mac_det:L52050:detA:自g移回1詞至r
+entry_patch	孱|0|ex|1	r	k. hoi tsan	kwò hoi tsan		lenfix:flash_mac_04:L58819:展開縮寫：k. -> kwò
+entry_patch	學嘴|0|sense|0	r	k. chòi	hók chòi		lenfix:flash_mac_02:L13975:「k.」為「h.」之OCR誤識，依字頭「學 Hók」展開為 hók
+entry_patch	家|0|ex|1	r	yit ka pat khéu (nyìn)	yit ka pat khéu nyìn		lenfix:flash_mac_02:L14363:去除「(nyìn)」括號以與「一家八口人」五字對齊
+entry_patch	家官|1|sense|0	r	kæ kwon	ka kwon		lenfix:flash_mac_02:L26038:「kæ」為「ka」之OCR誤識
+entry_patch	寇賊|1|sense|0	r	khòu tshét	khèu tshét		lenfix:flash_mac_04:L60272:修正羅馬字 OCR 錯字：khòu -> khèu
+entry_patch	少君|0|sense|0	r	shóu kiun	sháu kiun		lenfix:flash_mac_02:L22118:「shóu」為「sháu」之OCR誤識，依「少 Sháu」修正
+entry_patch	少爺|1|sense|0	r	shòu yâ	shàu yâ		lenfix:flash_mac_04:L70809:修正羅馬字 OCR 錯字：shòu -> shàu
+entry_patch	就|0|ex|4	g	nyì t. ngái, to have friendly intercourse.	to have friendly intercourse.		lenfix:mac_det:L64087:detA:自g移回3詞至r
+entry_patch	就|0|ex|4	r	ngái tshiù nyì	ngái tshiù nyì nyì tshiù ngái		lenfix:mac_det:L64087:detA:自g移回3詞至r
+entry_patch	尿|0|ex|0	r	on.	o nyàu		lenfix:flash_mac_03:L37876:拆開黏連 on. 並展開為 o nyàu
+entry_patch	屋肚裏|0|sense|0	r	ruk tú li	vuk tú li		lenfix:flash_mac_02:L28750:「ruk」為「vuk」之OCR誤識，依 L29000「vuk tú l.」修正
+entry_patch	屙尿|0|sense|0	r	on.	o nyàu		lenfix:flash_mac_03:L37876:拆開黏連 on. 並展開為 o nyàu
+entry_patch	屠|0|ex|0	g	ap, chu, nyû, kill (for food) fowls, ducks pigs, dogs.	kill (for food) fowls, ducks pigs, dogs.		lenfix:mac_det:L1911:detA:自g移回3詞至r
+entry_patch	屠|0|ex|0	r	chhî kai (ke)	chhî kai (ke) ap, chu, nyû		lenfix:mac_det:L1911:detA:自g移回3詞至r
+entry_patch	岸|0|ex|5	g	sien shong n., the last to enter the boat is the first to land— the last, first.	the last to enter the boat is the first to land— the last, first.		lenfix:mac_det:L35594:detA:自g移回3詞至r
+entry_patch	岸|0|ex|5	r	pìi hèu lók shôn	pìi hèu lók shôn sien shong ngàn		lenfix:mac_det:L35594:detA:自g移回3詞至r
+entry_patch	巍|1|ex|0	r	Ngiùi.	Ngùi.		lenfix:flash_mac_03:L36530:OCR Ngiùi 修正為 Ngùi
+entry_patch	巍|1|ex|1	r	Ngiùi.	Ngùi.		lenfix:flash_mac_03:L36532:OCR Ngiùi 修正為 Ngùi
+entry_patch	巍|1|ex|2	r	Ngiùi	Ngùi		lenfix:flash_mac_03:L36533:OCR Ngiùi 修正為 Ngùi
+entry_patch	工夫粗糙|0|sense|0	r	kung fu tshu tshdu	kung fu tshu tshàu		lenfix:flash_mac_04:L66666:修正羅馬字 OCR 錯字：tshdu -> tshàu
+entry_patch	工時候|0|sense|0	h	工時候	農工時候		lenfix:flash_mac_03:L37151:補回起首丨(農)並修正 hòu->hèu
+entry_patch	工時候|0|sense|0	r	nùng kung shì hòu	nùng kung shì hèu		lenfix:flash_mac_03:L37151:補回起首丨(農)並修正 hòu->hèu
+entry_patch	左|0|ex|5	g	yù tsò yù chhók, he succeeds in whatever he tries.	he succeeds in whatever he tries.		lenfix:mac_det:L64403:detA:自g移回4詞至r
+entry_patch	左|0|ex|5	r	tsó tsò tsó chhók	tsó tsò tsó chhók yù tsò yù chhók		lenfix:mac_det:L64403:detA:自g移回4詞至r
+entry_patch	巧|0|ex|4	r	kháu shiú thòu	kháu shiú thòn		lenfix:flash_mac_02:L16626:「thòu」為「thòn」之OCR誤識，依「段 Thòn」修正
+entry_patch	巧手段|0|sense|0	r	kháu shiú thòu	kháu shiú thòn		lenfix:flash_mac_02:L16626:「thòu」為「thòn」之OCR誤識，依「段 Thòn」修正
+entry_patch	帝|0|ex|4	r	rùn chhong ti kiun	vûn chhong ti kiun		lenfix:flash_mac_04:L54649:修正羅馬字 OCR 錯字：rùn -> vûn
+entry_patch	師傅|0|sense|0	r	sʉ fù	sṳ fù		lenfix:flash_mac_01:L9028:OCR誤字：sʉ→sṳ（師）
+entry_patch	帶入鬼路|0|sense|0	r	tài nyip kuúi lù	tài nyip kwúi lù		lenfix:flash_mac_04:L52349:修正羅馬字 OCR 錯字：kuúi -> kwúi
+entry_patch	常|0|ex|2	r	chòu shông	chàu shông		lenfix:flash_mac_03:L48176:OCR chòu 修正為 chàu
+entry_patch	平穩|0|sense|0	r	phn vún	phîn vún		lenfix:flash_mac_04:L70507:修正羅馬字 OCR 錯字：phn -> phîn
+entry_patch	平重平輕|0|sense|0	g	p. khiang, equally heavy, and equally light.	equally heavy, and equally light.		lenfix:flash_mac_03:L42347:讀音尾段滲入釋義並展開 p.->phiâng
+entry_patch	平重平輕|0|sense|0	r	phiâng chhung	phiâng chhung, phiâng khiang		lenfix:flash_mac_03:L42347:讀音尾段滲入釋義並展開 p.->phiâng
+entry_patch	幺|0|ex|0	g	nyì, sam, one, two, three.	one, two, three.		lenfix:mac_det:L71186:detA:自g移回2詞至r
+entry_patch	幺|0|ex|0	r	yau	yau nyì, sam		lenfix:mac_det:L71186:detA:自g移回2詞至r
+entry_patch	幺二三|0|sense|0	g	nyì, sam, one, two, three.	one, two, three.		lenfix:mac_det:L71186:detA:自g移回2詞至r
+entry_patch	幺二三|0|sense|0	r	yau	yau nyì, sam		lenfix:mac_det:L71186:detA:自g移回2詞至r
+entry_patch	幾多姊妹|1|sense|0	g	to t. mòi? how many boys and girls in your family?	how many boys and girls in your family?		lenfix:mac_det:L60524:detA:自g移回3詞至r
+entry_patch	幾多姊妹|1|sense|0	r	ki	ki to tsí mòi?		lenfix:mac_det:L60524:detA:自g移回3詞至r
+entry_patch	幾多子嫂|0|sense|0	g	to tsú-s? how many sisters-in-law in your family?	how many sisters-in-law in your family?		lenfix:flash_mac_03:L45778:讀音尾段滲入釋義歸位並展開 s->sáu
+entry_patch	幾多子嫂|0|sense|0	r	kí	kí to tsú sáu		lenfix:flash_mac_03:L45778:讀音尾段滲入釋義歸位並展開 s->sáu
+entry_patch	幾多錢找|0|sense|0	g	to tshiên t.? how many cash in change?	how many cash in change?		lenfix:mac_det:L59493:detA:自g移回3詞至r
+entry_patch	幾多錢找|0|sense|0	r	kí	kí to tshiên tsáu?		lenfix:mac_det:L59493:detA:自g移回3詞至r
+entry_patch	幾多點鐘|1|sense|0	g	to t chung? what o'clock is it?	what o'clock is it?		lenfix:flash_mac_04:L55141:將漏入 g 的讀音尾移回 r 並展開 t -> tiám
+entry_patch	幾多點鐘|1|sense|0	r	ki	ki to tiám chung		lenfix:flash_mac_04:L55141:將漏入 g 的讀音尾移回 r 並展開 t -> tiám
+entry_patch	底面一樣|0|sense|0	r	tái mièn yì t yòng	tái mièn yit yòng		lenfix:flash_mac_04:L52308:合併被誤拆的音節：yì t -> yit
+entry_patch	式|0|ex|1	r	kʌk shit	kak shit		lenfix:flash_mac_03:L47644:OCR kʌk 修正為 kak
+entry_patch	弓刀石|0|sense|0	g	tau, shák, archery, fencing, and lifting the heavy stone—the three departments of military exercise.	archery, fencing, and lifting the heavy stone—the three departments of military exercise.		lenfix:mac_det:L22328:detA:自g移回2詞至r
+entry_patch	弓刀石|0|sense|0	r	kiung	kiung tau, shák		lenfix:mac_det:L22328:detA:自g移回2詞至r
+entry_patch	弔|0|ex|2	h	捉來弔	捉倒來弔		lenfix:flash_mac_04:L55569:據讀音 tsuk táu lôi t. 補還漏字「倒」
+entry_patch	彩|0|ex|0	r	hg tshái	ńg tshái		lenfix:flash_mac_04:L58310:修正羅馬字 OCR 錯字：hg -> ńg
+entry_patch	循|1|ex|4	g	abrupt.	Ranges of hills, abrupt.		lenfix:flash_mac_04:L51564:修正 Sûu -> Sûn 並將漏入 r 的釋義移回 g
+entry_patch	循|1|ex|4	r	Sûu. Ranges of hills	Sûn		lenfix:flash_mac_04:L51564:修正 Sûu -> Sûn 並將漏入 r 的釋義移回 g
+entry_patch	心胸|1|sense|0	r	sim n.	sim hiung		lenfix:flash_mac_02:L13775:「n.」為「h.」之誤，依字頭「胸 Hiung」及上條「sim h.」展開為 sim hiung
+entry_patch	志|0|ex|0	r	chì yì and sim chì	chì yì		lenfix:flash_mac_01:L1605:讀音末混入並見詞讀法and sim chì，移入釋義
+entry_patch	志意|0|sense|0	r	chì yì and sim chì	chì yì		lenfix:flash_mac_01:L1605:讀音末混入並見詞讀法and sim chì，移入釋義
+entry_patch	念|0|ex|2	h	念不忘	念念不忘		lenfix:flash_mac_03:L37522:補回漏掉的第二個丨(念)
+entry_patch	念不忘|0|sense|0	h	念不忘	念念不忘		lenfix:flash_mac_03:L37522:補回漏掉的第二個丨(念)
+entry_patch	怒|0|ex|2	g	put shông, sometimes pleased, sometimes angry—variable.	sometimes pleased, sometimes angry—variable.		lenfix:mac_det:L37020:detA:自g移回2詞至r
+entry_patch	怒|0|ex|2	r	hi nù	hi nù put shông		lenfix:mac_det:L37020:detA:自g移回2詞至r
+entry_patch	息爭訟|0|sense|0	r	sil tsang sùng	sit tsang sùng		lenfix:flash_mac_04:L50941:修正羅馬字 OCR 錯字：sil -> sit
+entry_patch	情|0|ex|0	g	nù, oi, khí, òi, vù, yúk vúi tshit t., joy, anger, sorrow, fear, love, hatred, and desire, are the seven passions.	joy, anger, sorrow, fear, love, hatred, and desire, are the seven passions.		lenfix:mac_det:L62805:detA:自g移回9詞至r
+entry_patch	情|0|ex|0	r	hí	hí nù, oi, khí, òi, vù, yúk vúi tshit tshîn		lenfix:mac_det:L62805:detA:自g移回9詞至r
+entry_patch	憑|0|ex|2	g	lit,	men trust to the power of the gods; officials rely on the seal (stamp).		lenfix:flash_mac_03:L43340:補全滲入釋義並截斷的讀音與英文釋義
+entry_patch	憑|0|ex|2	r	nyîn phín shîn	nyîn phín shîn lit, kwon phín yìn		lenfix:flash_mac_03:L43340:補全滲入釋義並截斷的讀音與英文釋義
+entry_patch	懶|0|ex|1	r	lan sèa	lan sìn		lenfix:flash_mac_02:L27775:「sèa」為「sìn」之OCR誤識，依「性 Sìang (Sìn)」修正
+entry_patch	懶性|0|sense|0	r	lan sèa	lan sìn		lenfix:flash_mac_02:L27775:「sèa」為「sìn」之OCR誤識，依「性 Sìang (Sìn)」修正
+entry_patch	我去來|0|sense|0	r	nyái hì lói	ngái hì lói		lenfix:flash_mac_01:L12544:OCR誤字：nyái→ngái（我）
+entry_patch	戲館|0|sense|0	r	k. kwón	hi kwón		lenfix:flash_mac_01:L12592:OCR誤字k.→h.展開為hi（戲）
+entry_patch	扎|1|ex|0	r	tsap siuh	tsap siuk		lenfix:flash_mac_04:L59193:修正羅馬字 OCR 錯字：siuh -> siuk
+entry_patch	扎宿|0|sense|0	r	tsap siuh	tsap siuk		lenfix:flash_mac_04:L59193:修正羅馬字 OCR 錯字：siuh -> siuk
+entry_patch	打一掌|0|sense|0	h	打一掌	打一擦掌		lenfix:flash_mac_04:L59407:據讀音 tá yit t. chóng 補還漏字「擦」
+entry_patch	打好粗擦|0|sense|0	g	t., beaten very severely.	beaten very severely.		lenfix:flash_mac_04:L59405:展開 g 中 t. 移回 r，並修 hái -> háu
+entry_patch	打好粗擦|0|sense|0	r	tá hái tshu	tá háu tshu tshat		lenfix:flash_mac_04:L59405:展開 g 中 t. 移回 r，並修 hái -> háu
+entry_patch	打鋪|0|sense|0	h	打鋪	打銅鋪		lenfix:flash_mac_04:L68173:據讀音 tá t. phù 補還漏字「銅」
+entry_patch	扮|0|ex|2	g	tshit fun tá p., three-tenths herself, and seven-tenths her dress—of a made-up beauty.	three-tenths herself, and seven-tenths her dress—of a made-up beauty.		lenfix:mac_det:L41057:detA:自g移回4詞至r
+entry_patch	扮|0|ex|2	r	sam fun nyîn tshôi	sam fun nyîn tshôi tshit fun tá pàn		lenfix:mac_det:L41057:detA:自g移回4詞至r
+entry_patch	找|0|ex|3	g	to tshiên t.? how many cash in change?	how many cash in change?		lenfix:mac_det:L59493:detA:自g移回3詞至r
+entry_patch	找|0|ex|3	r	kí	kí to tshiên tsáu?		lenfix:mac_det:L59493:detA:自g移回3詞至r
+entry_patch	抄|0|ex|4	r	tshau liúh	tshau liúk		lenfix:flash_mac_04:L59630:修正羅馬字 OCR 錯字：liúh -> liúk
+entry_patch	抄錄|1|sense|0	r	tshau liúh	tshau liúk		lenfix:flash_mac_04:L59630:修正羅馬字 OCR 錯字：liúh -> liúk
+entry_patch	抽身|0|sense|0	r	shin	chhiu shin		lenfix:flash_mac_01:L3004:據字頭抽Chhiu補回「|」的讀音chhiu
+entry_patch	拈|0|ex|5	g	piòng tet nyí lók, can take you up or lay you down—treat you as I choose.	can take you up or lay you down—treat you as I choose.		lenfix:mac_det:L37392:detA:自g移回4詞至r
+entry_patch	拈|0|ex|5	r	nyam tet nyí hí	nyam tet nyí hí piòng tet nyí lók		lenfix:mac_det:L37392:detA:自g移回4詞至r
+entry_patch	拐|0|ex|4	g	tu k. tet ha lôi, can even decoy the birds down from the trees.	can even decoy the birds down from the trees.		lenfix:mac_det:L25058:detA:自g移回5詞至r
+entry_patch	拐|0|ex|4	r	shù shòng kài tiau	shù shòng kài tiau tu kwái tet ha lôi		lenfix:mac_det:L25058:detA:自g移回5詞至r
+entry_patch	拘|0|ex|3	r	kài	ki kài		lenfix:flash_mac_02:L18393:依字頭「拘 Ki」及同列結構補回脫漏的「ki」
+entry_patch	拘解|0|sense|0	r	kài	ki kài		lenfix:flash_mac_02:L18393:依字頭「拘 Ki」及同列結構補回脫漏的「ki」
+entry_patch	指針|0|sense|0	h	指針	指南針		lenfix:flash_mac_02:L34529:依字頭「南 Nâm」及讀音「chí n. chim」補回脫漏的「南」
+entry_patch	挨礱牽鋸|0|sense|0	g	ai l. khien kì, yu shit lan hì, scarcely even hunger makes men willing to hull rice, or to saw wood.	scarcely even hunger makes men willing to hull rice, or to saw wood.		lenfix:flash_mac_02:L31545:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L31550 重排並展開「l.」為 lûng
+entry_patch	挨礱牽鋸|0|sense|0	h	挨礱牽鋸	挨礱牽鋸，有食懶去		lenfix:flash_mac_02:L31545:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L31550 重排並展開「l.」為 lûng
+entry_patch	挨礱牽鋸|0|sense|0	r	有食懶去	ai lûng khien kì, yu shit lan hì		lenfix:flash_mac_02:L31545:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L31550 重排並展開「l.」為 lûng
+entry_patch	捉來弔|0|sense|0	h	捉來弔	捉倒來弔		lenfix:flash_mac_04:L55569:據讀音 tsuk táu lôi t. 補還漏字「倒」
+entry_patch	捱|0|ex|4	g	k. m thot (yúk), it cannot be moved either by digging or prising.	it cannot be moved either by digging or prising.		lenfix:flash_mac_02:L20468:釋義開頭漏出的讀音「k. m thot (yúk)」移回讀音欄，並展開「k.」為 khiàu
+entry_patch	捱|0|ex|4	r	vat m thung	vat m thung, khiàu m thot (yúk)		lenfix:flash_mac_02:L20468:釋義開頭漏出的讀音「k. m thot (yúk)」移回讀音欄，並展開「k.」為 khiàu
+entry_patch	掃塵|0|sense|0	r	sòu chhîn	sàu chhîn		lenfix:flash_mac_01:L2597:OCR誤字：sòu→sàu（掃）
+entry_patch	掌敎|0|sense|0	r	chóng kòu	chóng kàu		lenfix:flash_mac_01:L3608:OCR誤字：kòu→kàu（敎）
+entry_patch	排場|0|sense|0	h	排場	擺排場		lenfix:flash_mac_03:L40451:補回漏掉的起首丨(擺)
+entry_patch	採茶旦|0|sense|0	r	tshái tshâ (tàn)	tshái tshâ tàn		lenfix:flash_mac_04:L58333:移除 tàn 外括號以免被當作異讀略去
+entry_patch	揚子江|0|sense|0	g	kong, the Yang-tse.	the Yang-tse.		lenfix:mac_det:L23766:detA:自g移回1詞至r
+entry_patch	揚子江|0|sense|0	r	Yǒng tsú	Yǒng tsú kong		lenfix:mac_det:L23766:detA:自g移回1詞至r
+entry_patch	換名改姓|0|sense|0	r	ràn (ròn) miàng kói siàng	vàn (vòn) miàng kói siàng		lenfix:flash_mac_03:L49262:OCR ràn (ròn) 修正為 vàn (vòn)
+entry_patch	換班|1|sense|0	r	ròn (kwò) pan	vòn (kwò) pan		lenfix:flash_mac_03:L40867:OCR ròn 修正為 vòn
+entry_patch	換過|0|sense|0	r	ròn (vàn) kwò	vòn (vàn) kwò		lenfix:flash_mac_02:L25856:「ròn」為「vòn」之OCR誤識
+entry_patch	援|0|ex|1	h	開衫	援開衫		lenfix:mac_det:L71464:detB:前補字頭援
+entry_patch	援|0|ex|2	h	開瓦	援開瓦		lenfix:mac_det:L71465:detB:前補字頭援
+entry_patch	揸|0|ex|1	r	tsa rún	tsa vún		lenfix:flash_mac_04:L57739:修正羅馬字 OCR 錯字：rún -> vún
+entry_patch	揸穩|0|sense|0	r	tsa rún	tsa vún		lenfix:flash_mac_04:L57739:修正羅馬字 OCR 錯字：rún -> vún
+entry_patch	搜|0|ex|2	r	seu piuu	seu piau		lenfix:flash_mac_03:L46036:OCR piuu 修正為 piau
+entry_patch	搜票|0|sense|0	r	seu piuu	seu piau		lenfix:flash_mac_03:L46036:OCR piuu 修正為 piau
+entry_patch	搭脚|0|sense|0	r	kiok	tap kiok		lenfix:flash_mac_04:L53215:補還漏失的詞頭讀音：tap
+entry_patch	擱|0|ex|1	g	m phà tam k., where there is deliberation, there will be no undue delay.	where there is deliberation, there will be no undue delay.		lenfix:mac_det:L23248:detA:自g移回4詞至r
+entry_patch	擱|0|ex|1	r	yu chim chok	yu chim chok m phà tam kok		lenfix:mac_det:L23248:detA:自g移回4詞至r
+entry_patch	收唔轉|0|sense|0	r	n. m chón	shiu m chón		lenfix:flash_mac_03:L47737:誤認縮寫 n. 還原為 shiu
+entry_patch	效驗|0|sense|0	r	hòu nyàm	hàu nyàm		lenfix:flash_mac_03:L37548:OCR hòu 修正為 hàu
+entry_patch	敘|0|ex|1	r	kiáu rán	kiáu ván		lenfix:flash_mac_02:L20338:「rán」為「ván」之OCR誤識，依「完 Vân」修正
+entry_patch	敘完|0|sense|0	r	kiáu rán	kiáu ván		lenfix:flash_mac_02:L20338:「rán」為「ván」之OCR誤識，依「完 Vân」修正
+entry_patch	敢作敢爲|0|sense|0	g	kám vui, a strong man, who dares to act.	a strong man, who dares to act.		lenfix:mac_det:L65028:detA:自g移回2詞至r
+entry_patch	敢作敢爲|0|sense|0	r	kám tsok	kám tsok kám vui		lenfix:mac_det:L65028:detA:自g移回2詞至r
+entry_patch	文昌帝君|2|sense|0	r	rùn chhong ti kiun	vûn chhong ti kiun		lenfix:flash_mac_04:L54649:修正羅馬字 OCR 錯字：rùn -> vûn
+entry_patch	文行忠信|0|sense|0	g	chung sèn, literature, conduct, loyalty, truth (were the subjects on which Confucius discoursed).	literature, conduct, loyalty, truth (were the subjects on which Confucius discoursed).		lenfix:mac_det:L11484:detA:自g移回2詞至r
+entry_patch	文行忠信|0|sense|0	r	vùn hàng	vùn hàng chung sèn		lenfix:mac_det:L11484:detA:自g移回2詞至r
+entry_patch	斐|0|ex|0	h	美	斐美		lenfix:flash_mac_01:L9410:補回漏掉的起首代字號「斐」
+entry_patch	斤|0|ex|0	r	16 liong vùi yit kin	ship liuk liong vùi yit kin		lenfix:flash_mac_02:L20752:依「十六 ship l.」將數字「16」展開為 MacIver 拼寫 ship liuk
+entry_patch	斧|0|ex|5	r	pú thêu tshù ku sick m tet tshù ku piàng	pú thêu tshù ka siok m tet tshù ka piàng		lenfix:flash_mac_03:L44429:OCR sick->siok、ku->ka
+entry_patch	旋|0|ex|0	r	siên kiwi	siên kwui		lenfix:flash_mac_03:L49558:OCR kiwi 修正為 kwui
+entry_patch	旋歸|0|sense|0	r	siên kiwi	siên kwui		lenfix:flash_mac_03:L49558:OCR kiwi 修正為 kwui
+entry_patch	日|0|ex|4	g	n. sài, blown on by the wind and scorched by the sun—no protection.	blown on by the wind and scorched by the sun—no protection.		lenfix:mac_det:L38983:detA:自g移回2詞至r
+entry_patch	日|0|ex|4	r	fung chhoi	fung chhoi nyit sài		lenfix:mac_det:L38983:detA:自g移回2詞至r
+entry_patch	早走早贏|0|sense|0	g	tsáu yâng, the earlier the better.	the earlier the better.		lenfix:mac_det:L60402:detA:自g移回2詞至r
+entry_patch	早走早贏|0|sense|0	r	tsáu tséu	tsáu tséu tsáu yâng		lenfix:mac_det:L60402:detA:自g移回2詞至r
+entry_patch	早鳥|0|sense|0	g	which is said to sing night and day.	A bird, which is said to sing night and day.		lenfix:flash_mac_02:L23688:英文釋義「A bird」誤入讀音欄，移回釋義欄
+entry_patch	早鳥|0|sense|0	r	Khón. A bird	Khón		lenfix:flash_mac_02:L23688:英文釋義「A bird」誤入讀音欄，移回釋義欄
+entry_patch	春|0|ex|0	g	tshiu, tung, spring, summer, autumn, winter.	spring, summer, autumn, winter.		lenfix:mac_det:L5192:detA:自g移回2詞至r
+entry_patch	春|0|ex|0	r	chhun hà	chhun hà tshiu, tung		lenfix:mac_det:L5192:detA:自g移回2詞至r
+entry_patch	春夏秋冬|0|sense|0	g	tshiu, tung, spring, summer, autumn, winter.	spring, summer, autumn, winter.		lenfix:mac_det:L5192:detA:自g移回2詞至r
+entry_patch	春夏秋冬|0|sense|0	r	chhun hà	chhun hà tshiu, tung		lenfix:mac_det:L5192:detA:自g移回2詞至r
+entry_patch	春秋幾多|0|sense|0	g	to? what is your age?	what is your age?		lenfix:mac_det:L63979:detA:自g移回1詞至r
+entry_patch	春秋幾多|0|sense|0	r	chhun tshiu ki	chhun tshiu ki to?		lenfix:mac_det:L63979:detA:自g移回1詞至r
+entry_patch	是|0|ex|5	r	shì sim só uyèn	shì sim só nyèn		lenfix:flash_mac_03:L46896:OCR uyèn 修正為 nyèn
+entry_patch	是心所願|0|sense|0	r	shì sim só uyèn	shì sim só nyèn		lenfix:flash_mac_03:L46896:OCR uyèn 修正為 nyèn
+entry_patch	時|0|ex|0	r	shí hòu	shí hèu		lenfix:flash_mac_03:L46756:OCR hòu 修正為 hèu
+entry_patch	時候|1|sense|0	r	shí hòu	shí hèu		lenfix:flash_mac_03:L46756:OCR hòu 修正為 hèu
+entry_patch	暗號|0|sense|0	r	àm hòu	àm hàu		lenfix:flash_mac_01:L339:OCR誤字：hòu→hàu（號）
+entry_patch	曬|0|ex|5	r	nài n.	nài sài		lenfix:flash_mac_03:L45323:誤認縮寫 n. 還原為 sài
+entry_patch	更深夜靜|0|sense|0	g	yà tshìn, far on in the night.	far on in the night.		lenfix:mac_det:L15599:detA:自g移回2詞至r
+entry_patch	更深夜靜|0|sense|0	r	kang chhim	kang chhim yà tshìn		lenfix:mac_det:L15599:detA:自g移回2詞至r
+entry_patch	替死鬼|0|sense|0	r	thài sí kuúi	thài sí kwúi		lenfix:flash_mac_04:L52494:修正羅馬字 OCR 錯字：kuúi -> kwúi
+entry_patch	有幾多成|0|sense|0	g	to s.? what percentage did he get?	what percentage did he get?		lenfix:flash_mac_03:L46390:讀音尾段滲入釋義歸位並展開 s.->shàng
+entry_patch	有幾多成|0|sense|0	r	yu ki	yu ki to shàng		lenfix:flash_mac_03:L46390:讀音尾段滲入釋義歸位並展開 s.->shàng
+entry_patch	朝霞晚霞|0|sense|0	g	chau h. van h., mâu shúi pau tshâ, though there are clouds in the morning and evening, there is not enough water to make tea.	though there are clouds in the morning and evening, there is not enough water to make tea.		lenfix:flash_mac_01:L10758:因逗號錯切：合併後四字與讀音並展開h.→hâ
+entry_patch	朝霞晚霞|0|sense|0	h	朝霞晚霞	朝霞晚霞無水煲茶		lenfix:flash_mac_01:L10758:因逗號錯切：合併後四字與讀音並展開h.→hâ
+entry_patch	朝霞晚霞|0|sense|0	r	無水煲茶	chau hâ van hâ, mâu shúi pau tshâ		lenfix:flash_mac_01:L10758:因逗號錯切：合併後四字與讀音並展開h.→hâ
+entry_patch	木|0|ex|2	h	料	木料		lenfix:mac_det:L34090:detB:前補字頭木
+entry_patch	木|0|ex|3	h	廠	木廠		lenfix:mac_det:L34091:detB:前補字頭木
+entry_patch	木|0|ex|4	h	匠師傅	木匠師傅		lenfix:mac_det:L34092:detB:前補字頭木
+entry_patch	木匠師傅|0|sense|0	r	muk siòng sʉ fù	muk siòng sṳ fù		lenfix:flash_mac_01:L9030:OCR誤字：sʉ→sṳ（師）
+entry_patch	未卜先|0|sense|0	h	未卜先	未卜先知		lenfix:flash_mac_03:L44872:補回漏掉的尾字 知
+entry_patch	束手無策|0|sense|0	r	chhuk shiú rú tshet	chhuk shiú vú tshet		lenfix:flash_mac_04:L60345:修正羅馬字 OCR 錯字：rú -> vú
+entry_patch	杭|0|ex|2	g	hà yu sù h., Above there is heaven, below there are Soochow and Hangchow.	Above there is heaven, below there are Soochow and Hangchow.		lenfix:mac_det:L14234:detA:自g移回4詞至r
+entry_patch	杭|0|ex|2	r	shòng yu thien thông	shòng yu thien thông hà yu sù hông		lenfix:mac_det:L14234:detA:自g移回4詞至r
+entry_patch	東至西|0|sense|0	h	東至西	自東至西		lenfix:mac_det:L66821:detB:前補字頭自
+entry_patch	枸|0|ex|0	r	kéu kuut	kéu kwut		lenfix:flash_mac_02:L18112:「kuut」為「kwut」之OCR誤識，依「骨 Kwut」修正
+entry_patch	枸骨|0|sense|0	r	kéu kuut	kéu kwut		lenfix:flash_mac_02:L18112:「kuut」為「kwut」之OCR誤識，依「骨 Kwut」修正
+entry_patch	染|0|ex|0	h	色	染色		lenfix:mac_det:L37496:detB:前補字頭染
+entry_patch	染|0|ex|1	h	布	染布		lenfix:mac_det:L37498:detB:前補字頭染
+entry_patch	染|0|ex|2	h	鳥	染烏		lenfix:flash_mac_03:L37500:補回起首丨(染)並修正鳥->烏
+entry_patch	查收|0|sense|0	g	hope you will) examine and find in order (the money sent).	(I hope you will) examine and find in order (the money sent).		lenfix:flash_mac_04:L57984:將誤入 r 的釋義開頭 (I 移回 g
+entry_patch	查收|0|sense|0	r	tshâ shiu (I	tshâ shiu		lenfix:flash_mac_04:L57984:將誤入 r 的釋義開頭 (I 移回 g
+entry_patch	格外之恩|0|sense|0	g	tsu (chi) en, extraordinary kindness.	extraordinary kindness.		lenfix:mac_det:L15045:detA:自g移回3詞至r
+entry_patch	格外之恩|0|sense|0	r	kak ngòi	kak ngòi tsu (chi) en		lenfix:mac_det:L15045:detA:自g移回3詞至r
+entry_patch	格式|2|sense|0	r	kʌk shit	kak shit		lenfix:flash_mac_03:L47644:OCR kʌk 修正為 kak
+entry_patch	棄|1|ex|0	r	h. tshiét (tshét)	hi tshiét (tshét)		lenfix:flash_mac_01:L12622:單字母縮寫h.展開為hi（棄）
+entry_patch	棄|1|ex|1	r	vui h.	vui hi		lenfix:flash_mac_01:L12624:單字母縮寫h.展開為hi（棄，避原詞頭誤取In）
+entry_patch	棄|1|ex|2	r	h. siá kwui chìn	hi siá kwui chìn		lenfix:flash_mac_01:L12626:單字母縮寫h.展開為hi（棄）
+entry_patch	棄|1|ex|3	r	hiám h.	hiám hi		lenfix:flash_mac_01:L12628:單字母縮寫h.展開為hi（棄，避原詞頭誤取In）
+entry_patch	棄|1|ex|4	r	yàm h.	yàm hi		lenfix:flash_mac_01:L12630:單字母縮寫h.展開為hi（棄，避原詞頭誤取In）
+entry_patch	棄|1|ex|5	r	h. tshi	hi tshi		lenfix:flash_mac_01:L12636:單字母縮寫h.展開為hi（棄）
+entry_patch	棄妻|0|sense|0	r	h. tshi	hi tshi		lenfix:flash_mac_01:L12636:單字母縮寫h.展開為hi（棄）
+entry_patch	棄絕|0|sense|0	r	h. tshiét (tshét)	hi tshiét (tshét)		lenfix:flash_mac_01:L12622:單字母縮寫h.展開為hi（棄）
+entry_patch	棄邪歸正|0|sense|0	r	h. siá kwui chìn	hi siá kwui chìn		lenfix:flash_mac_01:L12626:單字母縮寫h.展開為hi（棄）
+entry_patch	槃|0|ex|2	g	tap kong, make a tray and carry it—make something for you, and bring it to your house.	make a tray and carry it—make something for you, and bring it to your house.		lenfix:mac_det:L41207:detA:自g移回2詞至r
+entry_patch	槃|0|ex|2	r	tsò thok phân	tsò thok phân tap kong		lenfix:mac_det:L41207:detA:自g移回2詞至r
+entry_patch	櫺|1|ex|0	h	馬舍	騇		lenfix:flash_mac_03:L46214:OCR 拆字 馬舍 合併為 騇
+entry_patch	欲|0|ex|5	g	hó fàm vû tshù, if I find fault with him, of course he will find excuses.	if I find fault with him, of course he will find excuses.		lenfix:mac_det:L75013:detA:自g移回4詞至r
+entry_patch	欲|0|ex|5	r	yúk ka tsṳ tshùi	yúk ka tsṳ tshùi hó fàm vû tshù		lenfix:mac_det:L75013:detA:自g移回4詞至r
+entry_patch	歡喜|1|sense|0	g	glad, pleased.	and hi fon; glad, pleased.		lenfix:flash_mac_01:L12354:讀音末混入並見詞序and hi fon，移入釋義
+entry_patch	歡喜|1|sense|0	r	fon hi and hi fon	fon hi		lenfix:flash_mac_01:L12354:讀音末混入並見詞序and hi fon，移入釋義
+entry_patch	正|2|ex|5	g	or chief and subordinate.	principal and assistant, or chief and subordinate.		lenfix:flash_mac_01:L2504:英文釋義principal and assistant混入讀音，移回釋義
+entry_patch	正|2|ex|5	r	chín fù principal and assistant	chín fù		lenfix:flash_mac_01:L2504:英文釋義principal and assistant混入讀音，移回釋義
+entry_patch	正副|0|sense|0	g	or chief and subordinate.	principal and assistant, or chief and subordinate.		lenfix:flash_mac_01:L2504:英文釋義principal and assistant混入讀音，移回釋義
+entry_patch	正副|0|sense|0	r	chín fù principal and assistant	chín fù		lenfix:flash_mac_01:L2504:英文釋義principal and assistant混入讀音，移回釋義
+entry_patch	歹種草|0|sense|0	g	tsháu, evil principles.	evil principles.		lenfix:flash_mac_01:L5447:句尾讀音tsháu混入釋義，移回讀音
+entry_patch	歹種草|0|sense|0	r	fài chúng	fài chúng tsháu		lenfix:flash_mac_01:L5447:句尾讀音tsháu混入釋義，移回讀音
+entry_patch	死|0|ex|1	g	s. thùng s, live and die together.	live and die together.		lenfix:mac_det:L48946:detA:自g移回3詞至r
+entry_patch	死|0|ex|1	r	sang thùng sang	sang thùng sang si thùng si		lenfix:mac_det:L48946:detA:自g移回3詞至r
+entry_patch	死後|0|sense|0	r	si'hèu	si hèu		lenfix:flash_mac_01:L12063:黏連音節分開：si'hèu→si hèu
+entry_patch	殃|0|ex|2	g	put shèn kòng tsu pak y. (Heaven) sends all kinds of evil on him who does evil.	(Heaven) sends all kinds of evil on him who does evil.		lenfix:mac_det:L74110:detA:自g移回6詞至r
+entry_patch	殃|0|ex|2	r	tsok	tsok put shèn kòng tsu pak yong		lenfix:mac_det:L74110:detA:自g移回6詞至r
+entry_patch	殼|0|ex|2	r	lô k.	lô khok		lenfix:flash_mac_02:L14042:依本條字頭「In C. read Khok」將縮寫「k.」展開為 khok
+entry_patch	每|0|ex|4	r	mui	mui nyit		lenfix:flash_mac_02:L33937:依勘誤表「after ‘m.’ insert ‘nyit.’」補回脫漏的 nyit
+entry_patch	每日|0|sense|0	r	mui	mui nyit		lenfix:flash_mac_02:L33937:依勘誤表「after ‘m.’ insert ‘nyit.’」補回脫漏的 nyit
+entry_patch	比|0|ex|4	g	p. hà yu yî, not equal to those above and better than those below—medium.	not equal to those above and better than those below—medium.		lenfix:mac_det:L41947:detA:自g移回4詞至r
+entry_patch	比|0|ex|4	r	pí shòng put tsiuk	pí shòng put tsiuk pí hà yu yî		lenfix:mac_det:L41947:detA:自g移回4詞至r
+entry_patch	氓|0|ex|0	r	lûu mên	liû mên		lenfix:flash_mac_02:L30520:「lûu」為「liû」之OCR誤識，依「流 Liû」修正
+entry_patch	水師|0|sense|0	r	shúi sᵤ	shúi sṳ		lenfix:flash_mac_03:L48608:OCR sᵤ 還原為 sṳ
+entry_patch	水師提督|0|sense|0	r	shúi sᵤ thi tuk	shúi sṳ thi tuk		lenfix:flash_mac_03:L48608:OCR sᵤ 還原為 sṳ
+entry_patch	江|0|ex|0	g	kong, the Yang-tse.	the Yang-tse.		lenfix:mac_det:L23766:detA:自g移回1詞至r
+entry_patch	江|0|ex|0	r	Yǒng tsú	Yǒng tsú kong		lenfix:mac_det:L23766:detA:自g移回1詞至r
+entry_patch	江人|0|sense|0	h	江人	外江人		lenfix:flash_mac_03:L36221:補回漏掉的起首丨(外)
+entry_patch	沙藤|1|sense|0	g	rattans.	and phák thên, rattans.		lenfix:flash_mac_04:L53939:將並舉詞條讀音 and phák thên 移回釋義 g
+entry_patch	沙藤|1|sense|0	r	sa thên and phák thên	sa thên		lenfix:flash_mac_04:L53939:將並舉詞條讀音 and phák thên 移回釋義 g
+entry_patch	波|0|ex|1	g	yit p. yù hi, before one wave subsides another comes.	before one wave subsides another comes.		lenfix:mac_det:L43811:detA:自g移回4詞至r
+entry_patch	波|0|ex|1	r	yit po vùi phin	yit po vùi phin yit po yù hi		lenfix:mac_det:L43811:detA:自g移回4詞至r
+entry_patch	波斯國|0|sense|0	r	po sᵤ kwet	po sṳ kwet		lenfix:flash_mac_03:L43817:OCR sᵤ 還原為 sṳ
+entry_patch	流氓|0|sense|0	r	lûu mên	liû mên		lenfix:flash_mac_02:L30520:「lûu」為「liû」之OCR誤識，依「流 Liû」修正
+entry_patch	浸|0|ex|1	r	l. sì	tsim sì		lenfix:flash_mac_04:L62372:修正縮寫誤認 l. -> t. 並展開為 tsim
+entry_patch	浸死|1|sense|0	r	l. sì	tsim sì		lenfix:flash_mac_04:L62372:修正縮寫誤認 l. -> t. 並展開為 tsim
+entry_patch	消|0|ex|1	r	siau skít	siau shít		lenfix:flash_mac_03:L49305:OCR skít 修正為 shít
+entry_patch	消食|0|sense|0	r	siau skít	siau shít		lenfix:flash_mac_03:L49305:OCR skít 修正為 shít
+entry_patch	涵|0|ex|3	r	p. hâm	pau hâm		lenfix:flash_mac_01:L11273:單字母縮寫p.展開為pau（包）
+entry_patch	淫|0|ex|2	r	hàng (kan) yim	hàng kan yim		lenfix:flash_mac_04:L72873:移除 kan 外括號以免被當作異讀略去
+entry_patch	深|0|ex|2	h	深由淺入深	由淺入深		lenfix:flash_mac_01:L2278:原行首誤帶豎線|，刪除多餘字頭「深」及分號
+entry_patch	深|0|ex|2	r	yû tshién nyíp chhim;	yû tshién nyíp chhim		lenfix:flash_mac_01:L2278:原行首誤帶豎線|，刪除多餘字頭「深」及分號
+entry_patch	深|0|ex|3	h	深兩丈深	兩丈深		lenfix:flash_mac_01:L2279:原行首誤帶豎線|，刪除多餘字頭「深」
+entry_patch	深|0|ex|4	h	深無幾深	無幾深		lenfix:flash_mac_01:L2280:原行首誤帶豎線|，刪除多餘字頭「深」
+entry_patch	深兩丈深|0|sense|0	h	深兩丈深	兩丈深		lenfix:flash_mac_01:L2279:原行首誤帶豎線|，刪除多餘字頭「深」
+entry_patch	深無幾深|0|sense|0	h	深無幾深	無幾深		lenfix:flash_mac_01:L2280:原行首誤帶豎線|，刪除多餘字頭「深」
+entry_patch	深無深淺|0|sense|0	h	深無深淺	無深淺		lenfix:flash_mac_01:L2290:原行首誤帶豎線|，刪除多餘字頭「深」
+entry_patch	清光白日|0|sense|0	g	n., broad daylight (thai chhông phák n.).	broad daylight (thai chhông phák n.).		lenfix:flash_mac_03:L39035:讀音尾端 n. 移回讀音欄並展開為 nyit
+entry_patch	清光白日|0|sense|0	r	tshin kwong phák	tshin kwong phák nyit		lenfix:flash_mac_03:L39035:讀音尾端 n. 移回讀音欄並展開為 nyit
+entry_patch	渾融|0|sense|0	r	jùn yâng	fùn yûng		lenfix:flash_mac_04:L75429:修正羅馬字 OCR 錯字：jùn yâng -> fùn yûng
+entry_patch	湊三湊四|0|sense|0	g	t. sì, to go everywhere in search (of money.)	to go everywhere in search (of money.)		lenfix:flash_mac_04:L60470:將漏入 g 的讀音尾移回 r 並展開 t. -> tshèu
+entry_patch	湊三湊四|0|sense|0	r	tshèu sam	tshèu sam tshèu sì		lenfix:flash_mac_04:L60470:將漏入 g 的讀音尾移回 r 並展開 t. -> tshèu
+entry_patch	湊幾多分|0|sense|0	g	to fùn ? how many shares in all ?	how many shares in all ?		lenfix:flash_mac_04:L60465:展開 t -> tshèu 並將漏入 g 的讀音尾移回 r
+entry_patch	湊幾多分|0|sense|0	r	t kí	tshèu kí to fùn		lenfix:flash_mac_04:L60465:展開 t -> tshèu 並將漏入 g 的讀音尾移回 r
+entry_patch	潤|0|ex|5	h	滑	潤滑		lenfix:mac_det:L75291:detB:前補字頭潤
+entry_patch	澳|0|ex|3	h	門	澳門		lenfix:mac_det:L515:detB:前補字頭澳
+entry_patch	濕熱|0|sense|0	g	and steamy.	hot and steamy.		lenfix:flash_mac_03:L38221:移回滲入讀音的英文詞 hot
+entry_patch	濕熱|0|sense|0	r	ship nyét hot	ship nyét		lenfix:flash_mac_03:L38221:移回滲入讀音的英文詞 hot
+entry_patch	火輪船|0|sense|0	r	fó lún shóu	fó lún shôn		lenfix:flash_mac_02:L31464:「shóu」為「shôn」之OCR誤識，依「船 Shôn」修正
+entry_patch	無落無着|0|sense|0	g	mâu chhok, irrelevant.	irrelevant.		lenfix:mac_det:L30890:detA:自g移回2詞至r
+entry_patch	無落無着|0|sense|0	r	mâu lók	mâu lók mâu chhok		lenfix:mac_det:L30890:detA:自g移回2詞至r
+entry_patch	照常|1|sense|0	r	chòu shông	chàu shông		lenfix:flash_mac_03:L48176:OCR chòu 修正為 chàu
+entry_patch	煨|0|ex|1	r	voi rù	voi vù		lenfix:flash_mac_04:L69291:修正羅馬字 OCR 錯字：rù -> vù
+entry_patch	煨芋|0|sense|0	r	voi rù	voi vù		lenfix:flash_mac_04:L69291:修正羅馬字 OCR 錯字：rù -> vù
+entry_patch	燒香點燭|0|sense|0	r	shau hiong tiám s.	shau hiong tiám chuk		lenfix:flash_mac_01:L5010:OCR誤寫s.為c.誤字並展開為chuk（燭）
+entry_patch	爛銅爛鐵|0|sense|0	g	l. thiet, old useless brass and iron.	old useless brass and iron.		lenfix:flash_mac_02:L27883:釋義開頭漏出的讀音「l. thiet」移回讀音欄，並展開「l.」為 làn
+entry_patch	爛銅爛鐵|0|sense|0	r	làn thùng	làn thùng, làn thiet		lenfix:flash_mac_02:L27883:釋義開頭漏出的讀音「l. thiet」移回讀音欄，並展開「l.」為 làn
+entry_patch	爭論|0|sense|0	g	l., to wrangle.	to wrangle.		lenfix:mac_det:L31490:detA:自g移回1詞至r
+entry_patch	爭論|0|sense|0	r	tsang	tsang lùn		lenfix:mac_det:L31490:detA:自g移回1詞至r
+entry_patch	牛耕田|0|sense|0	r	nyû kng thiên	nyû kang thiên		lenfix:flash_mac_03:L39399:OCR kng 修正為 kang
+entry_patch	牛膝草|0|sense|0	r	ngú tshit tshóu	ngú tshit tsháu		lenfix:flash_mac_04:L63725:修正羅馬字 OCR 錯字：tshóu -> tsháu
+entry_patch	物歸原主|1|sense|0	r	vút kouī nyên chú	vút kwuī nyên chú		lenfix:flash_mac_03:L38093:OCR kouī 修正為 kwuī
+entry_patch	狗多扛羊|0|sense|0	g	to kong (ngau) y., when dogs are numerous, they kill the sheep.	when dogs are numerous, they kill the sheep.		lenfix:flash_mac_04:L74223:將漏入 g 的讀音尾移回 r 並展開 y. -> yông
+entry_patch	狗多扛羊|0|sense|0	r	kéu	kéu to kong (ngau) yông		lenfix:flash_mac_04:L74223:將漏入 g 的讀音尾移回 r 並展開 y. -> yông
+entry_patch	狗蚶|0|sense|0	r	kéu k.	kéu ham		lenfix:flash_mac_01:L11199:OCR誤字k.→h.展開為ham（蚶）
+entry_patch	狡|0|ex|0	r	káu rát	káu vát		lenfix:flash_mac_02:L16228:「rát」為「vát」之OCR誤識，依「猾 Vát」修正
+entry_patch	狡猾|0|sense|0	r	káu rát	káu vát		lenfix:flash_mac_02:L16228:「rát」為「vát」之OCR誤識，依「猾 Vát」修正
+entry_patch	猜|0|ex|4	g	ya hiáu t. tshîn, though one is not a mandarin, he can manage matters beforehand.	though one is not a mandarin, he can manage matters beforehand.		lenfix:mac_det:L58237:detA:自g移回4詞至r
+entry_patch	猜|0|ex|4	r	m hiáu tsò kwon	m hiáu tsò kwon ya hiáu tshai tshîn		lenfix:mac_det:L58237:detA:自g移回4詞至r
+entry_patch	玉皇上帝|0|sense|0	r	Nyúkfóng shòng-tì	Nyúk fóng shòng-tì		lenfix:flash_mac_01:L8006:黏連音節分開：Nyúkfóng→Nyúk fóng
+entry_patch	珓筶|0|sense|0	g	of which one side is flat, and the other convex. They are used for divination before an idol. The worshipper throws them together up into the air. If they fall with both convex sides up, the answer is indifferent; if with both flat sides up, the answer is negative (or bad :) if with one flat side and one convex side up	Two kidney-shaped pieces of bamboo root, of which one side is flat, and the other convex. They are used for divination before an idol. The worshipper throws them together up into the air. If they fall with both convex sides up, the answer is indifferent; if with both flat sides up, the answer is negative (or bad :) if with one flat side and one convex side up, the answer is affirmative (favourable.) Also read Khàu.		lenfix:flash_mac_02:L16538:英文釋義「Two kidney-shaped pieces of bamboo root」誤入讀
+entry_patch	珓筶|0|sense|0	r	Kàu. Two kidney-shaped pieces of bamboo root	Kàu		lenfix:flash_mac_02:L16538:英文釋義「Two kidney-shaped pieces of bamboo root」誤入讀
+entry_patch	班|0|ex|4	r	tshòu pan	tshàu pan		lenfix:flash_mac_03:L40855:OCR tshòu 修正為 tshàu
+entry_patch	琵|0|ex|2	g	pàn shè tsen, it takes half-a-life-time to play the guitar, and an equal time to play the harpsichord.	it takes half-a-life-time to play the guitar, and an equal time to play the harpsichord.		lenfix:mac_det:L42151:detA:自g移回3詞至r
+entry_patch	琵|0|ex|2	r	pàn shè phî phá	pàn shè phî phá pàn shè tsen		lenfix:mac_det:L42151:detA:自g移回3詞至r
+entry_patch	瑙|0|ex|0	r	ma náu shà k	ma náu shák		lenfix:flash_mac_02:L34796:「shà k」誤斷空格及聲調誤識，依「石 Shák」修正為 shák
+entry_patch	瑙|0|ex|1	r	sion ma náu nyí rân	sion ma náu nyí vân		lenfix:flash_mac_02:L6785:「rân」為「vân」之OCR誤識，依「環 ... Also read Vân」修正
+entry_patch	瑪瑙石|0|sense|0	r	ma náu shà k	ma náu shák		lenfix:flash_mac_02:L34796:「shà k」誤斷空格及聲調誤識，依「石 Shák」修正為 shák
+entry_patch	瓜|0|ex|2	r	vông kwa and net kwa	vông kwa or net kwa		lenfix:flash_mac_02:L24797:讀音欄英文連接詞「and」改為「or」以切分雙讀
+entry_patch	用著來夾|0|sense|0	g	lói kap, use the chopsticks to pick it up.	use the chopsticks to pick it up.		lenfix:mac_det:L4704:detA:自g移回2詞至r
+entry_patch	用著來夾|0|sense|0	r	yùng chhù	yùng chhù lói kap		lenfix:mac_det:L4704:detA:自g移回2詞至r
+entry_patch	田好|0|sense|0	h	田好	心田好		lenfix:flash_mac_03:L49775:補回漏掉的起首丨(心)
+entry_patch	男有男行|0|sense|0	g	n. yu n. hông, nyí yu nyí hông, men and women have each their respective duties.	men and women have each their respective duties.		lenfix:flash_mac_02:L34515:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L34521 重排並展開「n.」為 nâm
+entry_patch	男有男行|0|sense|0	h	男有男行	男有男行，女有女行		lenfix:flash_mac_02:L34515:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L34521 重排並展開「n.」為 nâm
+entry_patch	男有男行|0|sense|0	r	女有女行	nâm yu nâm hông, nyí yu nyí hông		lenfix:flash_mac_02:L34515:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L34521 重排並展開「n.」為 nâm
+entry_patch	畢竟竟|0|sense|0	h	畢竟竟	畢竟		lenfix:flash_mac_02:L20892:原書誤將「畢竟」作「畢竟 |」致重複一「竟」字，依「pit k.」刪去多餘「竟」
+entry_patch	當|0|ex|2	r	tong kai (koi	tong kai (koi)		lenfix:flash_mac_04:L57262:補全讀音中缺漏的右括號
+entry_patch	當堂分開|0|sense|0	r	tong thông thông fun khoi	tong thông fun khoi		lenfix:flash_mac_04:L57506:刪去衍文重複的 thông 音節
+entry_patch	當該|0|sense|0	r	tong kai (koi	tong kai (koi)		lenfix:flash_mac_04:L57262:補全讀音中缺漏的右括號
+entry_patch	發黃腫|0|sense|0	r	pot róng chúng	pot vông chúng		lenfix:flash_mac_01:L5462:OCR誤字：róng→vông（黃）
+entry_patch	白片|0|sense|0	h	白片	白鵝片		lenfix:flash_mac_03:L36039:補回漏掉的同字代號丨(鵝)
+entry_patch	皂班|0|sense|0	r	tshòu pan	tshàu pan		lenfix:flash_mac_03:L40855:OCR tshòu 修正為 tshàu
+entry_patch	的確|0|sense|0	g	real. Truly so.	actual, real. Truly so.		lenfix:flash_mac_02:L23418:讀音欄尾端混入的英文「; actual」移回釋義欄開頭
+entry_patch	的確|0|sense|0	r	tit khok; actual	tit khok		lenfix:flash_mac_02:L23418:讀音欄尾端混入的英文「; actual」移回釋義欄開頭
+entry_patch	皇|0|ex|3	h	妃	皇妃		lenfix:mac_det:L7996:detB:前補字頭皇
+entry_patch	盡|1|ex|2	h	盡	盡心		lenfix:flash_mac_04:L62907:據讀音 t. sim 補還漏字「心」
+entry_patch	直|0|ex|2	r	yit chhít tàu kàili	yit chhít tàu kài li		lenfix:flash_mac_01:L2803:黏連音節分開：kàili→kài li
+entry_patch	相|0|ex|5	h	同	相同		lenfix:mac_det:L50152:detB:前補字頭相
+entry_patch	看破世界|0|sense|0	g	shè kài, to see through the vanity of the world.	to see through the vanity of the world.		lenfix:flash_mac_03:L43945:修正 khòu->khòn、讀音尾段歸位並展開 p.->phò
+entry_patch	看破世界|0|sense|0	r	khòu phò	khòn phò shè kài		lenfix:flash_mac_03:L43945:修正 khòu->khòn、讀音尾段歸位並展開 p.->phò
+entry_patch	真|0|ex|1	h	真半真半假	半真半假		lenfix:flash_mac_01:L2332:原行首誤帶豎線|，刪除多餘字頭「真」
+entry_patch	着|1|ex|2	g	then do it.	if it should be done, then do it.		lenfix:flash_mac_01:L3263:英文釋義if it should be done混入讀音，移回釋義
+entry_patch	着|1|ex|2	r	chhók tsò tshiù tsò. if it should be done	chhók tsò tshiù tsò		lenfix:flash_mac_01:L3263:英文釋義if it should be done混入讀音，移回釋義
+entry_patch	着做就做|0|sense|0	g	then do it.	if it should be done, then do it.		lenfix:flash_mac_01:L3263:英文釋義if it should be done混入讀音，移回釋義
+entry_patch	着做就做|0|sense|0	r	chhók tsò tshiù tsò. if it should be done	chhók tsò tshiù tsò		lenfix:flash_mac_01:L3263:英文釋義if it should be done混入讀音，移回釋義
+entry_patch	睹|0|ex|0	g	put yǐ muk	seeing is better than hearing.		lenfix:flash_mac_04:L67086:修正 rún -> vún 並補還跨行讀音尾 put yǐ muk tù
+entry_patch	睹|0|ex|0	r	nyí rún	nyí vún put yǐ muk tù		lenfix:flash_mac_04:L67086:修正 rún -> vún 並補還跨行讀音尾 put yǐ muk tù
+entry_patch	瞎|0|ex|1	r	hat tsh	hat tsú		lenfix:flash_mac_01:L11556:OCR誤字：tsh→tsú（子）
+entry_patch	瞎子|0|sense|0	r	hat tsh	hat tsú		lenfix:flash_mac_01:L11556:OCR誤字：tsh→tsú（子）
+entry_patch	破相|0|sense|0	g	siòng, maimed, disfigured,	maimed, disfigured.		lenfix:flash_mac_03:L43946:讀音尾段滲入釋義並展開 p->phò
+entry_patch	破相|0|sense|0	r	p	phò siòng		lenfix:flash_mac_03:L43946:讀音尾段滲入釋義並展開 p->phò
+entry_patch	硼|0|ex|0	g	Borax. Also read.	Borax.		lenfix:flash_mac_03:L43268:補回詞頭讀音 phin 並清理誤併的 Also read.
+entry_patch	硼|0|ex|0	r	sa	phin sa		lenfix:flash_mac_03:L43268:補回詞頭讀音 phin 並清理誤併的 Also read.
+entry_patch	硼砂|0|sense|0	g	Borax. Also read.	Borax.		lenfix:flash_mac_03:L43268:補回詞頭讀音 phin 並清理誤併的 Also read.
+entry_patch	硼砂|0|sense|0	r	sa	phin sa		lenfix:flash_mac_03:L43268:補回詞頭讀音 phin 並清理誤併的 Also read.
+entry_patch	確|0|ex|1	g	real. Truly so.	actual, real. Truly so.		lenfix:flash_mac_02:L23418:讀音欄尾端混入的英文「; actual」移回釋義欄開頭
+entry_patch	確|0|ex|1	r	tit khok; actual	tit khok		lenfix:flash_mac_02:L23418:讀音欄尾端混入的英文「; actual」移回釋義欄開頭
+entry_patch	磁|0|ex|1	r	tshṳ̂ hì vón (ván) tháap	tshṳ̂ hì vón (ván) thiáp		lenfix:flash_mac_04:L66728:修正羅馬字 OCR 錯字：tháap -> thiáp
+entry_patch	磁器碗碟|0|sense|0	r	tshṳ̂ hì vón (ván) tháap	tshṳ̂ hì vón (ván) thiáp		lenfix:flash_mac_04:L66728:修正羅馬字 OCR 錯字：tháap -> thiáp
+entry_patch	礙|0|ex|0	h	石	礙石		lenfix:mac_det:L36231:detB:前補字頭礙
+entry_patch	礱|1|ex|4	g	ai l. khien kì, yu shit lan hì, scarcely even hunger makes men willing to hull rice, or to saw wood.	scarcely even hunger makes men willing to hull rice, or to saw wood.		lenfix:flash_mac_02:L31545:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L31550 重排並展開「l.」為 lûng
+entry_patch	礱|1|ex|4	h	挨礱牽鋸	挨礱牽鋸，有食懶去		lenfix:flash_mac_02:L31545:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L31550 重排並展開「l.」為 lûng
+entry_patch	礱|1|ex|4	r	有食懶去	ai lûng khien kì, yu shit lan hì		lenfix:flash_mac_02:L31545:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L31550 重排並展開「l.」為 lûng
+entry_patch	祈爲留心|0|sense|0	r	khî rûi liû sim	khî vûi liû sim		lenfix:flash_mac_02:L19278:「rûi」為「vûi」之OCR誤識，依「爲 Vùi/Vúi」修正
+entry_patch	神|0|ex|4	g	yî yén tsu, reverence the spirits; but keep aloof from them.	reverence the spirits; but keep aloof from them.		lenfix:mac_det:L47261:detA:自g移回3詞至r
+entry_patch	神|0|ex|4	r	kìn kwúi shîn	kìn kwúi shîn yî yén tsu		lenfix:mac_det:L47261:detA:自g移回3詞至r
+entry_patch	神位|1|sense|0	r	shn vùi	shîn vùi		lenfix:flash_mac_04:L70131:修正羅馬字 OCR 錯字：shn -> shîn
+entry_patch	祥|0|ex|3	g	as a coffin.	(to meet) something unlucky, as a coffin.		lenfix:flash_mac_04:L50270:釋義開頭誤入羅馬字尾，將釋義移回 g
+entry_patch	祥|0|ex|3	r	put siông tsu vút (to meet) something unlucky	put siông tsu vút		lenfix:flash_mac_04:L50270:釋義開頭誤入羅馬字尾，將釋義移回 g
+entry_patch	祿|0|ex|1	r	fuìng luk	fùng luk		lenfix:flash_mac_02:L10406:「fuìng」為「fùng」之OCR誤識，依 L47553「fùng luk」修正
+entry_patch	祿|0|ex|3	r	shòng thien put sen rû luk tsǔ nyīn	shòng thien put sen vû luk tsǔ nyīn		lenfix:flash_mac_02:L2035:「rû」為「vû」之OCR誤識，依「無 Vù/vû」修正
+entry_patch	禾縛索|0|sense|0	r	xó phiôk sok	vó phiôk sok		lenfix:flash_mac_04:L51115:修正羅馬字 OCR 錯字：xó -> vó
+entry_patch	禾黃米赤|0|sense|0	r	vô vòng mí chuhak	vô vòng mí chhak		lenfix:flash_mac_04:L69251:修正羅馬字 OCR 錯字：chuhak -> chhak
+entry_patch	科籃|1|sense|0	g	etc. to the examinations.	basket for taking provisions, etc. to the examinations.		lenfix:flash_mac_02:L27670:讀音欄尾端混入的英文釋義移回釋義欄開頭
+entry_patch	科籃|1|sense|0	r	kho lâm basket for taking provisions	kho lâm		lenfix:flash_mac_02:L27670:讀音欄尾端混入的英文釋義移回釋義欄開頭
+entry_patch	秘|0|ex|1	r	yuí pi	yún pi		lenfix:flash_mac_03:L41999:OCR yuí 修正為 yún
+entry_patch	穩唔穩|0|sense|0	g	v.? is it steady?	is it steady?		lenfix:flash_mac_04:L70497:將漏入 g 的 v. 移回 r 並展開為 vún
+entry_patch	穩唔穩|0|sense|0	r	vún m	vún m vún		lenfix:flash_mac_04:L70497:將漏入 g 的 v. 移回 r 並展開為 vún
+entry_patch	窆|0|ex|0	g	petty, mean.	Narrow, petty, mean.		lenfix:flash_mac_03:L42693:移回滲入讀音的英文詞 Narrow
+entry_patch	窆|0|ex|0	r	Piěn. Narrow	Piěn		lenfix:flash_mac_03:L42693:移回滲入讀音的英文詞 Narrow
+entry_patch	竟|0|ex|0	h	畢竟竟	畢竟		lenfix:flash_mac_02:L20892:原書誤將「畢竟」作「畢竟 |」致重複一「竟」字，依「pit k.」刪去多餘「竟」
+entry_patch	竟久竟好|0|sense|0	g	k. háu, the longer the better.	the longer the better.		lenfix:flash_mac_02:L20892:釋義開頭漏出的讀音「k. háu」移回讀音欄，並展開「k.」為 kin
+entry_patch	竟久竟好|0|sense|0	r	kin kiù	kin kiù, kin háu		lenfix:flash_mac_02:L20892:釋義開頭漏出的讀音「k. háu」移回讀音欄，並展開「k.」為 kin
+entry_patch	第一集|0|sense|0	r	this yit síp	thì yit síp		lenfix:flash_mac_04:L50480:修正羅馬字 OCR 錯字：this -> thì
+entry_patch	筒銀|0|sense|0	h	筒銀	一筒銀		lenfix:flash_mac_04:L68145:據讀音 yit t. nyûn 補還漏字「一」
+entry_patch	策|0|ex|2	r	chhuk shiú rú tshet	chhuk shiú vú tshet		lenfix:flash_mac_04:L60345:修正羅馬字 OCR 錯字：rú -> vú
+entry_patch	筷|0|ex|1	g	tsú ivory chopsticks.	ivory chopsticks.		lenfix:mac_det:L25136:detA:自g移回1詞至r
+entry_patch	筷|0|ex|1	r	siàng ngá khwài	siàng ngá khwài tsú		lenfix:mac_det:L25136:detA:自g移回1詞至r
+entry_patch	算唔定|1|sense|0	r	sòu m thìn	sòn m thìn		lenfix:flash_mac_04:L56250:修正羅馬字 OCR 錯字：sòu -> sòn
+entry_patch	簽|0|ex|2	g	to? how much do you subscribe?	how much do you subscribe?		lenfix:flash_mac_04:L61058:展開 t -> tshiam 並將漏入 g 的 to 移回 r
+entry_patch	簽|0|ex|2	r	nyǐ t ki	nyǐ tshiam ki to		lenfix:flash_mac_04:L61058:展開 t -> tshiam 並將漏入 g 的 to 移回 r
+entry_patch	籃|0|ex|5	g	etc. to the examinations.	basket for taking provisions, etc. to the examinations.		lenfix:flash_mac_02:L27670:讀音欄尾端混入的英文釋義移回釋義欄開頭
+entry_patch	籃|0|ex|5	r	kho lâm basket for taking provisions	kho lâm		lenfix:flash_mac_02:L27670:讀音欄尾端混入的英文釋義移回釋義欄開頭
+entry_patch	粗|0|ex|4	r	kung fu tshu tshdu	kung fu tshu tshàu		lenfix:flash_mac_04:L66666:修正羅馬字 OCR 錯字：tshdu -> tshàu
+entry_patch	粗糙工夫|0|sense|0	g	kung fu, rough workmanship.	rough workmanship.		lenfix:mac_det:L59827:detA:自g移回2詞至r
+entry_patch	粗糙工夫|0|sense|0	r	tshu tshàu	tshu tshàu kung fu		lenfix:mac_det:L59827:detA:自g移回2詞至r
+entry_patch	粘|1|ex|1	r	nyâm rún	nyâm vún		lenfix:flash_mac_03:L37436:OCR rún 修正為 vún
+entry_patch	粘穩|0|sense|0	r	nyâm rún	nyâm vún		lenfix:flash_mac_03:L37436:OCR rún 修正為 vún
+entry_patch	粥|0|ex|2	g	c., sweetened congee.	sweetened congee.		lenfix:mac_det:L4895:detA:自g移回1詞至r
+entry_patch	粥|0|ex|2	r	thông	thông chuk		lenfix:mac_det:L4895:detA:自g移回1詞至r
+entry_patch	精|1|ex|5	g	hè pun nyîn kau t., his cleverness is not original; it comes from being taught.	his cleverness is not original; it comes from being taught.		lenfix:mac_det:L62485:detA:自g移回5詞至r
+entry_patch	精|1|ex|5	r	m hè tshù ka tsin	m hè tshù ka tsin hè pun nyîn kau tsin		lenfix:mac_det:L62485:detA:自g移回5詞至r
+entry_patch	糖粥|0|sense|0	g	c., sweetened congee.	sweetened congee.		lenfix:mac_det:L4895:detA:自g移回1詞至r
+entry_patch	糖粥|0|sense|0	r	thông	thông chuk		lenfix:mac_det:L4895:detA:自g移回1詞至r
+entry_patch	糙|0|ex|2	g	kung fu, rough workmanship.	rough workmanship.		lenfix:mac_det:L59827:detA:自g移回2詞至r
+entry_patch	糙|0|ex|2	r	tshu tshàu	tshu tshàu kung fu		lenfix:mac_det:L59827:detA:自g移回2詞至r
+entry_patch	糙米|0|sense|0	r	tshòu mî	tshàu mî		lenfix:flash_mac_02:L32825:「tshòu」為「tshàu」之OCR誤識，依「糙 Tshàu」修正
+entry_patch	系|0|ex|1	r	shè hì rùi siông	shè hì vùi siông		lenfix:flash_mac_01:L12446:OCR誤字：rùi→vùi（未）
+entry_patch	糾|0|ex|4	r	kiù mùu	kiù mêu		lenfix:flash_mac_02:L21751:「mùu」為「mêu」之OCR誤識，依「謀 Mêu」修正
+entry_patch	糾謀|0|sense|0	r	kiù mùu	kiù mêu		lenfix:flash_mac_02:L21751:「mùu」為「mêu」之OCR誤識，依「謀 Mêu」修正
+entry_patch	絃索|0|sense|0	r	hiên soh	hiên sok		lenfix:flash_mac_01:L13047:OCR誤字：soh→sok（索）
+entry_patch	綑|0|ex|4	g	k. tshîu, a border or edging on lapel or sleeve of a coat.	a border or edging on lapel or sleeve of a coat.		lenfix:mac_det:L27328:detA:自g移回2詞至r
+entry_patch	綑|0|ex|4	r	khwún khim	khwún khim khwún tshîu		lenfix:mac_det:L27328:detA:自g移回2詞至r
+entry_patch	綑襟綑袖|0|sense|0	g	k. tshîu, a border or edging on lapel or sleeve of a coat.	a border or edging on lapel or sleeve of a coat.		lenfix:mac_det:L27328:detA:自g移回2詞至r
+entry_patch	綑襟綑袖|0|sense|0	r	khwún khim	khwún khim khwún tshîu		lenfix:mac_det:L27328:detA:自g移回2詞至r
+entry_patch	綢|0|ex|4	r	chhiû mùu	chhiû màu		lenfix:flash_mac_01:L3037:OCR誤字：mùu→màu（帽）
+entry_patch	綢帽|0|sense|0	r	chhiû mùu	chhiû màu		lenfix:flash_mac_01:L3037:OCR誤字：mùu→màu（帽）
+entry_patch	練達|0|sense|0	g	t., do., well-experienced.	do., well-experienced.		lenfix:mac_det:L53374:detA:自g移回1詞至r
+entry_patch	練達|0|sense|0	r	lièn	lièn thát		lenfix:mac_det:L53374:detA:自g移回1詞至r
+entry_patch	縮頭烏龜|0|sense|0	r	suk thên ru kwui	suk thêu vu kwui		lenfix:flash_mac_02:L26588:「thên」→「thêu」（頭）、「ru」→「vu」（烏）之OCR誤識修正
+entry_patch	總|0|ex|3	g	to? how many (much) in all?	how many (much) in all?		lenfix:mac_det:L66278:detA:自g移回1詞至r
+entry_patch	總|0|ex|3	r	khiùng tsúng kî	khiùng tsúng kî to?		lenfix:mac_det:L66278:detA:自g移回1詞至r
+entry_patch	總結|0|sense|0	r	s. ket	tsúng ket		lenfix:flash_mac_04:L66299:修正縮寫誤認 s. -> t. 並展開為 tsúng
+entry_patch	繼|0|ex|3	g	k. mu, stepfather, stepmother: also parents by adoption.	stepfather, stepmother: also parents by adoption.		lenfix:mac_det:L18834:detA:自g移回2詞至r
+entry_patch	繼|0|ex|3	r	kì fù	kì fù kì mu		lenfix:mac_det:L18834:detA:自g移回2詞至r
+entry_patch	繼父繼母|0|sense|0	g	k. mu, stepfather, stepmother: also parents by adoption.	stepfather, stepmother: also parents by adoption.		lenfix:mac_det:L18834:detA:自g移回2詞至r
+entry_patch	繼父繼母|0|sense|0	r	kì fù	kì fù kì mu		lenfix:mac_det:L18834:detA:自g移回2詞至r
+entry_patch	纏|0|ex|5	r	yên yên chhên chhên khène-kài nyìn	yên yên chhên chhên khèn-kài nyìn		lenfix:flash_mac_01:L1193:OCR誤字：khène-kài→khèn-kài（勸解）
+entry_patch	缸|0|ex|4	h	缸	紅金鯉缸		lenfix:flash_mac_02:L23834:跨行斷裂遺漏上行尾「紅金鯉」，依 L23834 補回
+entry_patch	置立|0|sense|0	r	chì lýp	chì líp		lenfix:flash_mac_01:L1765:OCR誤字：lýp→líp（立）
+entry_patch	罵好粗擦|0|sense|0	g	t., to scold very severely.	to scold very severely.		lenfix:flash_mac_04:L59406:將漏入 g 的 t. 移回 r 並展開為 tshat
+entry_patch	罵好粗擦|0|sense|0	r	mà háu tshu	mà háu tshu tshat		lenfix:flash_mac_04:L59406:將漏入 g 的 t. 移回 r 並展開為 tshat
+entry_patch	羅|1|ex|1	h	一擔	一擔羅		lenfix:mac_det:L30749:detB:後補字頭羅
+entry_patch	羅紋|0|sense|0	r	lô rùn	lô vùn		lenfix:flash_mac_02:L30735:「rùn」為「vùn」之OCR誤識，依「紋 vùn」修正
+entry_patch	耐曬|0|sense|0	r	nài n.	nài sài		lenfix:flash_mac_03:L45323:誤認縮寫 n. 還原為 sài
+entry_patch	耳聾|1|sense|0	g	to clean the ear; n. khung phòi, do.	deaf; nyí khung lung, do.; n. khung phòi, do.		lenfix:flash_mac_03:L38410:移回滲入讀音的釋義及又讀
+entry_patch	耳聾|1|sense|0	r	nyí lung deaf; nyí khung lung	nyí lung		lenfix:flash_mac_03:L38410:移回滲入讀音的釋義及又讀
+entry_patch	聞一知十|0|sense|0	r	rùn yit ti shíp	vùn yit ti shíp		lenfix:flash_mac_03:L47454:OCR rùn 修正為 vùn
+entry_patch	肉朋|0|sense|0	h	肉朋	肉肕		lenfix:flash_mac_03:L39575:OCR 朋->肕、nyùu->nyùn
+entry_patch	肉朋|0|sense|0	r	nyuk nyùu	nyuk nyùn		lenfix:flash_mac_03:L39575:OCR 朋->肕、nyùu->nyùn
+entry_patch	肥|1|ex|3	g	covers many blemishes.	fat covers many blemishes.		lenfix:flash_mac_03:L44790:移回滲入讀音的英文詞 fat
+entry_patch	肥|1|ex|3	r	yit phûi cha pak chhiú. fat	yit phûi cha pak chhiú		lenfix:flash_mac_03:L44790:移回滲入讀音的英文詞 fat
+entry_patch	肥皂|0|sense|0	r	phûi tshúu	phûi tshàu		lenfix:flash_mac_03:L44799:OCR tshúu 修正為 tshàu
+entry_patch	肯|0|ex|4	g	m h. tshiù hiet, if you are willing come; if not stay (or, let the matter drop).	if you are willing come; if not stay (or, let the matter drop).		lenfix:mac_det:L11876:detA:自g移回4詞至r
+entry_patch	肯|0|ex|4	r	hén tshiù lói	hén tshiù lói m hén tshiù hiet		lenfix:mac_det:L11876:detA:自g移回4詞至r
+entry_patch	背囊迹|0|sense|0	h	背囊迹	指背囊迹		lenfix:flash_mac_01:L1431:補回漏掉的起首代字號「指」
+entry_patch	背義|0|sense|0	h	背義	忘恩背義		lenfix:flash_mac_01:L5800:跨行折斷補回前二字「忘恩」
+entry_patch	胸|0|ex|5	r	sim n.	sim hiung		lenfix:flash_mac_02:L13775:「n.」為「h.」之誤，依字頭「胸 Hiung」及上條「sim h.」展開為 sim hiung
+entry_patch	腫|0|ex|5	r	pot róng chúng	pot vông chúng		lenfix:flash_mac_01:L5462:OCR誤字：róng→vông（黃）
+entry_patch	膝|0|ex|2	r	ngú tshit tshóu	ngú tshit tsháu		lenfix:flash_mac_04:L63725:修正羅馬字 OCR 錯字：tshóu -> tsháu
+entry_patch	臣|0|ex|5	g	hêu lôi vûi c., “First come first served”.	“First come first served”.		lenfix:flash_mac_01:L2586:後半讀音hêu lôi vûi c.混入釋義，移回讀音並展開c.→chhîn
+entry_patch	臣|0|ex|5	r	sien lôi vûi kiun	sien lôi vûi kiun, hêu lôi vûi chhîn		lenfix:flash_mac_01:L2586:後半讀音hêu lôi vûi c.混入釋義，移回讀音並展開c.→chhîn
+entry_patch	自|0|ex|3	h	東至西	自東至西		lenfix:mac_det:L66821:detB:前補字頭自
+entry_patch	自暴自棄|0|sense|0	r	tshù phàu tshù h.	tshù phàu tshù hi		lenfix:flash_mac_01:L12638:單字母縮寫h.展開為hi（棄）
+entry_patch	自謙自卑|2|sense|0	g	t. pi, humble.	humble.		lenfix:flash_mac_04:L66825:將漏入 g 的讀音尾移回 r 並展開 t. -> tshṳ̀
+entry_patch	自謙自卑|2|sense|0	r	tshṳ̀ khiám	tshṳ̀ khiám tshṳ̀ pi		lenfix:flash_mac_04:L66825:將漏入 g 的讀音尾移回 r 並展開 t. -> tshṳ̀
+entry_patch	臭鍋鉎|0|sense|0	r	chhìu xók siàng	chhìu vók siàng		lenfix:flash_mac_03:L49280:OCR xók 修正為 vók
+entry_patch	艄|0|ex|1	g	tá lùn shôn, too many captains wreck the boat.	too many captains wreck the boat.		lenfix:flash_mac_03:L45739:讀音尾段滲入釋義歸位並修正 lùn->làn
+entry_patch	艄|0|ex|1	r	sau kung to	sau kung to, tá làn shôn		lenfix:flash_mac_03:L45739:讀音尾段滲入釋義歸位並修正 lùn->làn
+entry_patch	艱|2|ex|3	r	h. ngûi	ken ngûi		lenfix:flash_mac_02:L16861:「h.」為「k.」之OCR誤識，依字頭「艱 Ken」展開為 ken
+entry_patch	艱危|0|sense|0	r	h. ngûi	ken ngûi		lenfix:flash_mac_02:L16861:「h.」為「k.」之OCR誤識，依字頭「艱 Ken」展開為 ken
+entry_patch	艷|0|ex|0	h	女	艷女		lenfix:mac_det:L70999:detB:前補字頭艷
+entry_patch	芽中|0|sense|0	h	芽中	衙門中		lenfix:flash_mac_02:L35267:依 L35267「衙 Ngâ」及 L35274「丨門」正錯歸的字頭「芽」為「衙」並補「門」字
+entry_patch	苟|0|ex|0	g	nyit nyit sin, if you can renovate yourself one day, do so every day. (Inscription on the bath of Thang.)	if you can renovate yourself one day, do so every day. (Inscription on the bath of Thang.)		lenfix:mac_det:L18052:detA:自g移回3詞至r
+entry_patch	苟|0|ex|0	r	kéu nyit sin	kéu nyit sin nyit nyit sin		lenfix:mac_det:L18052:detA:自g移回3詞至r
+entry_patch	苧布|1|sense|0	r	chlu pù	chhu pù		lenfix:flash_mac_03:L44458:OCR chlu 修正為 chhu
+entry_patch	草紙|0|sense|0	r	tshǒu chí	tsháu chí		lenfix:flash_mac_01:L1477:OCR誤字：tshǒu→tsháu（草）
+entry_patch	菅|2|ex|0	g	sufficient.	Enough, sufficient.		lenfix:flash_mac_02:L18106:「Kòu」為「Kèu」之OCR誤識（見 L18106 韻部 KEU），且英文釋義「Enough」
+entry_patch	菅|2|ex|0	r	Kòu. Enough	Kèu		lenfix:flash_mac_02:L18106:「Kòu」為「Kèu」之OCR誤識（見 L18106 韻部 KEU），且英文釋義「Enough」
+entry_patch	菓綠|0|sense|0	r	kwó li kwó	kwó liúk		lenfix:flash_mac_02:L25762:原書「li k」為「liúk」誤斷且將末「k」錯展為 kwó，依「綠 Liúk」修正
+entry_patch	菩|0|ex|2	g	m hiáu khoi khéu, like an idol, cannot speak.	like an idol, cannot speak.		lenfix:mac_det:L44536:detA:自g移回4詞至r
+entry_patch	菩|0|ex|2	r	phû sat yit yòng	phû sat yit yòng m hiáu khoi khéu		lenfix:mac_det:L44536:detA:自g移回4詞至r
+entry_patch	華佗仙師|0|sense|0	r	fâ thô sien sᵘ	fâ thô sien sṳ		lenfix:flash_mac_01:L6221:OCR誤字：sᵘ→sṳ（師）
+entry_patch	萍踪無定|0|sense|0	g	like duckweed on water.	wandering aimlessly, like duckweed on water.		lenfix:flash_mac_04:L64239:將誤入 r 的英文釋義移回 g
+entry_patch	萍踪無定|0|sense|0	r	phín tsiung vû thìn. wandering aimlessly	phín tsiung vû thìn		lenfix:flash_mac_04:L64239:將誤入 r 的英文釋義移回 g
+entry_patch	落屋|0|sense|0	r	lók ruk	lók vuk		lenfix:flash_mac_02:L29000:「ruk」為「vuk」之OCR誤識
+entry_patch	葴|0|ex|0	g	as when weak or sleepy.	To hang the head, as when weak or sleepy.		lenfix:flash_mac_01:L2229:英文釋義To hang the head混入讀音，移回釋義
+entry_patch	葴|0|ex|0	r	Chim. To hang the head	Chim		lenfix:flash_mac_01:L2229:英文釋義To hang the head混入讀音，移回釋義
+entry_patch	蓑衣|1|sense|0	h	蓑衣	椶蓑衣		lenfix:flash_mac_04:L66193:補還句首漏掉的詞頭「椶」
+entry_patch	蕨|0|ex|0	g	fún, flour from the roots of these ferns.	flour from the roots of these ferns.		lenfix:mac_det:L17539:detA:自g移回1詞至r
+entry_patch	蕨|0|ex|0	r	ket (lam)	ket (lam) fún		lenfix:mac_det:L17539:detA:自g移回1詞至r
+entry_patch	蕨粉|0|sense|0	g	fún, flour from the roots of these ferns.	flour from the roots of these ferns.		lenfix:mac_det:L17539:detA:自g移回1詞至r
+entry_patch	蕨粉|0|sense|0	r	ket (lam)	ket (lam) fún		lenfix:mac_det:L17539:detA:自g移回1詞至r
+entry_patch	藉|0|ex|3	r	tsià yit pi tsʉ lit	tsià yit pi tsṳ lit		lenfix:flash_mac_04:L60838:修正 MacIver 舌尖元音：tsʉ -> tsṳ
+entry_patch	藤|0|ex|0	g	rattans.	and phák thên, rattans.		lenfix:flash_mac_04:L53939:將並舉詞條讀音 and phák thên 移回釋義 g
+entry_patch	藤|0|ex|0	r	sa thên and phák thên	sa thên		lenfix:flash_mac_04:L53939:將並舉詞條讀音 and phák thên 移回釋義 g
+entry_patch	蘇|0|ex|0	g	yû (hiong), liquid storax.	(hiong), liquid storax.		lenfix:mac_det:L51897:detA:自g移回1詞至r
+entry_patch	蘇|0|ex|0	r	sṳ háp	sṳ háp yû		lenfix:mac_det:L51897:detA:自g移回1詞至r
+entry_patch	蘇|0|ex|2	g	hà yu S. Hóng, above there is heaven, below there are Soochow and Hangchow.	above there is heaven, below there are Soochow and Hangchow.		lenfix:mac_det:L51899:detA:自g移回4詞至r
+entry_patch	蘇|0|ex|2	r	Shòng yu thien thông	Shòng yu thien thông hà yu sṳ Hóng		lenfix:mac_det:L51899:detA:自g移回4詞至r
+entry_patch	蘇合油|0|sense|0	g	yû (hiong), liquid storax.	(hiong), liquid storax.		lenfix:mac_det:L51897:detA:自g移回1詞至r
+entry_patch	蘇合油|0|sense|0	r	sṳ háp	sṳ háp yû		lenfix:mac_det:L51897:detA:自g移回1詞至r
+entry_patch	虐|0|ex|2	g	n.;	it is easy to oppress the people below; it is difficult (impossible) to deceive God above.		lenfix:flash_mac_03:L39138:補全滲入釋義並截斷的讀音與英文釋義
+entry_patch	虐|0|ex|2	r	hà mîn yì	hà mîn yì nyok; shòng thien nán khi		lenfix:flash_mac_03:L39138:補全滲入釋義並截斷的讀音與英文釋義
+entry_patch	蚶|1|ex|2	r	kéu k.	kéu ham		lenfix:flash_mac_01:L11199:OCR誤字k.→h.展開為ham（蚶）
+entry_patch	蚶|1|ex|3	r	tskiòng k. yit yòng	tshiòng ham yit yòng		lenfix:flash_mac_01:L11200:OCR誤字tskiòng→tshiòng（像）及k.→h.展開為ham（蚶）
+entry_patch	融|0|ex|2	r	jùn yâng	fùn yûng		lenfix:flash_mac_04:L75429:修正羅馬字 OCR 錯字：jùn yâng -> fùn yûng
+entry_patch	融|0|ex|4	g	pak li y., if one thoroughly understands one's principle he will (the more easily) understand all other principles.	if one thoroughly understands one's principle he will (the more easily) understand all other principles.		lenfix:mac_det:L75431:detA:自g移回3詞至r
+entry_patch	融|0|ex|4	r	yit li thung	yit li thung pak li yâng		lenfix:mac_det:L75431:detA:自g移回3詞至r
+entry_patch	螺殼|0|sense|0	r	lô k.	lô khok		lenfix:flash_mac_02:L14042:依本條字頭「In C. read Khok」將縮寫「k.」展開為 khok
+entry_patch	蟄|0|ex|1	r	chì chhùu	chì chhiù		lenfix:flash_mac_01:L1711:OCR誤字：chhùu→chhiù（獸）
+entry_patch	蟄獸|0|sense|0	r	chì chhùu	chì chhiù		lenfix:flash_mac_01:L1711:OCR誤字：chhùu→chhiù（獸）
+entry_patch	行|1|ex|3	g	chung sèn, literature, conduct, loyalty, truth (were the subjects on which Confucius discoursed).	literature, conduct, loyalty, truth (were the subjects on which Confucius discoursed).		lenfix:mac_det:L11484:detA:自g移回2詞至r
+entry_patch	行|1|ex|3	r	vùn hàng	vùn hàng chung sèn		lenfix:mac_det:L11484:detA:自g移回2詞至r
+entry_patch	行姦淫|1|sense|0	r	hàng (kan) yim	hàng kan yim		lenfix:flash_mac_04:L72873:移除 kan 外括號以免被當作異讀略去
+entry_patch	行船|0|sense|0	r	hâng shǒu	hâng shôn		lenfix:flash_mac_01:L11452:OCR誤字：shǒu→shôn（船）
+entry_patch	衿|1|ex|1	g	k. thì, the husbands of a wife's sisters.	the husbands of a wife's sisters.		lenfix:mac_det:L20648:detA:自g移回2詞至r
+entry_patch	衿|1|ex|1	r	khim hiung	khim hiung khim thì		lenfix:mac_det:L20648:detA:自g移回2詞至r
+entry_patch	衿兄衿弟|0|sense|0	g	k. thì, the husbands of a wife's sisters.	the husbands of a wife's sisters.		lenfix:mac_det:L20648:detA:自g移回2詞至r
+entry_patch	衿兄衿弟|0|sense|0	r	khim hiung	khim hiung khim thì		lenfix:mac_det:L20648:detA:自g移回2詞至r
+entry_patch	裏|0|ex|0	r	ruk tú li	vuk tú li		lenfix:flash_mac_02:L28750:「ruk」為「vuk」之OCR誤識，依 L29000「vuk tú l.」修正
+entry_patch	裙|0|ex|1	r	khiûn sum	khiûn sam		lenfix:flash_mac_02:L159:「sum」為「sam」之OCR誤識，依「衫 sam」修正
+entry_patch	裙衫|0|sense|0	r	khiûn sum	khiûn sam		lenfix:flash_mac_02:L159:「sum」為「sam」之OCR誤識，依「衫 sam」修正
+entry_patch	褒|0|ex|2	g	tset p., tong piên tset pién, praise and blame as deserved.	praise and blame as deserved.		lenfix:mac_det:L41561:detA:自g移回6詞至r
+entry_patch	褒|0|ex|2	r	tong pau	tong pau tset pau, tong piên tset pién		lenfix:mac_det:L41561:detA:自g移回6詞至r
+entry_patch	褻|0|ex|0	h	慢	褻慢		lenfix:mac_det:L49709:detB:前補字頭褻
+entry_patch	見棄於人|0|sense|0	r	kèn h. yi nyín	kèn hi yi nyín		lenfix:flash_mac_01:L12640:單字母縮寫h.展開為hi（棄）
+entry_patch	覡|1|ex|3	g	s. kung tshèt, Buddhist priests are poor, and wizards have no offspring.	Buddhist priests are poor, and wizards have no offspring.		lenfix:mac_det:L46395:detA:自g移回3詞至r
+entry_patch	覡|1|ex|3	r	vô shông khiùng	vô shông khiùng shàng kung tshèt		lenfix:mac_det:L46395:detA:自g移回3詞至r
+entry_patch	親傍戚|0|sense|0	h	親傍戚	僉親傍戚		lenfix:flash_mac_02:L19772:依字頭「僉 Kiam」補回句首脫漏的同字號「僉」
+entry_patch	覺|0|ex|5	g	of which one side is flat, and the other convex. They are used for divination before an idol. The worshipper throws them together up into the air. If they fall with both convex sides up, the answer is indifferent; if with both flat sides up, the answer is negative (or bad :) if with one flat side and one convex side up	Two kidney-shaped pieces of bamboo root, of which one side is flat, and the other convex. They are used for divination before an idol. The worshipper throws them together up into the air. If they fall with both convex sides up, the answer is indifferent; if with both flat sides up, the answer is negative (or bad :) if with one flat side and one convex side up, the answer is affirmative (favourable.) Also read Khàu.		lenfix:flash_mac_02:L16538:英文釋義「Two kidney-shaped pieces of bamboo root」誤入讀
+entry_patch	覺|0|ex|5	r	Kàu. Two kidney-shaped pieces of bamboo root	Kàu		lenfix:flash_mac_02:L16538:英文釋義「Two kidney-shaped pieces of bamboo root」誤入讀
+entry_patch	言|0|ex|2	g	a proverb.	colloquial speech, a proverb.		lenfix:flash_mac_03:L37960:移回滲入讀音的英文釋義 colloquial speech
+entry_patch	言|0|ex|2	r	siúk nyên colloquial speech	siúk nyên		lenfix:flash_mac_03:L37960:移回滲入讀音的英文釋義 colloquial speech
+entry_patch	計算|0|sense|0	r	kè sóu	kè sòn		lenfix:flash_mac_02:L16718:「sóu」為「sòn」之OCR誤識，依「算 Sòn」修正
+entry_patch	訟|1|ex|3	r	sùng sᵤ	sùng sṳ		lenfix:flash_mac_04:L50939:下標 u 改為 MacIver 舌尖元音：sᵤ -> sṳ
+entry_patch	訟師|0|sense|0	r	sùng sᵤ	sùng sṳ		lenfix:flash_mac_04:L50939:下標 u 改為 MacIver 舌尖元音：sᵤ -> sṳ
+entry_patch	訴|0|ex|0	r	kùu sù	kàu sù		lenfix:flash_mac_04:L52067:修正羅馬字 OCR 錯字：kùu -> kàu
+entry_patch	詔|0|ex|0	r	chàu kùu	chàu kàu		lenfix:flash_mac_01:L963:OCR誤字：kùu→kàu（告）
+entry_patch	詔告|0|sense|0	r	chàu kùu	chàu kàu		lenfix:flash_mac_01:L963:OCR誤字：kùu→kàu（告）
+entry_patch	詹頁|0|sense|0	g	as when weak or sleepy.	To hang the head, as when weak or sleepy.		lenfix:flash_mac_01:L2229:英文釋義To hang the head混入讀音，移回釋義
+entry_patch	詹頁|0|sense|0	r	Chim. To hang the head	Chim		lenfix:flash_mac_01:L2229:英文釋義To hang the head混入讀音，移回釋義
+entry_patch	論|0|ex|3	g	l., to wrangle.	to wrangle.		lenfix:mac_det:L31490:detA:自g移回1詞至r
+entry_patch	論|0|ex|3	r	tsang	tsang lùn		lenfix:mac_det:L31490:detA:自g移回1詞至r
+entry_patch	謀事在人|0|sense|0	g	m. sù tshài nyîn, shìn sù tshài thien, man proposes, God disposes.	man proposes, God disposes.		lenfix:flash_mac_02:L32603:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L32611 重排並展開「m.」為 mêu
+entry_patch	謀事在人|0|sense|0	h	謀事在人	謀事在人，成事在天		lenfix:flash_mac_02:L32603:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L32611 重排並展開「m.」為 mêu
+entry_patch	謀事在人|0|sense|0	r	成事在天	mêu sù tshài nyîn, shìn sù tshài thien		lenfix:flash_mac_02:L32603:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L32611 重排並展開「m.」為 mêu
+entry_patch	講幾句話|0|sense|0	r	kóng kì kì (và)	kóng kì kì và		lenfix:flash_mac_02:L18802:去除「(và)」括號以與「講幾句話」四字對齊
+entry_patch	議士|0|sense|0	r	myi sù	nyì sù		lenfix:flash_mac_04:L52009:修正羅馬字 OCR 錯字：myi -> nyì
+entry_patch	讀交哩|0|sense|0	r	thúh kau li	thúk kau li		lenfix:flash_mac_02:L16080:「thúh」為「thúk」之OCR誤識，依「讀 Thúk」修正
+entry_patch	豐銀行|0|sense|0	h	豐銀行	滙豐銀行		lenfix:flash_mac_01:L9616:補回漏掉的起首代字號「滙」
+entry_patch	象牙筷子|0|sense|0	g	tsú ivory chopsticks.	ivory chopsticks.		lenfix:mac_det:L25136:detA:自g移回1詞至r
+entry_patch	象牙筷子|0|sense|0	r	siàng ngá khwài	siàng ngá khwài tsú		lenfix:mac_det:L25136:detA:自g移回1詞至r
+entry_patch	豪|0|ex|3	r	hâu râng	hâu vâng		lenfix:flash_mac_01:L11594:OCR誤字：râng→vâng（橫）
+entry_patch	豪横|0|sense|0	r	hâu râng	hâu vâng		lenfix:flash_mac_01:L11594:OCR誤字：râng→vâng（橫）
+entry_patch	貓走開|0|sense|0	g	m. tséu khoi, làu chhú tshiù tsok kwài, when the cat's away, the mice do play.	when the cat's away, the mice do play.		lenfix:flash_mac_02:L33199:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L33219 重排並展開「m.」為 miàu
+entry_patch	貓走開|0|sense|0	h	貓走開	貓走開，老鼠就作怪		lenfix:flash_mac_02:L33199:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L33219 重排並展開「m.」為 miàu
+entry_patch	貓走開|0|sense|0	r	老鼠就作怪	miàu tséu khoi, làu chhú tshiù tsok kwài		lenfix:flash_mac_02:L33199:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L33219 重排並展開「m.」為 miàu
+entry_patch	貨眞價實|1|sense|0	r	jò chin kà shít	fò chin kà shít		lenfix:flash_mac_02:L7468:「jò」為「fò」之OCR誤識，依「貨 Fò」修正
+entry_patch	賊|0|ex|5	r	khòu tshét	khèu tshét		lenfix:flash_mac_04:L60272:修正羅馬字 OCR 錯字：khòu -> khèu
+entry_patch	賊交關|0|sense|0	r	tshét kuu kwon	tshét kau kwon		lenfix:flash_mac_04:L60303:修正羅馬字 OCR 錯字：kuu -> kau
+entry_patch	賠唔够|0|sense|0	r	phôi m kòu	phôi m kèu		lenfix:flash_mac_03:L44028:OCR kòu 修正為 kèu
+entry_patch	賤|0|ex|5	g	siòng, a low type of face.	a low type of face.		lenfix:flash_mac_04:L62231:展開 t -> tshièn 並將漏入 g 的 siòng 移回 r
+entry_patch	賤|0|ex|5	r	t	tshièn siòng		lenfix:flash_mac_04:L62231:展開 t -> tshièn 並將漏入 g 的 siòng 移回 r
+entry_patch	賤像|0|sense|0	g	siòng, a low type of face.	a low type of face.		lenfix:flash_mac_04:L62231:展開 t -> tshièn 並將漏入 g 的 siòng 移回 r
+entry_patch	賤像|0|sense|0	r	t	tshièn siòng		lenfix:flash_mac_04:L62231:展開 t -> tshièn 並將漏入 g 的 siòng 移回 r
+entry_patch	走私貨|0|sense|0	r	tséu sǔ jò	tséu sǔ fò		lenfix:flash_mac_04:L60388:修正羅馬字 OCR 錯字：jò -> fò
+entry_patch	足有餘|0|sense|0	h	足有餘	充足有餘		lenfix:mac_det:L5522:detB:前補字頭充
+entry_patch	跟|0|ex|1	r	h. pan	ken pan		lenfix:flash_mac_02:L16847:「h.」為「k.」之OCR誤識，依字頭「跟 Ken」展開為 ken
+entry_patch	跟班|0|sense|0	r	h. pan	ken pan		lenfix:flash_mac_02:L16847:「h.」為「k.」之OCR誤識，依字頭「跟 Ken」展開為 ken
+entry_patch	踪|0|ex|2	g	like duckweed on water.	wandering aimlessly, like duckweed on water.		lenfix:flash_mac_04:L64239:將誤入 r 的英文釋義移回 g
+entry_patch	踪|0|ex|2	r	phín tsiung vû thìn. wandering aimlessly	phín tsiung vû thìn		lenfix:flash_mac_04:L64239:將誤入 r 的英文釋義移回 g
+entry_patch	蹺腳|0|sense|0	g	k., cross the legs.	cross the legs.		lenfix:flash_mac_02:L21103:釋義開頭漏出的讀音「k.」移回讀音欄，依字頭「腳 Kiok」展開為 kiok
+entry_patch	蹺腳|0|sense|0	r	khiau	khiau kiok		lenfix:flash_mac_02:L21103:釋義開頭漏出的讀音「k.」移回讀音欄，依字頭「腳 Kiok」展開為 kiok
+entry_patch	輋|0|ex|3	r	tshiâ ró	tshiâ vó		lenfix:flash_mac_04:L60858:修正羅馬字 OCR 錯字：ró -> vó
+entry_patch	輋禾|0|sense|0	r	tshiâ ró	tshiâ vó		lenfix:flash_mac_04:L60858:修正羅馬字 OCR 錯字：ró -> vó
+entry_patch	輪|0|ex|1	r	fó lún shóu	fó lún shôn		lenfix:flash_mac_02:L31464:「shóu」為「shôn」之OCR誤識，依「船 Shôn」修正
+entry_patch	輵|0|ex|0	h	輵	膠輵		lenfix:flash_mac_02:L24182:依 L24182「膠 丨, kau k.」補回本條脫漏的「膠」字
+entry_patch	農|0|ex|3	h	工時候	農工時候		lenfix:flash_mac_03:L37151:補回起首丨(農)並修正 hòu->hèu
+entry_patch	農|0|ex|3	r	nùng kung shì hòu	nùng kung shì hèu		lenfix:flash_mac_03:L37151:補回起首丨(農)並修正 hòu->hèu
+entry_patch	追|0|ex|3	r	chui k chón lói	chui kî chón lói		lenfix:flash_mac_01:L4728:單字母縮寫k展開為kî（佢）
+entry_patch	追佢轉來|0|sense|0	r	chui k chón lói	chui kî chón lói		lenfix:flash_mac_01:L4728:單字母縮寫k展開為kî（佢）
+entry_patch	運糧河|0|sense|0	r	yùn (lióng) hô	yùn lióng hô		lenfix:flash_mac_02:L13811:去除「(lióng)」括號以免解析遺漏「糧」讀音
+entry_patch	過|0|ex|3	r	kwò kài phrén	kwò kài phién		lenfix:flash_mac_02:L25804:「phrén」為「phién」之OCR誤識，依「片 Phién」修正
+entry_patch	過日過夜|0|sense|0	g	k. yà, the whole day, the whole night. Also, pass the day, pass the night.	the whole day, the whole night. Also, pass the day, pass the night.		lenfix:flash_mac_02:L25796:釋義開頭漏出的讀音「k. yà」移回讀音欄，並展開「k.」為 kwò
+entry_patch	過日過夜|0|sense|0	r	kwò nyit	kwò nyit, kwò yà		lenfix:flash_mac_02:L25796:釋義開頭漏出的讀音「k. yà」移回讀音欄，並展開「k.」為 kwò
+entry_patch	過箇片|0|sense|0	r	kwò kài phrén	kwò kài phién		lenfix:flash_mac_02:L25804:「phrén」為「phién」之OCR誤識，依「片 Phién」修正
+entry_patch	過開孱|0|sense|0	r	k. hoi tsan	kwò hoi tsan		lenfix:flash_mac_04:L58819:展開縮寫：k. -> kwò
+entry_patch	達|0|ex|1	g	t., do., well-experienced.	do., well-experienced.		lenfix:mac_det:L53374:detA:自g移回1詞至r
+entry_patch	達|0|ex|1	r	lièn	lièn thát		lenfix:mac_det:L53374:detA:自g移回1詞至r
+entry_patch	遺漏|0|sense|0	r	xùi lèu	vùi lèu		lenfix:flash_mac_02:L5026:「xùi」為「vùi」之OCR誤識，依「遺 Vûi/vùi」修正
+entry_patch	邪神|1|sense|0	r	siâ shn	siâ shîn		lenfix:flash_mac_03:L49103:OCR shn 修正為 shîn
+entry_patch	鄉俗|0|sense|0	g	village customs.	and hiong kwui; village customs.		lenfix:flash_mac_01:L13415:讀音末混入另一詞and hiong kwui，移入釋義
+entry_patch	鄉俗|0|sense|0	r	hiong siúk and hiong kwui	hiong siúk		lenfix:flash_mac_01:L13415:讀音末混入另一詞and hiong kwui，移入釋義
+entry_patch	重|1|ex|1	h	担	重担		lenfix:mac_det:L5571:detB:前補字頭重
+entry_patch	釬|0|ex|2	g	su fú, a worker in solder.	a worker in solder.		lenfix:mac_det:L14154:detA:自g移回2詞至r
+entry_patch	釬|0|ex|2	r	hòn siak	hòn siak su fú		lenfix:mac_det:L14154:detA:自g移回2詞至r
+entry_patch	釬錫師傅|0|sense|0	g	su fú, a worker in solder.	a worker in solder.		lenfix:mac_det:L14154:detA:自g移回2詞至r
+entry_patch	釬錫師傅|0|sense|0	r	hòn siak	hòn siak su fú		lenfix:mac_det:L14154:detA:自g移回2詞至r
+entry_patch	鉎|1|ex|2	r	chhìu xók siàng	chhìu vók siàng		lenfix:flash_mac_03:L49280:OCR xók 修正為 vók
+entry_patch	銅|0|ex|5	h	打鋪	打銅鋪		lenfix:flash_mac_04:L68173:據讀音 tá t. phù 補還漏字「銅」
+entry_patch	銜|0|ex|5	g	kwùi h.? What is your honourable title, Sir?	What is your honourable title, Sir?		lenfix:mac_det:L11238:detA:自g移回2詞至r
+entry_patch	銜|0|ex|5	r	kok hà	kok hà kwùi hâm?		lenfix:mac_det:L11238:detA:自g移回2詞至r
+entry_patch	鋤金|0|sense|0	g	for gold.	dig for gold.		lenfix:flash_mac_02:L20554:讀音欄尾端混入的英文「; dig」移回釋義欄開頭
+entry_patch	鋤金|0|sense|0	r	tshó kim; dig	tshó kim		lenfix:flash_mac_02:L20554:讀音欄尾端混入的英文「; dig」移回釋義欄開頭
+entry_patch	鎖|0|ex|4	g	s. kiok, with chains on hands and feet.	with chains on hands and feet.		lenfix:mac_det:L51035:detA:自g移回2詞至r
+entry_patch	鎖|0|ex|4	r	só shiú	só shiú só kiok		lenfix:mac_det:L51035:detA:自g移回2詞至r
+entry_patch	鎖手鎖脚|0|sense|0	g	s. kiok, with chains on hands and feet.	with chains on hands and feet.		lenfix:mac_det:L51035:detA:自g移回2詞至r
+entry_patch	鎖手鎖脚|0|sense|0	r	só shiú	só shiú só kiok		lenfix:mac_det:L51035:detA:自g移回2詞至r
+entry_patch	鑲玻璃|1|sense|0	g	lî, to insert glass.	to insert glass.		lenfix:mac_det:L43832:detA:自g移回1詞至r
+entry_patch	鑲玻璃|1|sense|0	r	siong po	siong po lî		lenfix:mac_det:L43832:detA:自g移回1詞至r
+entry_patch	鑼|0|ex|3	g	kú sien shang, to beat the drum, before the gong has sounded—the reverse of the proper order (e. g., wife speaking before husband).	to beat the drum, before the gong has sounded—the reverse of the proper order (e. g., wife speaking before husband).		lenfix:mac_det:L30745:detA:自g移回3詞至r
+entry_patch	鑼|0|ex|3	r	lô mâng shang	lô mâng shang kú sien shang		lenfix:mac_det:L30745:detA:自g移回3詞至r
+entry_patch	長衫|0|sense|0	r	chhông sum	chhông sam		lenfix:flash_mac_01:L3756:OCR誤字：sum→sam（衫）
+entry_patch	閃|0|ex|1	h	走	閃走		lenfix:mac_det:L46281:detB:前補字頭閃
+entry_patch	開瓦|0|sense|0	h	開瓦	援開瓦		lenfix:mac_det:L71465:detB:前補字頭援
+entry_patch	開衫|0|sense|0	h	開衫	援開衫		lenfix:mac_det:L71464:detB:前補字頭援
+entry_patch	閒人免進|0|sense|0	r	hân nyîn mien isìn	hân nyîn mien tsìn		lenfix:flash_mac_01:L11342:OCR誤字：isìn→tsìn（進）
+entry_patch	閒熱|0|sense|0	h	閒熱	熱鬧熱		lenfix:flash_mac_03:L38224:補回起首丨(熱)並修正誤認 閒->鬧
+entry_patch	閣下貴銜|0|sense|0	g	kwùi h.? What is your honourable title, Sir?	What is your honourable title, Sir?		lenfix:mac_det:L11238:detA:自g移回2詞至r
+entry_patch	閣下貴銜|0|sense|0	r	kok hà	kok hà kwùi hâm?		lenfix:mac_det:L11238:detA:自g移回2詞至r
+entry_patch	闢|0|ex|2	h	匹鳥	鴄		lenfix:flash_mac_03:L43769:OCR 拆字 匹鳥 合併為 鴄
+entry_patch	除|0|ex|2	r	kim hà tsià nyún yén hòu lói chhû	kim hà tsià nyún yén hèu lói chhû		lenfix:flash_mac_01:L4440:OCR誤字：hòu→hèu（後）
+entry_patch	除|0|ex|5	r	ka chhû shin jun	ka chhû shin fun		lenfix:flash_mac_01:L4446:OCR誤字：jun→fun（分）
+entry_patch	隔絕|0|sense|0	r	tshiét	kak tshiét		lenfix:flash_mac_02:L15053:依勘誤表及字頭「隔 Kak」補回脫漏的「kak」
+entry_patch	隱秘|0|sense|0	r	yuí pi	yún pi		lenfix:flash_mac_03:L41999:OCR yuí 修正為 yún
+entry_patch	集|0|ex|4	r	this yit síp	thì yit síp		lenfix:flash_mac_04:L50480:修正羅馬字 OCR 錯字：this -> thì
+entry_patch	雞髻|1|sense|0	g	k., a cockscomb.	a cockscomb.		lenfix:mac_det:L18782:detA:自g移回1詞至r
+entry_patch	雞髻|1|sense|0	r	kai (ke)	kai (ke) kì		lenfix:mac_det:L18782:detA:自g移回1詞至r
+entry_patch	離暗就光|1|sense|0	g	l. àm tshìu kwong (or thêu mâu), leave the darkness and come to the light.	leave the darkness and come to the light.		lenfix:flash_mac_02:L28812:釋義欄讀音移回讀音欄並展開「l.」為 li，移除錯入讀音欄的「(投明)」
+entry_patch	離暗就光|1|sense|0	r	(投明)	li àm tshìu kwong (or thêu mâu)		lenfix:flash_mac_02:L28812:釋義欄讀音移回讀音欄並展開「l.」為 li，移除錯入讀音欄的「(投明)」
+entry_patch	難|0|ex|2	r	nân shn tshiù	nân shìn tshiù		lenfix:flash_mac_02:L32610:「shn」漏「ì」為「shìn」之OCR誤識，依 L32610「shìn tshìu」修正
+entry_patch	難成就|0|sense|0	r	nân shn tshiù	nân shìn tshiù		lenfix:flash_mac_02:L32610:「shn」漏「ì」為「shìn」之OCR誤識，依 L32610「shìn tshìu」修正
+entry_patch	零|0|ex|4	g	to? how much is left over?	how much is left over?		lenfix:mac_det:L27935:detA:自g移回1詞至r
+entry_patch	零|0|ex|4	r	lâng ki	lâng ki to?		lenfix:mac_det:L27935:detA:自g移回1詞至r
+entry_patch	零幾多|0|sense|0	g	to? how much is left over?	how much is left over?		lenfix:mac_det:L27935:detA:自g移回1詞至r
+entry_patch	零幾多|0|sense|0	r	lâng ki	lâng ki to?		lenfix:mac_det:L27935:detA:自g移回1詞至r
+entry_patch	零零碎碎|0|sense|0	r	lâny lâng sùi sùi	lâng lâng sùi sùi		lenfix:flash_mac_04:L51438:修正羅馬字 OCR 錯字：lâny -> lâng
+entry_patch	霞|0|ex|4	g	chau h. van h., mâu shúi pau tshâ, though there are clouds in the morning and evening, there is not enough water to make tea.	though there are clouds in the morning and evening, there is not enough water to make tea.		lenfix:flash_mac_01:L10758:因逗號錯切：合併後四字與讀音並展開h.→hâ
+entry_patch	霞|0|ex|4	h	朝霞晚霞	朝霞晚霞無水煲茶		lenfix:flash_mac_01:L10758:因逗號錯切：合併後四字與讀音並展開h.→hâ
+entry_patch	霞|0|ex|4	r	無水煲茶	chau hâ van hâ, mâu shúi pau tshâ		lenfix:flash_mac_01:L10758:因逗號錯切：合併後四字與讀音並展開h.→hâ
+entry_patch	韭|0|ex|1	g	tshung, sòn, k., chives, onions, garlic, leeks.	chives, onions, garlic, leeks.		lenfix:mac_det:L21707:detA:自g移回3詞至r
+entry_patch	韭|0|ex|1	r	khiau thêu	khiau thêu tshung, sòn, kiú		lenfix:mac_det:L21707:detA:自g移回3詞至r
+entry_patch	韻|0|ex|4	h	韻詩	一韻詩		lenfix:flash_mac_04:L75273:據讀音 yit y. shi 補還漏字「一」
+entry_patch	韻詩|0|sense|0	h	韻詩	一韻詩		lenfix:flash_mac_04:L75273:據讀音 yit y. shi 補還漏字「一」
+entry_patch	頗|0|ex|1	r	phóti	phó ti		lenfix:flash_mac_03:L43924:拆開黏連 phóti->phó ti
+entry_patch	頗|0|ex|2	r	phóshit	phó shit		lenfix:flash_mac_03:L43924:拆開黏連 phóshit->phó shit
+entry_patch	頗知|0|sense|0	r	phóti	phó ti		lenfix:flash_mac_03:L43924:拆開黏連 phóti->phó ti
+entry_patch	頗識|0|sense|0	r	phóshit	phó shit		lenfix:flash_mac_03:L43924:拆開黏連 phóshit->phó shit
+entry_patch	頷|2|ex|3	g	pak kung m n. thêu, làu fú m kám tá kéu, if the headman does not nod assent, the underlings dare not do anything.	if the headman does not nod assent, the underlings dare not do anything.		lenfix:flash_mac_02:L35444:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L35448 重排並展開「n.」為 ngám
+entry_patch	頷|2|ex|3	h	伯公唔頷頭	伯公唔頷頭，老虎唔敢打狗		lenfix:flash_mac_02:L35444:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L35448 重排並展開「n.」為 ngám
+entry_patch	頷|2|ex|3	r	老虎唔敢打狗	pak kung m ngám thêu, làu fú m kám tá kéu		lenfix:flash_mac_02:L35444:逗號錯位致後半句漢字入讀音欄、全句讀音入釋義欄，依 L35448 重排並展開「n.」為 ngám
+entry_patch	題|0|ex|2	g	yit t. shi, one theme for an essay, another for a poem.	one theme for an essay, another for a poem.		lenfix:mac_det:L54715:detA:自g移回3詞至r
+entry_patch	題|0|ex|2	r	yit thí vùn chong	yit thí vùn chong yit thí shi		lenfix:mac_det:L54715:detA:自g移回3詞至r
+entry_patch	顴|0|ex|0	g	sat fu tau, (a wife) with high cheek-bones is a husband-killing knife (i. e., likely to be savage).	(a wife) with high cheek-bones is a husband-killing knife (i. e., likely to be savage).		lenfix:mac_det:L17249:detA:自g移回3詞至r
+entry_patch	顴|0|ex|0	r	lióng khén kau	lióng khén kau sat fu tau		lenfix:mac_det:L17249:detA:自g移回3詞至r
+entry_patch	風吹日晒|0|sense|0	g	n. sài, blown on by the wind and scorched by the sun—no protection.	blown on by the wind and scorched by the sun—no protection.		lenfix:mac_det:L38983:detA:自g移回2詞至r
+entry_patch	風吹日晒|0|sense|0	r	fung chhoi	fung chhoi nyit sài		lenfix:mac_det:L38983:detA:自g移回2詞至r
+entry_patch	餐|0|ex|0	g	lióng t. tshâ, each day (we have) three meals of rice, and tea twice.	each day (we have) three meals of rice, and tea twice.		lenfix:mac_det:L65172:detA:自g移回3詞至r
+entry_patch	餐|0|ex|0	r	yit nyit sam tshon fàn	yit nyit sam tshon fàn lióng tshon tshâ		lenfix:mac_det:L65172:detA:自g移回3詞至r
+entry_patch	餐|0|ex|5	g	lióng t. fàn, congee for one meal, rice for the other two.	congee for one meal, rice for the other two.		lenfix:mac_det:L65177:detA:自g移回3詞至r
+entry_patch	餐|0|ex|5	r	yit tshon chuk	yit tshon chuk lióng tshon fàn		lenfix:mac_det:L65177:detA:自g移回3詞至r
+entry_patch	饌|1|ex|0	r	Tshòu	Tshòn		lenfix:flash_mac_04:L65212:修正羅馬字 OCR 錯字：Tshòu -> Tshòn
+entry_patch	馬|0|ex|0	h	一條	一條馬		lenfix:mac_det:L31660:detB:後補字頭馬
+entry_patch	馬舍|0|sense|0	h	馬舍	騇		lenfix:flash_mac_03:L46214:OCR 拆字 馬舍 合併為 騇
+entry_patch	駁|0|ex|3	r	pok taiì kì fúk	pok tàu kì fúk		lenfix:flash_mac_03:L44098:OCR taiì 修正為 tàu
+entry_patch	駁|0|ex|4	h	問	駁問		lenfix:mac_det:L44099:detB:前補字頭駁
+entry_patch	駁到佢服|0|sense|0	r	pok taiì kì fúk	pok tàu kì fúk		lenfix:flash_mac_03:L44098:OCR taiì 修正為 tàu
+entry_patch	駁索|0|sense|0	r	pok soh	pok sok		lenfix:flash_mac_03:L44107:OCR soh 修正為 sok
+entry_patch	駟|0|ex|0	g	s. ma nân chui, a team of four horses cannot recall a word once uttered.	a team of four horses cannot recall a word once uttered.		lenfix:mac_det:L49005:detA:自g移回4詞至r
+entry_patch	駟|0|ex|0	r	yit nyên kì chhut	yit nyên kì chhut si ma nân chui		lenfix:mac_det:L49005:detA:自g移回4詞至r
+entry_patch	騎|0|ex|5	g	hàng shón, sam fun miàng, in riding, and travelling by boat, one risks one-third of his life.	in riding, and travelling by boat, one risks one-third of his life.		lenfix:mac_det:L19256:detA:自g移回5詞至r
+entry_patch	騎|0|ex|5	r	khi ma	khi ma hàng shón, sam fun miàng		lenfix:mac_det:L19256:detA:自g移回5詞至r
+entry_patch	驗|0|ex|4	r	hòu nyàm	hàu nyàm		lenfix:flash_mac_03:L37548:OCR hòu 修正為 hàu
+entry_patch	髻|0|ex|4	g	k., a cockscomb.	a cockscomb.		lenfix:mac_det:L18782:detA:自g移回1詞至r
+entry_patch	髻|0|ex|4	r	kai (ke)	kai (ke) kì		lenfix:mac_det:L18782:detA:自g移回1詞至r
+entry_patch	鬥張棹來|0|sense|0	r	tèa chong tsok lôi	tèu chong tsok lôi		lenfix:flash_mac_04:L65054:修正羅馬字 OCR 錯字：tèa -> tèu
+entry_patch	鬼祟|0|sense|0	g	demon : devil's pranks.	goblin, demon : devil's pranks.		lenfix:flash_mac_02:L26654:讀音欄尾端混入的英文「; goblin」移回釋義欄開頭
+entry_patch	鬼祟|0|sense|0	r	kwúi sûi; goblin	kwúi sûi		lenfix:flash_mac_02:L26654:讀音欄尾端混入的英文「; goblin」移回釋義欄開頭
+entry_patch	魂|0|ex|0	g	phak kòng yi thì, the fùn goes up to heaven, the phak goes down into the earth.	the fùn goes up to heaven, the phak goes down into the earth.		lenfix:mac_det:L10023:detA:自g移回4詞至r
+entry_patch	魂|0|ex|0	r	fûn shin yi thien	fûn shin yi thien phak kòng yi thì		lenfix:mac_det:L10023:detA:自g移回4詞至r
+entry_patch	魄|0|ex|1	g	p. kòng yi thì (at death) the ‘fun’ ascends to heaven; the ‘phak’ goes down into the earth.	(at death) the ‘fun’ ascends to heaven; the ‘phak’ goes down into the earth.		lenfix:mac_det:L40787:detA:自g移回4詞至r
+entry_patch	魄|0|ex|1	r	fûn shin yi thien	fûn shin yi thien phak kòng yi thì		lenfix:mac_det:L40787:detA:自g移回4詞至r
+entry_patch	魚|0|ex|0	g	thiâu n., one fish.	one fish.		lenfix:mac_det:L35041:detA:自g移回2詞至r
+entry_patch	魚|0|ex|0	r	yit	yit thiâu ng		lenfix:mac_det:L35041:detA:自g移回2詞至r
+entry_patch	魚骨哽倒|0|sense|0	r	ng kout káng táu	ng kwut káng táu		lenfix:flash_mac_02:L15668:「kout」為「kwut」之OCR誤識，依「骨 Kwut」修正
+entry_patch	鹼|0|ex|1	h	沙	鹼沙		lenfix:mac_det:L15503:detB:前補字頭鹼
+entry_patch	黃瓜|0|sense|0	r	vông kwa and net kwa	vông kwa or net kwa		lenfix:flash_mac_02:L24797:讀音欄英文連接詞「and」改為「or」以切分雙讀
+entry_patch	點|0|ex|5	r	tiám tən	tiám ten		lenfix:flash_mac_04:L55135:修正羅馬字 OCR 錯字：tən -> ten
+entry_patch	點燈|0|sense|0	r	tiám tən	tiám ten		lenfix:flash_mac_04:L55135:修正羅馬字 OCR 錯字：tən -> ten
+entry_patch	𠊎去來|0|sense|0	r	nyái hì lói	ngái hì lói		lenfix:flash_mac_01:L12544:OCR誤字：nyái→ngái（𠊎）

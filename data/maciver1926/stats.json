@@ -1,6 +1,6 @@
 {
   "source": "maciver1926",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "headwordsTotal": 13427,
   "headwordsValidHanzi": 12155,
   "subentriesTotal": 34390,
@@ -11,34 +11,36 @@
     "ruleSegmentalAccuracy": 0.744,
     "ruleFullToneAccuracy": 0.62,
     "hybridFullToneAccuracy": 0.783,
-    "hakkaLibValidSyllables": 117822,
-    "hakkaLibTotalSyllables": 117822
+    "hakkaLibValidSyllables": 119577,
+    "hakkaLibTotalSyllables": 119577
   },
   "exported": {
-    "titlesTotal": 33281,
-    "singleChars": 9869,
-    "compounds": 23412,
-    "rawBytes": 6921915,
-    "gzip9Bytes": 2154465,
+    "titlesTotal": 33279,
+    "singleChars": 9871,
+    "compounds": 23408,
+    "rawBytes": 6935354,
+    "gzip9Bytes": 2157654,
     "ocrIssuesGzip9Bytes": 34411
   },
   "proofreading": {
     "correctionsFile": "data/maciver1926/corrections.tsv",
     "charSylOcrRules": 35,
     "hwCharPatchRows": 290,
-    "entryPatchRows": 687,
+    "entryPatchRows": 1484,
     "layer3aContextRescueAccepted": 214,
     "layer3bLowFreqOcrAccepted": 278,
     "layer3bHeadwordAccepted": 283,
     "pdf600dpiHeadwordAccepted": 52,
-    "officialErrataHeadwords": 7
+    "officialErrataHeadwords": 7,
+    "lengthMismatchAcceptedGroups": 417,
+    "lengthMismatchPatchRows": 803
   },
   "zhTranslation": {
-    "entriesTranslated": 33281,
+    "entriesTranslated": 33279,
     "sensesTranslated": 39149,
     "exTranslated": 16274,
-    "damagedSenses": 17,
-    "damagedExamples": 6,
+    "damagedSenses": 20,
+    "damagedExamples": 3,
     "model": "deepseek-v4.1-flash"
   }
 }

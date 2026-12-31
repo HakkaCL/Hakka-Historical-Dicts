@@ -1428,6 +1428,7 @@ def main() -> None:
     ap.add_argument("--search-dir", type=Path, default=None, help="Optional dir containing search_core.json/search_extended.json/review_queue.json")
     ap.add_argument("--corrections", type=Path, default=None, help="Optional corrections.tsv for char_syl_ocr and entry_patch rules")
     ap.add_argument("--out-dir", type=Path, default=Path("data/rey1926"), help="Output directory for rey1926.json.gz, ocr_issues.jsonl.gz, stats.json")
+    ap.add_argument("--version", default="0.3.0", help="Release bundle version string")
     ap.add_argument("--export-shards-dir", type=Path, default=None, help="Optional dir to also write 256 FNV-1a shards (x000..x255.json)")
     args = ap.parse_args()
     char_rules, entry_patches = load_corrections(args.corrections)
@@ -1906,7 +1907,7 @@ def main() -> None:
         }
 
     bundle_bytes = json.dumps(
-        {"source": "rey1926", "version": "0.3.0", "entries": entries_out},
+        {"source": "rey1926", "version": args.version, "entries": entries_out},
         ensure_ascii=False,
         separators=(",", ":"),
     ).encode("utf-8")
