@@ -1,43 +1,44 @@
 {
   "source": "maciver1926",
-  "version": "0.1.0",
-  "headwordsTotal": 13162,
-  "headwordsValidHanzi": 11903,
-  "subentriesTotal": 34369,
-  "subentriesColloquial": 28747,
-  "subentriesColloquialRom": 5185,
+  "version": "0.2.0",
+  "headwordsTotal": 13427,
+  "headwordsValidHanzi": 12155,
+  "subentriesTotal": 34390,
+  "subentriesColloquial": 28819,
+  "subentriesColloquialRom": 5179,
   "maciverToHppValidation": {
-    "evalSample": 7669,
-    "ruleSegmentalAccuracy": 0.741,
-    "ruleFullToneAccuracy": 0.616,
-    "hybridFullToneAccuracy": 0.78,
-    "hakkaLibValidSyllables": 114215,
-    "hakkaLibTotalSyllables": 114215
+    "evalSample": 7832,
+    "ruleSegmentalAccuracy": 0.744,
+    "ruleFullToneAccuracy": 0.62,
+    "hybridFullToneAccuracy": 0.783,
+    "hakkaLibValidSyllables": 117822,
+    "hakkaLibTotalSyllables": 117822
   },
   "exported": {
-    "titlesTotal": 32836,
-    "singleChars": 9676,
-    "compounds": 23160,
-    "rawBytes": 6777478,
-    "gzip9Bytes": 2118115,
-    "ocrIssuesGzip9Bytes": 34133
+    "titlesTotal": 33281,
+    "singleChars": 9869,
+    "compounds": 23412,
+    "rawBytes": 6921915,
+    "gzip9Bytes": 2154465,
+    "ocrIssuesGzip9Bytes": 34411
   },
   "proofreading": {
     "correctionsFile": "data/maciver1926/corrections.tsv",
     "charSylOcrRules": 35,
-    "hwCharPatchRows": 235,
-    "entryPatchRows": 702,
-    "layer3aContextRescueAccepted": 209,
-    "layer3bLowFreqOcrAccepted": 290,
-    "layer3bHeadwordAccepted": 228,
+    "hwCharPatchRows": 290,
+    "entryPatchRows": 687,
+    "layer3aContextRescueAccepted": 214,
+    "layer3bLowFreqOcrAccepted": 278,
+    "layer3bHeadwordAccepted": 283,
+    "pdf600dpiHeadwordAccepted": 52,
     "officialErrataHeadwords": 7
   },
   "zhTranslation": {
-    "entriesTranslated": 32836,
-    "sensesTranslated": 38372,
-    "exTranslated": 15963,
+    "entriesTranslated": 33281,
+    "sensesTranslated": 39149,
+    "exTranslated": 16274,
     "damagedSenses": 17,
-    "damagedExamples": 4,
+    "damagedExamples": 6,
     "model": "deepseek-v4.1-flash"
   }
 }

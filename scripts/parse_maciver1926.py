@@ -47,7 +47,7 @@ SECTION_SYL_RE = re.compile(
 
 LATIN_LET = r"A-Za-zÂÀÁÄÃĀĂÉÈÊËĒĔÍÌÎÏĪĬÓÒÔÖÕŌŎÚÙÛÜŪŬâàáäãāăéèêëēĕíìîïīĭóòôöõōŏúùûüūŭṳṲńǹṅňmM̂m̂nN̂n̂êếềểễệốồổỗộảẩẳẻểỉỏổởủửỳỵụạịọẹ'’\u0300-\u036f"
 MAC_HW_RE = re.compile(
-    rf"^[•\*·\s]*([{HAN_CLS}])\s*([{LATIN_LET}]{{1,12}})(?:\s*([.,])\s*|\s+)(.*)$"
+    rf"^[•\*·\s]*([{HAN_CLS}])\s*([{LATIN_LET}]{{1,12}})(?:\s*([.,:])\s*|\s+|$)(.*)$"
 )
 # Also handle brace multi-reading headword: `怔 {Chin. / Chìn. Restless, afraid.` or `正 { Chàng.`
 MAC_HW_BRACE_INLINE_RE = re.compile(
@@ -66,6 +66,12 @@ MAC_IDS_HW_RE = re.compile(
 MAC_ROM_HW_RE = re.compile(
     rf"^([{LATIN_LET}]{{1,10}})\.\s+(.*)$"
 )
+# Missing-rom headword line (`白 White, hoary.`) — validated conservatively against
+# the current single-syllable section reading before use.
+MAC_MISSING_ROM_RE = re.compile(
+    rf"^([{HAN_CLS}])\s+([A-Z][A-Za-z'’\-]{{0,30}})(.*)$"
+)
+MAC_ALT_CONN_RE = re.compile(r"^(?:and|or|also|read)(?:\s+read\b)?\s+(.+)$", re.I)
 # Also-read extractor inside headword gloss
 ALSO_READ_RE = re.compile(
     r"\bAlso\s+(?:read|pronounced)\s+([A-ZÂÀÁÄÃĀĂÉÈÊËÍÌÎÏÓÒÔÖÕŌŎÚÙÛÜ][^.;,()]+)"
@@ -272,7 +278,9 @@ def maciver_syl_to_hpp_rule(syl: str) -> tuple[str, str]:
                 rem = "i" + rem
         elif onset in {"ku", "gu", "ngu"}:
             # Split medial `u` back into rime for consistent coda/rime handling
-            rem = "u" + rem
+            # (`kwui`/`khwui`/`ngwui`: rem already starts with `u`, avoid `uui`)
+            if not rem.startswith("u"):
+                rem = "u" + rem
             onset = onset[:-1]
 
         # Normalize OCR/older spellings in rime
@@ -477,6 +485,24 @@ def snap_maciver_hpp(
     if hit:
         return hit
 
+    # Headword missing `i` tone mark (e.g. p.1217 ERRATA `Khi` -> `ki2`): when
+    # neither Tier 1 nor Tier 2 has an exact same-onset base, look for a unique
+    # non-checked tone on the same base or its aspirated/unaspirated twin.
+    if is_headword and rule_tone == "1" and "i" in rule_base:
+        r_on, r_rm = pr._hpp_onset_rime(rule_base)
+        twin_on = pr.ASP_PAIR.get(r_on, "")
+        target_bases = {rule_base}
+        if twin_on:
+            target_bases.add(f"{twin_on}{r_rm}")
+        tones: set[str] = set()
+        for cands_raw in (tsv_1926_hpp.get(ch, []), mx_hpp.get(ch, [])):
+            for raw in cands_raw:
+                b, t = pr._split_hpp_bt(re.sub(r"\*.*$", "", raw))
+                if b in target_bases and t not in {"7", "8"}:
+                    tones.add(t)
+        if len(tones) == 1:
+            return f"{rule_base}{next(iter(tones))}"
+
     # Tier 3: MacIver's own accented headwords (only for subentries / unaccented `i` recovery)
     if not is_headword:
         hit = _pick_from(mac_hw_hpp.get(ch, []), allow_close=False, preserve_onset=False)
@@ -578,16 +604,97 @@ def mac_phrase_to_hpp(
 
 
 def normalize_mac_hanzi_slot(han: str, hw_char: str) -> str:
-    """Normalize ditto glyphs (`|`, `丨`, standalone `I`) ONLY inside the Hanzi slot."""
+    """Normalize ditto glyphs ONLY inside the Hanzi slot.
+
+    Handles `|`, `丨`, standalone `I`, and OCR-confused ditto glyphs `l`, `1`,
+    `]`, `」` and `—` (em dash adjacent to a ditto marker stands for 一, as in
+    `— | 橋` -> 一洲橋; otherwise `—` is a ditto glyph as in `—樹木` -> 斫樹木).
+    """
     s = han.replace("丨", "|")
     # Replace standalone `I` acting as ditto (`發 I`, `一張 I`, `I 面`, `孤 I`, `I 人`, `定人死 I`)
     s = re.sub(r"(^|[\s\u3000])I(?=$|[\s\u3000,])", r"\1|", s)
     s = re.sub(rf"(?<=[{HAN_CLS}])I(?=$|[\s\u3000,{HAN_CLS}])", "|", s)
     s = re.sub(rf"(^|[\s\u3000,])I(?=[{HAN_CLS}])", r"\1|", s)
+    # OCR-confused ditto glyphs: lowercase l (143+ cases), digit 1, ] and 」.
+    s = re.sub(r"(?<![A-Za-z])l(?![A-Za-z])", "|", s)
+    s = re.sub(r"(?<![0-9A-Za-z])1(?![0-9A-Za-z])", "|", s)
+    s = s.replace("]", "|").replace("」", "|")
+    if "—" in s or "–" in s:
+        chars = list(s)
+        for i, ch in enumerate(chars):
+            if ch not in {"—", "–"}:
+                continue
+            prev = next((c for c in reversed(chars[:i]) if not c.isspace()), "")
+            nxt = next((c for c in chars[i + 1 :] if not c.isspace()), "")
+            chars[i] = "一" if (prev == "|" or nxt == "|") else "|"
+        s = "".join(chars)
     if hw_char and hw_char != "?":
         s = s.replace("|", hw_char)
     s = re.sub(r"[\s\u3000]+", "", s)
+    # A Hanzi slot should never retain stray ASCII sentence periods.
+    s = s.replace(".", "")
     return s
+
+
+def _extract_hanzi_slot_prefix(text: str) -> tuple[str, str]:
+    """Split a MacIver subentry line into its leading Hanzi slot and the remainder."""
+    s = text
+    i = 0
+    n = len(s)
+    while i < n:
+        ch = s[i]
+        if HAN_RE.match(ch) or ch in "|丨」]":
+            i += 1
+            continue
+        if ch.isspace():
+            i += 1
+            continue
+        if ch in "()（）":
+            prev_ns = s[:i].rstrip()
+            nxt_ns = s[i + 1 :].lstrip()
+            prev_ch = prev_ns[-1] if prev_ns else ""
+            nxt_ch = nxt_ns[0] if nxt_ns else ""
+            if ch in "(（" and HAN_RE.match(nxt_ch):
+                i += 1
+                continue
+            if ch in ")）" and (HAN_RE.match(prev_ch) or prev_ch in ")）"):
+                i += 1
+                continue
+            break
+        if ch == "I":
+            prev = s[i - 1] if i > 0 else ""
+            nxt = s[i + 1] if i + 1 < n else ""
+            if (not prev or prev.isspace() or HAN_RE.match(prev) or prev in ",;") and (
+                not nxt or nxt.isspace() or HAN_RE.match(nxt) or nxt in ",;"
+            ):
+                i += 1
+                continue
+            break
+        if ch == "l":
+            prev_ns = s[:i].rstrip()
+            nxt_ns = s[i + 1 :].lstrip()
+            prev_ch = prev_ns[-1] if prev_ns else ""
+            nxt_ch = nxt_ns[0] if nxt_ns else ""
+            next_ok = (not nxt_ch) or bool(HAN_RE.match(nxt_ch)) or nxt_ch in "|丨」,;()（）"
+            prev_ok = (not prev_ch) or bool(HAN_RE.match(prev_ch)) or prev_ch in "|丨」,;()（）"
+            if next_ok and prev_ok:
+                i += 1
+                continue
+            break
+        if ch == "1":
+            prev = s[i - 1] if i > 0 else ""
+            nxt = s[i + 1] if i + 1 < n else ""
+            prev_ascii_alnum = bool(re.match(r"[A-Za-z0-9]", prev))
+            nxt_ascii_alnum = bool(re.match(r"[A-Za-z0-9]", nxt))
+            if not prev_ascii_alnum and not nxt_ascii_alnum:
+                i += 1
+                continue
+            break
+        if ch in "—–":
+            i += 1
+            continue
+        break
+    return s[:i].strip(), s[i:]
 
 
 def _looks_like_hanzi_slot(s: str) -> bool:
@@ -595,12 +702,21 @@ def _looks_like_hanzi_slot(s: str) -> bool:
     t = s.strip().replace("\u3000", " ")
     if not t or len(t) > 28:
         return False
-    # Must contain at least one Han char or ditto (`|`, `丨`, standalone `I`)
-    has_marker = bool(HAN_RE.search(t)) or ("|" in t) or ("丨" in t) or bool(re.match(r"^I(?:\s|$)", t))
-    if not has_marker:
+    if "." in t or "，" in t or ";" in t:
         return False
-    # Must not contain lowercase English words (>= 2 letters)
-    if re.search(r"[a-z]{2,}", t):
+    test = re.sub(r"(?<![A-Za-z])l(?![A-Za-z])", "|", t)
+    test = re.sub(r"(?<![0-9A-Za-z])1(?![0-9A-Za-z])", "|", test)
+    test = test.replace("]", "|").replace("」", "|").replace("—", "|").replace("–", "|")
+    test = re.sub(r"(^|[\s])I(?=$|[\s,])", r"\1|", test)
+    test = re.sub(rf"(?<=[{HAN_CLS}])I(?=$|[\s,{HAN_CLS}])", "|", test)
+    test = re.sub(rf"(^|[\s,])I(?=[{HAN_CLS}])", r"\1|", test)
+    # Any remaining ASCII Latin/digit/punctuation means this is not a pure Hanzi slot
+    # (parentheses are allowed for inline Hanzi annotations such as `十張桌(席)`).
+    if re.search(r"[A-Za-z0-9,;:!?\[\]{}]", test):
+        return False
+    # Must contain at least one Han char or ditto marker
+    has_marker = bool(HAN_RE.search(test)) or ("|" in test) or ("丨" in test)
+    if not has_marker:
         return False
     return True
 
@@ -704,19 +820,14 @@ def parse_paired_subentry_line(line: str, hw_char: str, hw_rom_primary: str) -> 
             pt = part.strip(" ,;")
             if not pt:
                 continue
-            # Split hanzi slot from rest: REQUIRE comma OR boundary before a Latin syllable (keep `海 |`, `丨 爸`, `| 子` together!)
-            m_c = re.match(r"^([^,]+),\s*(.+)$", pt)
-            if m_c and _looks_like_hanzi_slot(m_c.group(1)):
-                h_raw, rest = m_c.group(1), m_c.group(2).strip()
-            else:
-                m_s = re.match(
-                    rf"^([{HAN_CLS}|丨\u3000 ]+?)\s+([A-Za-zÀ-ÿṳṲńǹṅň].+)$",
-                    pt,
-                )
-                if m_s and _looks_like_hanzi_slot(m_s.group(1)):
-                    h_raw, rest = m_s.group(1), m_s.group(2).strip()
-                else:
-                    continue
+            # Split hanzi slot from rest: supports comma/space AND glued
+            # `<Han>[.]<rom>` boundaries (`丨軛. s. a'`, `尷尬k.kǎi`, ...).
+            h_raw, rest = _extract_hanzi_slot_prefix(pt)
+            if not h_raw or not _looks_like_hanzi_slot(h_raw):
+                continue
+            rest = rest.lstrip(" ,;.")
+            if not rest:
+                continue
             # Guard against `海` swallowing `|` into `rest` (`|, hôi c.`)
             if rest.startswith(("|", "丨")):
                 h_raw = (h_raw + " |").strip()
@@ -746,21 +857,11 @@ def parse_paired_subentry_line(line: str, hw_char: str, hw_rom_primary: str) -> 
             if items:
                 return items
 
-    # Normal single subentry line: `<han>, <rom>, <gloss>` or `<han> <rom>, <gloss>`
-    # Careful with `丨片埿, a phién nài` vs `自|, thsù a., to hang oneself.` vs `I 面, t. mièn, the top of a table.`
-    m_comma = re.match(r"^([^,]+),\s*(.+)$", s)
-    if m_comma and _looks_like_hanzi_slot(m_comma.group(1)):
-        h_raw, rest = m_comma.group(1), m_comma.group(2).strip()
-        rom_p, gloss_p = _split_rom_and_gloss(rest, hw_init)
-        if rom_p and gloss_p:
-            h_exp = normalize_mac_hanzi_slot(h_raw, hw_char)
-            r_exp = expand_rom_abbrev(rom_p, hw_rom_primary)
-            return [(h_exp, r_exp, gloss_p)]
-
-    # No comma after hanzi slot (`| 子 a. tsù (tsái), a dwarf.` or `鳥 丨 vu a, raven, crow; ...`)
-    m_space = re.match(rf"^((?:[{HAN_CLS}|丨\u3000 ]|I(?=[ ,{HAN_CLS}|]))+?)\s+([A-Za-zÀ-ÿṳṲńǹṅň].+)$", s)
-    if m_space and _looks_like_hanzi_slot(m_space.group(1)):
-        h_raw, rest = m_space.group(1), m_space.group(2).strip()
+    # Normal single subentry line: `<han>, <rom>, <gloss>`, `<han> <rom>, <gloss>`,
+    # or glued `<han>[.]<rom>, <gloss>`.
+    h_raw, rest = _extract_hanzi_slot_prefix(s)
+    rest = rest.lstrip(" ,;.")
+    if h_raw and rest and _looks_like_hanzi_slot(h_raw):
         rom_p, gloss_p = _split_rom_and_gloss(rest, hw_init)
         if rom_p and gloss_p:
             h_exp = normalize_mac_hanzi_slot(h_raw, hw_char)
@@ -838,6 +939,269 @@ def _is_valid_headword_rom(tok: str) -> bool:
         return clean.upper() in {"A", "E", "I", "O", "U", "M"}
     b, _ = maciver_syl_to_hpp_rule(clean)
     return bool(b) and (is_valid_hpp_syl(f"{b}1") or is_valid_hpp_syl(f"{b}7"))
+
+
+def _clean_alt_rom(tok: str) -> str:
+    return tok.strip(" .,;:?!*'\"()[]{}·•‘’")
+
+
+def _extract_paren_readings(inner: str) -> list[str]:
+    """Return uppercase MacIver readings if `inner` is purely a reading list."""
+    s = inner.strip()
+    if not s:
+        return []
+    readings: list[str] = []
+    for raw in re.split(r"[\s,;/]+", s):
+        tok = _clean_alt_rom(raw)
+        if not tok:
+            continue
+        if tok.lower() in {"also", "read", "pronounced", "and", "or", "ill", "coll"}:
+            continue
+        if not _is_valid_headword_rom(tok):
+            return []
+        if tok not in readings:
+            readings.append(tok)
+    return readings
+
+
+def _parse_leading_paren(rest: str) -> tuple[list[str], str] | None:
+    """Parse a leading parenthetical alternate reading at the start of `rest`.
+
+    Pure reading lists are stripped only when a gloss follows; non-reading
+    parentheticals (e.g. explanatory notes) are preserved in the gloss.
+    """
+    if not rest.startswith("("):
+        return None
+    depth = 0
+    close = -1
+    for i, ch in enumerate(rest):
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth -= 1
+            if depth == 0:
+                close = i
+                break
+    if close < 0:
+        return None
+    inner = rest[1:close]
+    after = rest[close + 1 :]
+    readings = _extract_paren_readings(inner)
+    if readings:
+        gloss = after.lstrip(" \u3000.,;:·•")
+        if gloss:
+            return readings, gloss
+        # No gloss follows: do not strip the leading parenthetical reading.
+        return [], rest.strip()
+    return [], rest.strip()
+
+
+def _parse_connector_rest(rest: str) -> tuple[list[str], str] | None:
+    """Parse `and/or/also [read] <ROM> [(alt)] <gloss>` after the primary reading."""
+    m = MAC_ALT_CONN_RE.match(rest)
+    if not m:
+        return None
+    remaining = m.group(1).strip()
+    alts: list[str] = []
+    while True:
+        m_tok = re.match(rf"^([{LATIN_LET}]{{1,12}})(.*)$", remaining)
+        if not m_tok:
+            return None
+        tok, tail = m_tok.group(1), m_tok.group(2)
+        if not _is_valid_headword_rom(tok) or tok.lower() == "see":
+            return None
+        if tok not in alts:
+            alts.append(tok)
+        tail_s = tail.lstrip()
+        had_sep = False
+        m_sep = re.match(r"^[.,;:·•]+", tail_s)
+        if m_sep:
+            had_sep = True
+            tail_s = tail_s[m_sep.end():].lstrip()
+        if tail_s.startswith("("):
+            p = _parse_leading_paren(tail_s)
+            if p is None:
+                return None
+            p_alts, p_gloss = p
+            if p_alts:
+                for x in p_alts:
+                    if x not in alts:
+                        alts.append(x)
+                tail_s = p_gloss
+                had_sep = True
+        if tail_s and MAC_ALT_CONN_RE.match(tail_s):
+            sub = _parse_connector_rest(tail_s)
+            if sub:
+                for x in sub[0]:
+                    if x not in alts:
+                        alts.append(x)
+                return alts, sub[1]
+        if tail_s and (had_sep or tail_s[0].isupper() or tail_s[0] in "\"'“”‘’(["):
+            return alts, tail_s
+        return None
+
+
+def _parse_comma_rest(rest: str) -> tuple[list[str], str]:
+    """Parse alternate readings / gloss after `<HAN> <ROM>, `."""
+    if rest.startswith("("):
+        p = _parse_leading_paren(rest)
+        if p is not None:
+            return p
+    if re.match(r"^(?:also|read)\b", rest, re.I):
+        p = _parse_connector_rest(rest)
+        if p is not None:
+            return p
+    m_tok = re.match(rf"^([{LATIN_LET}]{{1,12}})(.*)$", rest)
+    if m_tok and _is_valid_headword_rom(m_tok.group(1)):
+        tok, tail = m_tok.group(1), m_tok.group(2)
+        tail_s = tail.lstrip()
+        if tail_s[:1] in {".", ","}:
+            gloss = tail_s[1:].lstrip(" \u3000.,;:·•")
+            if gloss:
+                return [tok], gloss
+    return [], rest
+
+
+def parse_mac_headword_line(line: str) -> dict[str, Any] | None:
+    """Parse a MacIver headword line, or return None if it is not one.
+
+    Covers period/colon/comma endings, parenthetical alternates, `and/or/also`
+    multi-readings, and unpunctuated `<HAN> <ROM> <Uppercase gloss>` lines.
+    """
+    m = MAC_HW_RE.match(line)
+    if not m:
+        return None
+    ch = m.group(1)
+    rom = m.group(2).strip()
+    sep = m.group(3)
+    rest = m.group(4).strip()
+    if not rom or not _is_valid_headword_rom(rom):
+        return None
+    alt_roms: list[str] = []
+    gloss = ""
+    if sep == ".":
+        rest0 = rest.lstrip("·•. ")
+        if rest0.startswith("("):
+            p = _parse_leading_paren(rest0)
+            if p is not None and p[0]:
+                alt_roms.extend(p[0])
+                rest0 = p[1]
+        while True:
+            m_alt = re.match(rf"^([{LATIN_LET}]{{1,10}})\.\s+(.*)$", rest0)
+            if m_alt and _is_valid_headword_rom(m_alt.group(1)) and m_alt.group(1).lower() != "see":
+                alt = m_alt.group(1)
+                if alt not in alt_roms:
+                    alt_roms.append(alt)
+                rest0 = m_alt.group(2).strip()
+            else:
+                break
+        gloss = rest0
+    elif sep == ":":
+        gloss = rest.lstrip("·• ")
+        if not gloss:
+            return None
+    elif sep == ",":
+        # `<HAN> I, Ki t., ...`: `I` is a ditto glyph for the headword, not a reading.
+        if len(rom) == 1 and rom.upper() == "I":
+            return None
+        if not rest:
+            return None
+        if not (
+            rest.startswith("(")
+            or re.match(r"^(?:also|read)\b", rest, re.I)
+            or rest[0].isupper()
+        ):
+            return None
+        alt_roms, gloss = _parse_comma_rest(rest)
+        if not gloss:
+            return None
+    else:  # no punctuation between the reading and alternate / gloss
+        rest0 = rest.lstrip("·• ")
+        conn = _parse_connector_rest(rest0)
+        if conn is not None:
+            alt_roms, gloss = conn
+        elif rest0.startswith("("):
+            p = _parse_leading_paren(rest0)
+            if p is None:
+                return None
+            alt_roms, gloss = p
+            if not gloss:
+                return None
+        elif rest0 and (rest0[0].isupper() or rest0[0] in "\"'“”‘’("):
+            gloss = rest0
+        else:
+            return None
+    alt_roms = [a for i, a in enumerate(alt_roms) if a and a != rom and a not in alt_roms[:i]]
+    return {"char": ch, "rom": rom, "gloss": gloss.strip(), "alt_roms": alt_roms}
+
+
+_SECTION_DIALECT_RIME = MAC_CLOSE_RIME | {
+    ("en", "an"), ("an", "en"),
+    ("ed", "ad"), ("ad", "ed"),
+    ("ien", "ian"), ("ian", "ien"),
+    ("ied", "iad"), ("iad", "ied"),
+    ("em", "am"), ("am", "em"),
+    ("eb", "ab"), ("ab", "eb"),
+    ("eng", "ang"), ("ang", "eng"),
+    ("eg", "ag"), ("ag", "eg"),
+    ("eu", "iu"), ("iu", "eu"),
+    ("eu", "ieu"), ("ieu", "eu"),
+    ("id", "ib"), ("ib", "id"),
+    ("in", "im"), ("im", "in"),
+    ("ed", "eg"), ("eg", "ed"),
+    ("od", "og"), ("og", "od"),
+    ("on", "ong"), ("ong", "on"),
+    ("un", "ung"), ("ung", "un"),
+    ("i", "ii"), ("ii", "i"),
+    ("u", "ii"), ("ii", "u"),
+}
+
+
+def section_reading_compatible(
+    ch: str,
+    sec_base: str,
+    tsv_1926_hpp: dict[str, list[str]],
+    mx_hpp: dict[str, list[str]],
+) -> bool:
+    """Conservative phonology check for missing-rom headwords vs section reading."""
+    known: set[str] = set()
+    for raw in tsv_1926_hpp.get(ch, []) + mx_hpp.get(ch, []):
+        b, _ = pr._split_hpp_bt(re.sub(r"\*.*$", "", raw))
+        if b:
+            known.add(b)
+    if not sec_base or not known:
+        return False
+    if sec_base in known:
+        return True
+    r_on, r_rm = pr._hpp_onset_rime(sec_base)
+    r_co = pr._hpp_coda_key(sec_base)
+    for kb in known:
+        if _is_close_mac_base(sec_base, kb, is_headword=False):
+            return True
+        k_on, k_rm = pr._hpp_onset_rime(kb)
+        if r_on == k_on and pr._hpp_coda_key(kb) == r_co and (
+            r_rm[:1] == k_rm[:1] or (r_rm, k_rm) in _SECTION_DIALECT_RIME
+        ):
+            return True
+        if pr.PAL_PAIR.get(r_on) == k_on and pr._hpp_coda_key(kb) == r_co and (
+            r_rm[:1] == k_rm[:1] or (r_rm, k_rm) in _SECTION_DIALECT_RIME
+        ):
+            return True
+        if {r_on, k_on} <= {"ng", "n", ""} and pr._hpp_coda_key(kb) == r_co and (
+            r_rm[:1] == k_rm[:1] or (r_rm, k_rm) in _SECTION_DIALECT_RIME
+        ):
+            return True
+        if {r_on, k_on} <= {"f", "v", "h"} and (r_rm == k_rm or (r_rm, k_rm) in _SECTION_DIALECT_RIME):
+            return True
+        if pr.ASP_PAIR.get(r_on) == k_on and pr._hpp_coda_key(kb) == r_co and (
+            r_rm[:1] == k_rm[:1] or (r_rm, k_rm) in _SECTION_DIALECT_RIME
+        ):
+            return True
+        if {r_on, k_on} <= {"l", "n"} and pr._hpp_coda_key(kb) == r_co and r_rm == k_rm:
+            return True
+        if r_on == k_on and pr._hpp_coda_key(kb) == r_co and {r_rm[:1], k_rm[:1]} <= {"u", "o"}:
+            return True
+    return False
 
 
 def extract_also_reads(gloss: str) -> list[str]:
@@ -955,6 +1319,8 @@ def main() -> None:
     current_scan = 13
     current_page = 1
     current_hw: dict[str, Any] | None = None
+    current_section_rom = ""
+    current_section_base = ""
     last_gloss = ""
     last_item_ref: dict[str, Any] | None = None  # points to headword or latest subentry for line-wrap join
     pending_brace_hw: dict[str, Any] | None = None
@@ -1051,12 +1417,20 @@ def main() -> None:
                 pending_brace_hw = None
 
             if pending_brace_chars:
-                m_bc = MAC_HW_RE.match(s)
-                if m_bc and _is_valid_headword_rom(m_bc.group(2)):
-                    chars = pending_brace_chars + [m_bc.group(1)]
+                parsed_bc = parse_mac_headword_line(s)
+                if parsed_bc:
+                    chars = pending_brace_chars + [parsed_bc["char"]]
                     pending_brace_chars = []
                     for c_item in chars:
-                        _emit_hw(c_item, m_bc.group(2), m_bc.group(4).strip(), lno, current_page, current_scan)
+                        _emit_hw(
+                            c_item,
+                            parsed_bc["rom"],
+                            parsed_bc["gloss"],
+                            lno,
+                            current_page,
+                            current_scan,
+                            alt_roms=parsed_bc.get("alt_roms"),
+                        )
                     if next_scan is not None:
                         current_scan, current_page = next_scan, next_page  # type: ignore[assignment]
                     continue
@@ -1069,6 +1443,8 @@ def main() -> None:
 
             # Single syllable section header (`Ak.`, `Am.`, `Mut.`)
             if SECTION_SYL_RE.match(s) and len(s) <= 10 and " " not in s:
+                current_section_rom = s.rstrip(".")
+                current_section_base, _ = maciver_syl_to_hpp_rule(current_section_rom)
                 if next_scan is not None:
                     current_scan, current_page = next_scan, next_page  # type: ignore[assignment]
                 continue
@@ -1114,26 +1490,22 @@ def main() -> None:
                     current_scan, current_page = next_scan, next_page  # type: ignore[assignment]
                 continue
 
-            # Normal headword line: `阿 A. · A prefix...` / `埃Ai. Dust.` / `亞 A. Á. Second in rank...`
-            m_hw = MAC_HW_RE.match(s)
-            if m_hw and _is_valid_headword_rom(m_hw.group(2)) and m_hw.group(3) in {".", ""}:
-                ch, rom1, punct, rest = m_hw.group(1), m_hw.group(2).strip(), m_hw.group(3), m_hw.group(4).strip()
-                # Guard: `I 面` shouldn't match (I isn't Han); ensure `punct == "."` or rest starts cleanly with English/second rom
-                if punct == "." or (rest and rest[0].isupper()):
-                    rest = rest.lstrip("·•. ")
-                    # Detect second capitalized rom immediately following (`亞 A. Á. Second in rank`)
-                    alt_roms: list[str] = []
-                    while True:
-                        m_alt = re.match(rf"^([{LATIN_LET}]{{1,10}})\.\s+(.*)$", rest)
-                        if m_alt and _is_valid_headword_rom(m_alt.group(1)) and m_alt.group(1).lower() != "see":
-                            alt_roms.append(m_alt.group(1))
-                            rest = m_alt.group(2).strip()
-                        else:
-                            break
-                    _emit_hw(ch, rom1, rest, lno, current_page, current_scan, alt_roms=alt_roms)
-                    if next_scan is not None:
-                        current_scan, current_page = next_scan, next_page  # type: ignore[assignment]
-                    continue
+            # Normal headword line: `阿 A. · A prefix...` / `埃Ai. Dust.` /
+            # `驕 Kiau: Proud...` / `誰 Shúi, An initial...` / `歡 Fon (Fan). ...`
+            parsed_hw = parse_mac_headword_line(s)
+            if parsed_hw:
+                _emit_hw(
+                    parsed_hw["char"],
+                    parsed_hw["rom"],
+                    parsed_hw["gloss"],
+                    lno,
+                    current_page,
+                    current_scan,
+                    alt_roms=parsed_hw.get("alt_roms"),
+                )
+                if next_scan is not None:
+                    current_scan, current_page = next_scan, next_page  # type: ignore[assignment]
+                continue
 
             # Missing-Hanzi / colloquial tone headword (`Â. To strive with.`)
             m_rhw = MAC_ROM_HW_RE.match(s)
@@ -1151,6 +1523,30 @@ def main() -> None:
                         "scan": current_scan,
                     })
                     _emit_hw("?", r1, rest, lno, current_page, current_scan, issue="missing_char")
+                    if next_scan is not None:
+                        current_scan, current_page = next_scan, next_page  # type: ignore[assignment]
+                    continue
+
+            # Missing-rom headword under section syllable (`白 White, hoary.` / `洶 Noise...`)
+            m_mr = MAC_MISSING_ROM_RE.match(s)
+            if m_mr and current_section_base:
+                mr_ch, mr_word, mr_tail = m_mr.group(1), m_mr.group(2), m_mr.group(3)
+                if (
+                    mr_ch not in {"丨", "|"}
+                    and not _is_valid_headword_rom(mr_word)
+                    and not (mr_tail[:1] and unicodedata.category(mr_tail[0]) == "Mn")
+                    and not mr_tail[:1].islower()
+                    and not (mr_tail.startswith(".") and mr_tail[1:].strip()[:1].isupper())
+                    and section_reading_compatible(mr_ch, current_section_base, tsv_1926_hpp, mx_hpp)
+                ):
+                    _emit_hw(
+                        mr_ch,
+                        current_section_rom,
+                        (mr_word + mr_tail).strip(),
+                        lno,
+                        current_page,
+                        current_scan,
+                    )
                     if next_scan is not None:
                         current_scan, current_page = next_scan, next_page  # type: ignore[assignment]
                     continue

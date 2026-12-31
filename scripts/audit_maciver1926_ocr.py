@@ -568,7 +568,7 @@ def main() -> None:
                     if alt_bases and not any(is_mac_compatible(title, ab, base_map) for ab in alt_bases):
                         hw_mismatch_cnt += 1
                         # Only add to dsh rescue if tight_map also rejects (avoid flagging valid rare Hakka dialect reads)
-                        if title in tight_map and len(tight_map[title]) <= 2:
+                        if title in tight_map:
                             maybe_add_dmg(title, si, "sense", 0, title, r_hw, hpp_hw, g_hw, pg, "hw_char_ocr_suspect")
 
             for ei, e in enumerate(s.get("ex") or []):

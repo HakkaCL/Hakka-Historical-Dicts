@@ -91,6 +91,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--md", type=Path, default=pm.DEFAULT_MD)
     ap.add_argument("--stage2-bundle", type=Path, default=Path("/Users/trenton/Projects/Hakka-Historical-Dicts/_work/maciver_stage2/maciver1926.json.gz"))
+    ap.add_argument("--legacy-stage2-bundle", type=Path, default=None)
     ap.add_argument("--bundle", type=Path, default=Path("/Users/trenton/Projects/Hakka-Historical-Dicts/_work/maciver_stage2b/maciver1926.json.gz"))
     ap.add_argument("--tsv1926", type=Path, default=pm.DEFAULT_TSV_1926)
     ap.add_argument("--core-chars", type=Path, default=pm.DEFAULT_CORE_CHARS)
@@ -178,12 +179,25 @@ def main() -> None:
     b_stage2 = json.loads(gzip.decompress(args.stage2_bundle.read_bytes()).decode("utf-8"))
     b_target = json.loads(gzip.decompress(args.bundle.read_bytes()).decode("utf-8"))
     _s2_hg, s2_by_key = load_item_index(b_stage2["entries"])
+    leg_by_key: dict[str, dict[str, Any]] = {}
+    if args.legacy_stage2_bundle and args.legacy_stage2_bundle.exists():
+        b_leg = json.loads(gzip.decompress(args.legacy_stage2_bundle.read_bytes()).decode("utf-8"))
+        _, leg_by_key = load_item_index(b_leg["entries"])
     tgt_by_hg, tgt_by_key = load_item_index(b_target["entries"])
 
-    def resolve_target_keys(orig_key: str) -> list[str]:
+    def resolve_target_keys(orig_key: str, shard_name: str = "") -> list[str]:
+        if shard_name in {"shard_1", "shard_2"} and orig_key in leg_by_key:
+            src = leg_by_key[orig_key]
+            hits = tgt_by_hg.get((src["h"], src["g"][:40]), [])
+            if hits:
+                return hits
         if orig_key in tgt_by_key:
+            # Verify not a shifted different entry if legacy exists
+            if shard_name in {"shard_1", "shard_2"} and orig_key in leg_by_key:
+                if leg_by_key[orig_key]["g"][:30] != tgt_by_key[orig_key]["g"][:30]:
+                    return []
             return [orig_key]
-        src = s2_by_key.get(orig_key)
+        src = s2_by_key.get(orig_key) or leg_by_key.get(orig_key)
         if not src:
             return []
         hits = tgt_by_hg.get((src["h"], src["g"][:40]), [])
@@ -217,8 +231,12 @@ def main() -> None:
             blob = build_window_blob(raw_lines, ev)
             blob_alnum = re.sub(r"[^a-z0-9]", "", blob)
             tkeys = rec.get("target_keys") or [rec.get("key")]
+            shard_name = out_p.parent.name
             first_key = str(tkeys[0])
-            orig = s2_by_key.get(first_key) or tgt_by_key.get(first_key)
+            if shard_name in {"shard_1", "shard_2"}:
+                orig = leg_by_key.get(first_key) or s2_by_key.get(first_key) or tgt_by_key.get(first_key)
+            else:
+                orig = s2_by_key.get(first_key) or tgt_by_key.get(first_key) or leg_by_key.get(first_key)
             if not orig:
                 s3a["rej_missing_key"] += 1
                 continue
@@ -255,7 +273,7 @@ def main() -> None:
 
             applied = False
             for tk in tkeys:
-                for rt in resolve_target_keys(str(tk)):
+                for rt in resolve_target_keys(str(tk), shard_name=shard_name):
                     tk_orig = tgt_by_key.get(rt)
                     if not tk_orig:
                         continue
@@ -299,7 +317,7 @@ def main() -> None:
             s3b[f"raw_{act}:{conf}"] += 1
             if act != "fix" or conf != "high":
                 continue
-            orig = s2_by_key.get(key) or tgt_by_key.get(key)
+            orig = leg_by_key.get(key) or s2_by_key.get(key) or tgt_by_key.get(key)
             if not orig:
                 s3b["rej_missing_key"] += 1
                 continue
@@ -336,7 +354,10 @@ def main() -> None:
                 if len(rej_3b) < 12:
                     rej_3b.append(f"{key}: {old_h} -> {new_h} ({diffs}) reason={v.get('reason','')}")
                 continue
-            targets = tgt_by_hg.get((old_h, orig["g"][:40]), []) or resolve_target_keys(key)
+            # Handle single-char headword fixes (don't match old `shard_1`/`shard_2` title shifts!)
+            if key in leg_by_key and key in s2_by_key and leg_by_key[key]["h"] != s2_by_key[key]["h"]:
+                orig = leg_by_key[key]
+            targets = tgt_by_hg.get((old_h, orig["g"][:40]), []) or resolve_target_keys(key, shard_name="shard_1")
             if not targets:
                 s3b["skipped_already_fixed_by_hw"] += 1
                 continue
