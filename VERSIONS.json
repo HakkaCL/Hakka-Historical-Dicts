@@ -1,0 +1,18 @@
+{
+  "release": "snapshot-2027.01.01",
+  "releasedAt": "2027-01-01",
+  "components": {
+    "rey1926": {
+      "version": "0.5.0",
+      "entries": 33298,
+      "file": "data/rey1926/rey1926.json.gz",
+      "sha256": "09fde2319e6b099e321d54b4bb064b48e3a0d81fcc2bc48b1406afe6410348e9"
+    },
+    "maciver1926": {
+      "version": "0.4.0",
+      "entries": 33289,
+      "file": "data/maciver1926/maciver1926.json.gz",
+      "sha256": "9d2ddb5d6fc6d4e56268fcaa3f82ae8da7883f0bed4f81246fbb96498c5f8612"
+    }
+  }
+}

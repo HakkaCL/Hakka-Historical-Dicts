@@ -49,9 +49,21 @@ for sense in bundle["entries"]["佢"]:
 - **程式碼（`scripts/`）**：[MIT License](LICENSE)。
 - **姊妹專案**：[`OpenHakka-web`](https://github.com/HakkaCL/OpenHakka-web)（客家話開放詞典）、[`HakkaAtlas`](https://github.com/HakkaCL/HakkaAtlas)（客家方言數字地圖集）、[`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)（客家話字音表）、[`Hakka-Word-Tables`](https://github.com/HakkaCL/Hakka-Word-Tables)（客家話詞音表）、[`Hakka-CLDF`](https://github.com/HakkaCL/Hakka-CLDF)（229 點方言比較數據集）、[`hakka`](https://github.com/HakkaCL/hakka)（多語言計算語言學庫）。
 
+## 版本與發布
+
+各部辭書各自維護內容版本（`rey1926` v0.5.0、`maciver1926` v0.4.0，見上表）。GitHub Release 是日期快照，不是任何一部辭書的版本；目前快照為 [`snapshot-2027.01.01`](https://github.com/HakkaCL/Hakka-Historical-Dicts/releases/tag/snapshot-2027.01.01)，包含上述兩個內容版本。每次快照的版本對照、條目數與 SHA-256 見 [`VERSIONS.json`](VERSIONS.json)。日後只有改動文獻才提升該文獻的內容版本，未改動文獻沿用原版本，新內容則納入新的快照。
+
 ## 引用
 
-本庫：客家話歷史辭書數據集（Hakka Historical Dicts），2026。
+本庫（snapshot 2027.01.01，內含 `rey1926` v0.5.0、`maciver1926` v0.4.0）：
+
+> HakkaCL Contributors. (2027). *Hakka Historical Dicts* (Snapshot 2027.01.01; rey1926 v0.5.0, maciver1926 v0.4.0) [Data set]. https://github.com/HakkaCL/Hakka-Historical-Dicts
+
+引用單一辭書時，請保留原書書目，並一併標明本庫對應的內容版本與發布快照；例如：
+
+> Rey, Charles. (1926). *Dictionnaire Chinois-Français dialecte Hac-ka, précédé de quelques notions et exercices sur les tons* (HakkaCL structured dataset, rey1926 v0.5.0; Hakka Historical Dicts snapshot 2027.01.01). Imprimerie de la Société des Missions-Étrangères. https://github.com/HakkaCL/Hakka-Historical-Dicts
+
+原書書目：
 
 - Rey, Charles. *Dictionnaire Chinois-Français dialecte Hac-ka, précédé de quelques notions et exercices sur les tons*. Hong Kong: Imprimerie de la Société des Missions-Étrangères, 1926.
 - MacIver, D. *A Chinese-English Dictionary: Hakka-Dialect as Spoken in Kwang-Tung Province*, revised and rearranged by M. C. MacKenzie. Shanghai: Presbyterian Mission Press, 1926.
